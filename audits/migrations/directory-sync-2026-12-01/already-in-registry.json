@@ -1,0 +1,83 @@
+[
+ {
+  "title": "Proceedings of the Royal Society B Biological Sciences",
+  "issns": [
+   "0080-4649",
+   "0962-8452"
+  ],
+  "dropped_invalid": [],
+  "posi_id": "POSI-J-023639"
+ },
+ {
+  "title": "Kidney International Case Reports",
+  "issns": [
+   "3117-471X"
+  ],
+  "dropped_invalid": [],
+  "posi_id": "POSI-J-025597"
+ },
+ {
+  "title": "Computational and Structural Biotechnology Reports",
+  "issns": [
+   "2950-3639"
+  ],
+  "dropped_invalid": [],
+  "posi_id": "POSI-J-024630"
+ },
+ {
+  "title": "Tomography of Materials and Structures",
+  "issns": [
+   "2949-673X"
+  ],
+  "dropped_invalid": [],
+  "posi_id": "POSI-J-026273"
+ },
+ {
+  "title": "Food Nutrition",
+  "issns": [
+   "3050-8436"
+  ],
+  "dropped_invalid": [],
+  "posi_id": "POSI-J-024970"
+ },
+ {
+  "title": "Preventive Veterinary Medicine Regional Studies and Reports",
+  "issns": [
+   "3051-3081"
+  ],
+  "dropped_invalid": [],
+  "posi_id": "POSI-J-025965"
+ },
+ {
+  "title": "Journal of Hazardous Materials Organics",
+  "issns": [
+   "3051-0597"
+  ],
+  "dropped_invalid": [],
+  "posi_id": "POSI-J-025402"
+ },
+ {
+  "title": "JEM International",
+  "issns": [
+   "3051-3227"
+  ],
+  "dropped_invalid": [],
+  "posi_id": "POSI-J-025224"
+ },
+ {
+  "title": "Artificial Intelligence in Emergency Medicine",
+  "issns": [
+   "3051-2883"
+  ],
+  "dropped_invalid": [],
+  "posi_id": "POSI-J-024386"
+ },
+ {
+  "title": "Cell Death",
+  "issns": [
+   "3051-1151"
+  ],
+  "dropped_invalid": [],
+  "posi_id": "POSI-J-024510"
+ }
+]
