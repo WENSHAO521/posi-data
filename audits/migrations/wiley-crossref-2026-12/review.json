@@ -1,0 +1,20 @@
+{
+ "quarantined": [],
+ "conflicts": [],
+ "title_overlaps": [
+  {
+   "title": "Journal of Mechanical Design",
+   "candidates": [
+    {
+     "issns": [
+      "0161-8458"
+     ],
+     "publisher": "ASME International"
+    }
+   ],
+   "existing_ids": [
+    "POSI-J-028067"
+   ]
+  }
+ ]
+}
