@@ -21,8 +21,8 @@
     },
     {
       "url": "https://atripress.org/index.php/jcac/about/editorialTeam",
-      "fetch_status": "forbidden",
-      "http_status": 403
+      "fetch_status": "not_found",
+      "http_status": 404
     },
     {
       "url": "https://atripress.org/index.php/jcac/about/editorialMasthead",
@@ -181,140 +181,140 @@
       "weight": 2,
       "status": "met",
       "source_url": "https://atripress.org/index.php/jcac/about",
-      "retrieved_at": "2026-11-07T10:44:28.726Z"
+      "retrieved_at": "2026-12-07T14:24:49.960Z"
     },
     {
       "id": "editorial_board_public",
       "weight": 3,
       "status": "met",
       "source_url": "https://atripress.org/index.php/jcac/about/editorialMasthead",
-      "retrieved_at": "2026-11-07T10:44:29.895Z"
+      "retrieved_at": "2026-12-07T14:24:52.021Z"
     },
     {
       "id": "editor_identity_affiliation_verifiable",
       "weight": 2,
       "status": "met",
       "source_url": "https://atripress.org/index.php/jcac",
-      "retrieved_at": "2026-11-07T10:44:28.726Z"
+      "retrieved_at": "2026-12-07T14:24:49.959Z"
     },
     {
       "id": "peer_review_process_disclosed",
       "weight": 4,
       "status": "met",
       "source_url": "https://atripress.org/index.php/jcac/about/submissions",
-      "retrieved_at": "2026-11-07T10:44:29.895Z"
+      "retrieved_at": "2026-12-07T14:24:52.022Z"
     },
     {
       "id": "reviewer_editorial_guidelines",
       "weight": 2,
       "status": "not_met",
       "source_url": "https://atripress.org/index.php/jcac",
-      "retrieved_at": "2026-11-07T10:44:28.726Z"
+      "retrieved_at": "2026-12-07T14:24:49.959Z"
     },
     {
       "id": "complaints_appeals",
       "weight": 2,
       "status": "not_met",
       "source_url": "https://atripress.org/index.php/jcac",
-      "retrieved_at": "2026-11-07T10:44:28.726Z"
+      "retrieved_at": "2026-12-07T14:24:49.959Z"
     },
     {
       "id": "publication_ethics_policy",
       "weight": 3,
       "status": "not_met",
       "source_url": "https://atripress.org/index.php/jcac",
-      "retrieved_at": "2026-11-07T10:44:28.726Z"
+      "retrieved_at": "2026-12-07T14:24:49.959Z"
     },
     {
       "id": "corrections_retractions_policy",
       "weight": 3,
       "status": "met",
       "source_url": "https://atripress.org/jcac/APC",
-      "retrieved_at": "2026-11-07T10:44:36.792Z"
+      "retrieved_at": "2026-12-07T14:25:00.061Z"
     },
     {
       "id": "authorship_contributorship_policy",
       "weight": 2,
       "status": "met",
       "source_url": "https://atripress.org/index.php/jcac/about/submissions",
-      "retrieved_at": "2026-11-07T10:44:29.895Z"
+      "retrieved_at": "2026-12-07T14:24:52.022Z"
     },
     {
       "id": "conflict_of_interest_policy",
       "weight": 2,
       "status": "met",
       "source_url": "https://atripress.org/index.php/jcac/about/submissions",
-      "retrieved_at": "2026-11-07T10:44:29.895Z"
+      "retrieved_at": "2026-12-07T14:24:52.022Z"
     },
     {
       "id": "plagiarism_similarity_policy",
       "weight": 2,
       "status": "not_met",
       "source_url": "https://atripress.org/index.php/jcac",
-      "retrieved_at": "2026-11-07T10:44:28.726Z"
+      "retrieved_at": "2026-12-07T14:24:49.959Z"
     },
     {
       "id": "human_animal_ethics_consent",
       "weight": 1,
       "status": "not_met",
       "source_url": "https://atripress.org/index.php/jcac",
-      "retrieved_at": "2026-11-07T10:44:28.726Z"
+      "retrieved_at": "2026-12-07T14:24:49.959Z"
     },
     {
       "id": "data_availability_sharing",
       "weight": 1,
       "status": "not_met",
       "source_url": "https://atripress.org/index.php/jcac",
-      "retrieved_at": "2026-11-07T10:44:28.726Z"
+      "retrieved_at": "2026-12-07T14:24:49.959Z"
     },
     {
       "id": "ai_use_policy",
       "weight": 1,
       "status": "not_met",
       "source_url": "https://atripress.org/index.php/jcac",
-      "retrieved_at": "2026-11-07T10:44:28.726Z"
+      "retrieved_at": "2026-12-07T14:24:49.959Z"
     },
     {
       "id": "fee_disclosure",
       "weight": 2,
       "status": "met",
       "source_url": "https://atripress.org/jcac/APC",
-      "retrieved_at": "2026-11-07T10:44:36.792Z"
+      "retrieved_at": "2026-12-07T14:25:00.061Z"
     },
     {
       "id": "copyright_licensing",
       "weight": 2,
       "status": "not_met",
       "source_url": "https://atripress.org/index.php/jcac",
-      "retrieved_at": "2026-11-07T10:44:28.726Z"
+      "retrieved_at": "2026-12-07T14:24:49.959Z"
     },
     {
       "id": "access_model_disclosure",
       "weight": 1,
       "status": "met",
       "source_url": "https://atripress.org/jcac/APC",
-      "retrieved_at": "2026-11-07T10:44:36.792Z"
+      "retrieved_at": "2026-12-07T14:25:00.061Z"
     },
     {
       "id": "publisher_ownership_contact",
       "weight": 2,
       "status": "met",
       "source_url": "https://atripress.org/jcac/APC",
-      "retrieved_at": "2026-11-07T10:44:36.792Z"
+      "retrieved_at": "2026-12-07T14:25:00.061Z"
     },
     {
       "id": "author_guidelines",
       "weight": 1,
       "status": "met",
       "source_url": "https://atripress.org/index.php/jcac/about/submissions",
-      "retrieved_at": "2026-11-07T10:44:29.895Z"
+      "retrieved_at": "2026-12-07T14:24:52.022Z"
     },
     {
       "id": "advertising_sponsorship_disclosure",
       "weight": 1,
       "status": "not_met",
       "source_url": "https://atripress.org/index.php/jcac",
-      "retrieved_at": "2026-11-07T10:44:28.726Z"
+      "retrieved_at": "2026-12-07T14:24:49.959Z"
     },
     {
       "id": "other_applicable_terms",
@@ -326,12 +326,17 @@
   ],
   "crossref_evidence": {
     "articles": 13,
-    "since": "2023-11-07",
-    "until": "2026-11-07",
+    "since": "2023-12-07",
+    "until": "2026-12-07",
     "failed": false,
     "attempts": [
       {
         "issn": "3079-7489",
+        "status": null,
+        "error": "The operation was aborted due to timeout"
+      },
+      {
+        "issn": "3079-7470",
         "status": 200,
         "error": null
       }
@@ -384,7 +389,7 @@
   },
   "site_evidence_coverage_percent": 100,
   "evidence_methodology_version": "EC-1.1",
-  "snapshot_date": "2026-11-07",
+  "snapshot_date": "2026-12-07",
   "evidence_snapshot_status": "complete",
   "recrawl_required": false
 }

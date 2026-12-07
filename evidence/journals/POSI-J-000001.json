@@ -381,140 +381,140 @@
       "weight": 2,
       "status": "met",
       "source_url": "https://journals.panorama-sg.com/grhas",
-      "retrieved_at": "2026-11-07T10:40:25.294Z"
+      "retrieved_at": "2026-12-07T14:11:44.525Z"
     },
     {
       "id": "editorial_board_public",
       "weight": 3,
       "status": "met",
       "source_url": "https://journals.panorama-sg.com/grhas/editorial-board",
-      "retrieved_at": "2026-11-07T10:40:26.949Z"
+      "retrieved_at": "2026-12-07T14:11:45.818Z"
     },
     {
       "id": "editor_identity_affiliation_verifiable",
       "weight": 2,
       "status": "met",
       "source_url": "https://journals.panorama-sg.com/grhas/editorial-board",
-      "retrieved_at": "2026-11-07T10:40:26.949Z"
+      "retrieved_at": "2026-12-07T14:11:45.818Z"
     },
     {
       "id": "peer_review_process_disclosed",
       "weight": 4,
       "status": "met",
       "source_url": "https://journals.panorama-sg.com/grhas/peer-review-process",
-      "retrieved_at": "2026-11-07T10:40:37.271Z"
+      "retrieved_at": "2026-12-07T14:11:55.642Z"
     },
     {
       "id": "reviewer_editorial_guidelines",
       "weight": 2,
       "status": "met",
       "source_url": "https://journals.panorama-sg.com/grhas/peer-review-process",
-      "retrieved_at": "2026-11-07T10:40:37.271Z"
+      "retrieved_at": "2026-12-07T14:11:55.642Z"
     },
     {
       "id": "complaints_appeals",
       "weight": 2,
       "status": "met",
       "source_url": "https://journals.panorama-sg.com/grhas/publication-ethics",
-      "retrieved_at": "2026-11-07T10:40:28.162Z"
+      "retrieved_at": "2026-12-07T14:11:46.983Z"
     },
     {
       "id": "publication_ethics_policy",
       "weight": 3,
       "status": "met",
       "source_url": "https://journals.panorama-sg.com/grhas/publication-ethics",
-      "retrieved_at": "2026-11-07T10:40:28.162Z"
+      "retrieved_at": "2026-12-07T14:11:46.983Z"
     },
     {
       "id": "corrections_retractions_policy",
       "weight": 3,
       "status": "met",
       "source_url": "https://journals.panorama-sg.com/grhas/publication-ethics",
-      "retrieved_at": "2026-11-07T10:40:28.162Z"
+      "retrieved_at": "2026-12-07T14:11:46.983Z"
     },
     {
       "id": "authorship_contributorship_policy",
       "weight": 2,
       "status": "met",
       "source_url": "https://journals.panorama-sg.com/grhas/author-guidelines",
-      "retrieved_at": "2026-11-07T10:40:29.367Z"
+      "retrieved_at": "2026-12-07T14:11:48.130Z"
     },
     {
       "id": "conflict_of_interest_policy",
       "weight": 2,
       "status": "met",
       "source_url": "https://journals.panorama-sg.com/grhas/publication-ethics",
-      "retrieved_at": "2026-11-07T10:40:28.162Z"
+      "retrieved_at": "2026-12-07T14:11:46.983Z"
     },
     {
       "id": "plagiarism_similarity_policy",
       "weight": 2,
       "status": "met",
       "source_url": "https://journals.panorama-sg.com/grhas/publication-ethics",
-      "retrieved_at": "2026-11-07T10:40:28.162Z"
+      "retrieved_at": "2026-12-07T14:11:46.983Z"
     },
     {
       "id": "human_animal_ethics_consent",
       "weight": 1,
       "status": "met",
       "source_url": "https://journals.panorama-sg.com/grhas/publication-ethics",
-      "retrieved_at": "2026-11-07T10:40:28.162Z"
+      "retrieved_at": "2026-12-07T14:11:46.983Z"
     },
     {
       "id": "data_availability_sharing",
       "weight": 1,
       "status": "met",
       "source_url": "https://journals.panorama-sg.com/grhas/data-policy",
-      "retrieved_at": "2026-11-07T10:40:32.126Z"
+      "retrieved_at": "2026-12-07T14:11:50.530Z"
     },
     {
       "id": "ai_use_policy",
       "weight": 1,
       "status": "met",
       "source_url": "https://journals.panorama-sg.com/grhas/author-guidelines",
-      "retrieved_at": "2026-11-07T10:40:29.367Z"
+      "retrieved_at": "2026-12-07T14:11:48.130Z"
     },
     {
       "id": "fee_disclosure",
       "weight": 2,
       "status": "met",
       "source_url": "https://journals.panorama-sg.com/grhas/author-guidelines",
-      "retrieved_at": "2026-11-07T10:40:29.367Z"
+      "retrieved_at": "2026-12-07T14:11:48.130Z"
     },
     {
       "id": "copyright_licensing",
       "weight": 2,
       "status": "met",
       "source_url": "https://journals.panorama-sg.com/grhas/copyright-licensing",
-      "retrieved_at": "2026-11-07T10:40:37.271Z"
+      "retrieved_at": "2026-12-07T14:11:55.643Z"
     },
     {
       "id": "access_model_disclosure",
       "weight": 1,
       "status": "met",
       "source_url": "https://journals.panorama-sg.com/grhas/open-access-policy",
-      "retrieved_at": "2026-11-07T10:40:37.271Z"
+      "retrieved_at": "2026-12-07T14:11:55.643Z"
     },
     {
       "id": "publisher_ownership_contact",
       "weight": 2,
       "status": "met",
       "source_url": "https://journals.panorama-sg.com/grhas/aims-scope",
-      "retrieved_at": "2026-11-07T10:40:37.271Z"
+      "retrieved_at": "2026-12-07T14:11:55.642Z"
     },
     {
       "id": "author_guidelines",
       "weight": 1,
       "status": "met",
       "source_url": "https://journals.panorama-sg.com/grhas/author-guidelines",
-      "retrieved_at": "2026-11-07T10:40:29.367Z"
+      "retrieved_at": "2026-12-07T14:11:48.130Z"
     },
     {
       "id": "advertising_sponsorship_disclosure",
       "weight": 1,
       "status": "not_met",
       "source_url": "https://journals.panorama-sg.com/grhas",
-      "retrieved_at": "2026-11-07T10:40:25.294Z"
+      "retrieved_at": "2026-12-07T14:11:44.525Z"
     },
     {
       "id": "other_applicable_terms",
@@ -526,8 +526,8 @@
   ],
   "crossref_evidence": {
     "articles": 40,
-    "since": "2023-11-07",
-    "until": "2026-11-07",
+    "since": "2023-12-07",
+    "until": "2026-12-07",
     "failed": false,
     "attempts": [
       {
@@ -584,7 +584,7 @@
   },
   "site_evidence_coverage_percent": 100,
   "evidence_methodology_version": "EC-1.1",
-  "snapshot_date": "2026-11-07",
+  "snapshot_date": "2026-12-07",
   "evidence_snapshot_status": "complete",
   "recrawl_required": false
 }

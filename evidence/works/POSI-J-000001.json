@@ -868,7 +868,7 @@
   },
   "publishing_stability": {
     "cadence": {
-      "expectedWindows": 9,
+      "expectedWindows": 10,
       "metWindows": 6
     },
     "continuity": {
@@ -880,5 +880,5 @@
   "frequency_disclosed": "unknown",
   "first_publication_date_used": "2025-04-03",
   "works_methodology_version": "WORKS-1.0",
-  "snapshot_date": "2026-11-07"
+  "snapshot_date": "2026-12-07"
 }

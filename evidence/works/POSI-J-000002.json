@@ -5,27 +5,45 @@
   "issn_queried": "3053-4011",
   "crossref_status": 200,
   "works_source": "crossref",
-  "total_results": 13,
-  "works_fetched": 13,
+  "total_results": 14,
+  "works_fetched": 14,
   "article_sample": [
     {
-      "doi": "10.63802/afs.v2.i2.324",
-      "title": "From AI Adoption to Institutional Preparedness: Governing Enterprises for AGI",
+      "doi": "10.63802/afs.v2.i2.366",
+      "title": "Governing Artificial General Intelligence in Future Healthcare Institutions: Risk-Adaptive Institutional Authorization for Clinical and Operational Authority",
       "hasAbstract": true,
-      "referenceCount": 54,
+      "referenceCount": 22,
       "hasLicense": true,
       "hasArchive": false,
       "documentType": "journal-article",
-      "publishedDate": "2026-10-22",
-      "depositDate": "2026-10-22",
+      "publishedDate": "2026-11-11",
+      "depositDate": "2026-11-11",
       "issueOrPeriod": "v2i2",
       "containerTitle": "AI &amp; Future Society",
       "authors": [
         {
-          "affiliation": "Dongshin University",
+          "affiliation": "Wuhan Donghu University",
           "orcid": null,
-          "given_name": "Fang",
-          "family_name": "Sun"
+          "given_name": "Feifei",
+          "family_name": "Chen"
+        },
+        {
+          "affiliation": "Kookmin University",
+          "orcid": "0009-0000-4622-6177",
+          "given_name": "Chengwen",
+          "family_name": "Song"
+        },
+        {
+          "affiliation": "Xi'an Medical University",
+          "orcid": null,
+          "given_name": "Yuexin",
+          "family_name": "Lu"
+        },
+        {
+          "affiliation": "Gansu University of Traditional Chinese Medicine",
+          "orcid": null,
+          "given_name": "Qilong",
+          "family_name": "Wang"
         }
       ]
     },
@@ -72,23 +90,23 @@
       ]
     },
     {
-      "doi": "10.63802/afs.v2.i2.364",
-      "title": "When AI Delegation Becomes Dependence: Administrative Judgment at Risk",
+      "doi": "10.63802/afs.v2.i2.324",
+      "title": "From AI Adoption to Institutional Preparedness: Governing Enterprises for AGI",
       "hasAbstract": true,
-      "referenceCount": 24,
+      "referenceCount": 54,
       "hasLicense": true,
       "hasArchive": false,
       "documentType": "journal-article",
-      "publishedDate": "2026-10-20",
+      "publishedDate": "2026-10-22",
       "depositDate": "2026-10-22",
       "issueOrPeriod": "v2i2",
       "containerTitle": "AI &amp; Future Society",
       "authors": [
         {
-          "affiliation": "Kookmin University",
-          "orcid": "0009-0000-4622-6177",
-          "given_name": "Chengwen",
-          "family_name": "Song"
+          "affiliation": "Dongshin University",
+          "orcid": null,
+          "given_name": "Fang",
+          "family_name": "Sun"
         }
       ]
     },
@@ -131,6 +149,27 @@
           "orcid": "0009-0006-0498-5777",
           "given_name": "Yuhong",
           "family_name": "Wang"
+        }
+      ]
+    },
+    {
+      "doi": "10.63802/afs.v2.i2.364",
+      "title": "When AI Delegation Becomes Dependence: Administrative Judgment at Risk",
+      "hasAbstract": true,
+      "referenceCount": 24,
+      "hasLicense": true,
+      "hasArchive": false,
+      "documentType": "journal-article",
+      "publishedDate": "2026-10-20",
+      "depositDate": "2026-10-22",
+      "issueOrPeriod": "v2i2",
+      "containerTitle": "AI &amp; Future Society",
+      "authors": [
+        {
+          "affiliation": "Kookmin University",
+          "orcid": "0009-0000-4622-6177",
+          "given_name": "Chengwen",
+          "family_name": "Song"
         }
       ]
     },
@@ -290,10 +329,10 @@
   ],
   "sample_adequacy": {
     "sufficient": true,
-    "size": 13,
+    "size": 14,
     "meets_target": false,
     "spans_multiple_periods": true,
-    "note": "sample of 13 clears the minimum (10) but is below the target of 30"
+    "note": "sample of 14 clears the minimum (10) but is below the target of 30"
   },
   "infrastructure_item_statuses": {
     "doi_resolution_reliability": "met",
@@ -305,7 +344,7 @@
   },
   "doi_resolution_checks": [
     {
-      "doi": "10.63802/afs.v2.i2.324",
+      "doi": "10.63802/afs.v2.i2.366",
       "resolved": true,
       "http_status": 302,
       "error": null
@@ -323,7 +362,7 @@
       "error": null
     },
     {
-      "doi": "10.63802/afs.v2.i2.364",
+      "doi": "10.63802/afs.v2.i2.324",
       "resolved": true,
       "http_status": 302,
       "error": null
@@ -336,6 +375,12 @@
     },
     {
       "doi": "10.63802/afs.v1.i1.93",
+      "resolved": true,
+      "http_status": 302,
+      "error": null
+    },
+    {
+      "doi": "10.63802/afs.v2.i2.364",
       "resolved": true,
       "http_status": 302,
       "error": null
@@ -354,12 +399,6 @@
     },
     {
       "doi": "10.63802/afs.v2.i1.198",
-      "resolved": true,
-      "http_status": 302,
-      "error": null
-    },
-    {
-      "doi": "10.63802/afs.v1.i1.80",
       "resolved": true,
       "http_status": 302,
       "error": null
@@ -385,5 +424,5 @@
   "frequency_disclosed": "unknown",
   "first_publication_date_used": "2025-09-22",
   "works_methodology_version": "WORKS-1.0",
-  "snapshot_date": "2026-11-07"
+  "snapshot_date": "2026-12-07"
 }

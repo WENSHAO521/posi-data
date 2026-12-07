@@ -176,140 +176,140 @@
       "weight": 2,
       "status": "met",
       "source_url": "https://www.onlinejandl.com/index.php/TJISS/about",
-      "retrieved_at": "2026-11-07T10:46:23.164Z"
+      "retrieved_at": "2026-12-07T14:34:58.664Z"
     },
     {
       "id": "editorial_board_public",
       "weight": 3,
       "status": "met",
       "source_url": "https://www.onlinejandl.com/index.php/TJISS/about/editorialMasthead",
-      "retrieved_at": "2026-11-07T10:46:24.981Z"
+      "retrieved_at": "2026-12-07T14:35:00.451Z"
     },
     {
       "id": "editor_identity_affiliation_verifiable",
       "weight": 2,
       "status": "met",
       "source_url": "https://www.onlinejandl.com/index.php/TJISS/about/editorialMasthead",
-      "retrieved_at": "2026-11-07T10:46:24.981Z"
+      "retrieved_at": "2026-12-07T14:35:00.451Z"
     },
     {
       "id": "peer_review_process_disclosed",
       "weight": 4,
       "status": "met",
       "source_url": "https://www.onlinejandl.com/index.php/TJISS",
-      "retrieved_at": "2026-11-07T10:46:23.163Z"
+      "retrieved_at": "2026-12-07T14:34:58.663Z"
     },
     {
       "id": "reviewer_editorial_guidelines",
       "weight": 2,
       "status": "not_met",
       "source_url": "https://www.onlinejandl.com/index.php/TJISS",
-      "retrieved_at": "2026-11-07T10:46:23.163Z"
+      "retrieved_at": "2026-12-07T14:34:58.663Z"
     },
     {
       "id": "complaints_appeals",
       "weight": 2,
       "status": "not_met",
       "source_url": "https://www.onlinejandl.com/index.php/TJISS",
-      "retrieved_at": "2026-11-07T10:46:23.163Z"
+      "retrieved_at": "2026-12-07T14:34:58.663Z"
     },
     {
       "id": "publication_ethics_policy",
       "weight": 3,
       "status": "not_met",
       "source_url": "https://www.onlinejandl.com/index.php/TJISS",
-      "retrieved_at": "2026-11-07T10:46:23.163Z"
+      "retrieved_at": "2026-12-07T14:34:58.663Z"
     },
     {
       "id": "corrections_retractions_policy",
       "weight": 3,
       "status": "not_met",
       "source_url": "https://www.onlinejandl.com/index.php/TJISS",
-      "retrieved_at": "2026-11-07T10:46:23.163Z"
+      "retrieved_at": "2026-12-07T14:34:58.663Z"
     },
     {
       "id": "authorship_contributorship_policy",
       "weight": 2,
       "status": "not_met",
       "source_url": "https://www.onlinejandl.com/index.php/TJISS",
-      "retrieved_at": "2026-11-07T10:46:23.163Z"
+      "retrieved_at": "2026-12-07T14:34:58.663Z"
     },
     {
       "id": "conflict_of_interest_policy",
       "weight": 2,
       "status": "not_met",
       "source_url": "https://www.onlinejandl.com/index.php/TJISS",
-      "retrieved_at": "2026-11-07T10:46:23.163Z"
+      "retrieved_at": "2026-12-07T14:34:58.663Z"
     },
     {
       "id": "plagiarism_similarity_policy",
       "weight": 2,
       "status": "met",
       "source_url": "https://www.onlinejandl.com/index.php/TJISS/about/submissions",
-      "retrieved_at": "2026-11-07T10:46:24.981Z"
+      "retrieved_at": "2026-12-07T14:35:00.451Z"
     },
     {
       "id": "human_animal_ethics_consent",
       "weight": 1,
       "status": "not_met",
       "source_url": "https://www.onlinejandl.com/index.php/TJISS",
-      "retrieved_at": "2026-11-07T10:46:23.163Z"
+      "retrieved_at": "2026-12-07T14:34:58.663Z"
     },
     {
       "id": "data_availability_sharing",
       "weight": 1,
       "status": "not_met",
       "source_url": "https://www.onlinejandl.com/index.php/TJISS",
-      "retrieved_at": "2026-11-07T10:46:23.163Z"
+      "retrieved_at": "2026-12-07T14:34:58.663Z"
     },
     {
       "id": "ai_use_policy",
       "weight": 1,
       "status": "met",
       "source_url": "https://www.onlinejandl.com/index.php/TJISS/gateway/plugin/WebFeedGatewayPlugin/atom",
-      "retrieved_at": "2026-11-07T10:46:29.406Z"
+      "retrieved_at": "2026-12-07T14:35:05.147Z"
     },
     {
       "id": "fee_disclosure",
       "weight": 2,
       "status": "not_met",
       "source_url": "https://www.onlinejandl.com/index.php/TJISS",
-      "retrieved_at": "2026-11-07T10:46:23.163Z"
+      "retrieved_at": "2026-12-07T14:34:58.663Z"
     },
     {
       "id": "copyright_licensing",
       "weight": 2,
       "status": "met",
       "source_url": "https://www.onlinejandl.com/index.php/TJISS/about/submissions",
-      "retrieved_at": "2026-11-07T10:46:24.981Z"
+      "retrieved_at": "2026-12-07T14:35:00.451Z"
     },
     {
       "id": "access_model_disclosure",
       "weight": 1,
       "status": "not_met",
       "source_url": "https://www.onlinejandl.com/index.php/TJISS",
-      "retrieved_at": "2026-11-07T10:46:23.163Z"
+      "retrieved_at": "2026-12-07T14:34:58.663Z"
     },
     {
       "id": "publisher_ownership_contact",
       "weight": 2,
       "status": "not_met",
       "source_url": "https://www.onlinejandl.com/index.php/TJISS",
-      "retrieved_at": "2026-11-07T10:46:23.163Z"
+      "retrieved_at": "2026-12-07T14:34:58.663Z"
     },
     {
       "id": "author_guidelines",
       "weight": 1,
       "status": "met",
       "source_url": "https://www.onlinejandl.com/index.php/TJISS/about/submissions",
-      "retrieved_at": "2026-11-07T10:46:24.981Z"
+      "retrieved_at": "2026-12-07T14:35:00.451Z"
     },
     {
       "id": "advertising_sponsorship_disclosure",
       "weight": 1,
       "status": "not_met",
       "source_url": "https://www.onlinejandl.com/index.php/TJISS",
-      "retrieved_at": "2026-11-07T10:46:23.163Z"
+      "retrieved_at": "2026-12-07T14:34:58.663Z"
     },
     {
       "id": "other_applicable_terms",
@@ -320,9 +320,9 @@
     }
   ],
   "crossref_evidence": {
-    "articles": 39,
-    "since": "2023-11-07",
-    "until": "2026-11-07",
+    "articles": 48,
+    "since": "2023-12-07",
+    "until": "2026-12-07",
     "failed": false,
     "attempts": [
       {
@@ -332,7 +332,7 @@
       }
     ],
     "item_shares": {
-      "articles": 39,
+      "articles": 48,
       "copyright_licensing": 0,
       "corrections_retractions_policy": 0
     },
@@ -379,7 +379,7 @@
   },
   "site_evidence_coverage_percent": 100,
   "evidence_methodology_version": "EC-1.1",
-  "snapshot_date": "2026-11-07",
+  "snapshot_date": "2026-12-07",
   "evidence_snapshot_status": "complete",
   "recrawl_required": false
 }

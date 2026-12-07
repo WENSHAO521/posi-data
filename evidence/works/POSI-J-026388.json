@@ -59,7 +59,7 @@
       "hasArchive": false,
       "documentType": "journal-article",
       "publishedDate": "2025-07-29",
-      "depositDate": "2026-10-25",
+      "depositDate": "2026-11-22",
       "issueOrPeriod": "v1i2",
       "containerTitle": "AI Med",
       "authors": [
@@ -344,7 +344,7 @@
       "hasArchive": false,
       "documentType": "journal-article",
       "publishedDate": "2025-11-06",
-      "depositDate": "2026-10-25",
+      "depositDate": "2026-11-22",
       "issueOrPeriod": "v1i3",
       "containerTitle": "AI Med",
       "authors": [
@@ -733,5 +733,5 @@
   "frequency_disclosed": "unknown",
   "first_publication_date_used": "2025-01-23",
   "works_methodology_version": "WORKS-1.0",
-  "snapshot_date": "2026-11-07"
+  "snapshot_date": "2026-12-07"
 }

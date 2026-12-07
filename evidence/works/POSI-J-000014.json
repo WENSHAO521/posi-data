@@ -5,33 +5,27 @@
   "issn_queried": "3078-5324",
   "crossref_status": 200,
   "works_source": "crossref",
-  "total_results": 61,
-  "works_fetched": 61,
+  "total_results": 62,
+  "works_fetched": 62,
   "article_sample": [
     {
-      "doi": "10.71113/jcsis.v3i2.597",
-      "title": "Research on the Sustainable Development Strategies of Traditional Suona Ensembles in the Digital Era",
+      "doi": "10.71113/jcsis.v3i2.495",
+      "title": "Inflation Persistence and Expectations Formation in the Post-Pandemic Economy: A Narrative Review",
       "hasAbstract": true,
-      "referenceCount": 31,
+      "referenceCount": 26,
       "hasLicense": true,
       "hasArchive": false,
       "documentType": "journal-article",
-      "publishedDate": "2026-10-27",
-      "depositDate": "2026-10-27",
+      "publishedDate": "2026-11-26",
+      "depositDate": "2026-11-26",
       "issueOrPeriod": "v3i2",
       "containerTitle": "Journal of Current Social Issues Studies",
       "authors": [
         {
-          "affiliation": "National Academy of Music “Professor Pancho Vladigerov”, Sofia; National Academy of Music Prof. Pancho Vladigerov",
+          "affiliation": "Department of Economics St. Joseph’s College (Autonomous), Jakhama, Nagaland; St. Joseph's College",
           "orcid": null,
-          "given_name": "Gengyue",
-          "family_name": "Zhong"
-        },
-        {
-          "affiliation": "SEGi University",
-          "orcid": null,
-          "given_name": "Xue",
-          "family_name": "Chong"
+          "given_name": null,
+          "family_name": "MOHD FAISHAL"
         }
       ]
     },
@@ -333,47 +327,29 @@
       ]
     },
     {
-      "doi": "10.71113/jcsis.v3i2.667",
-      "title": "&lt;b&gt;Assessment of the Potential of Music Soundscape Therapy in Psychological Stress Management Among University Students: Water Sound Material and Resonance Effect&lt;/b&gt;",
+      "doi": "10.71113/jcsis.v3i2.597",
+      "title": "Research on the Sustainable Development Strategies of Traditional Suona Ensembles in the Digital Era",
       "hasAbstract": true,
-      "referenceCount": 27,
+      "referenceCount": 31,
       "hasLicense": true,
       "hasArchive": false,
       "documentType": "journal-article",
-      "publishedDate": "2026-10-15",
-      "depositDate": "2026-10-19",
+      "publishedDate": "2026-10-27",
+      "depositDate": "2026-10-27",
       "issueOrPeriod": "v3i2",
       "containerTitle": "Journal of Current Social Issues Studies",
       "authors": [
         {
-          "affiliation": null,
+          "affiliation": "National Academy of Music “Professor Pancho Vladigerov”, Sofia; National Academy of Music Prof. Pancho Vladigerov",
           "orcid": null,
-          "given_name": "Weijia",
-          "family_name": "Yang"
+          "given_name": "Gengyue",
+          "family_name": "Zhong"
         },
         {
-          "affiliation": "The Nueva School. 131 E 28th Ave, San Mateo, CA 94403",
+          "affiliation": "SEGi University",
           "orcid": null,
-          "given_name": "Jing Yang Catherine",
-          "family_name": "Chen"
-        },
-        {
-          "affiliation": "Shanghai Conservatory of Music",
-          "orcid": null,
-          "given_name": "Jiawei",
-          "family_name": "Su"
-        },
-        {
-          "affiliation": "Shanghai Conservatory of Music",
-          "orcid": null,
-          "given_name": "Fan",
-          "family_name": "Shi"
-        },
-        {
-          "affiliation": "Shanghai Conservatory of Music",
-          "orcid": null,
-          "given_name": "Hao",
-          "family_name": "Liu"
+          "given_name": "Xue",
+          "family_name": "Chong"
         }
       ]
     },
@@ -621,6 +597,51 @@
       ]
     },
     {
+      "doi": "10.71113/jcsis.v3i2.667",
+      "title": "&lt;b&gt;Assessment of the Potential of Music Soundscape Therapy in Psychological Stress Management Among University Students: Water Sound Material and Resonance Effect&lt;/b&gt;",
+      "hasAbstract": true,
+      "referenceCount": 27,
+      "hasLicense": true,
+      "hasArchive": false,
+      "documentType": "journal-article",
+      "publishedDate": "2026-10-15",
+      "depositDate": "2026-10-19",
+      "issueOrPeriod": "v3i2",
+      "containerTitle": "Journal of Current Social Issues Studies",
+      "authors": [
+        {
+          "affiliation": null,
+          "orcid": null,
+          "given_name": "Weijia",
+          "family_name": "Yang"
+        },
+        {
+          "affiliation": "The Nueva School. 131 E 28th Ave, San Mateo, CA 94403",
+          "orcid": null,
+          "given_name": "Jing Yang Catherine",
+          "family_name": "Chen"
+        },
+        {
+          "affiliation": "Shanghai Conservatory of Music",
+          "orcid": null,
+          "given_name": "Jiawei",
+          "family_name": "Su"
+        },
+        {
+          "affiliation": "Shanghai Conservatory of Music",
+          "orcid": null,
+          "given_name": "Fan",
+          "family_name": "Shi"
+        },
+        {
+          "affiliation": "Shanghai Conservatory of Music",
+          "orcid": null,
+          "given_name": "Hao",
+          "family_name": "Liu"
+        }
+      ]
+    },
+    {
       "doi": "10.71113/jcsis.v3i1.471",
       "title": "Academic, Social, and Institutional Adaptation of Turkish Graduate Students in U.S. Higher Education",
       "hasAbstract": true,
@@ -820,27 +841,6 @@
           "family_name": "Hu"
         }
       ]
-    },
-    {
-      "doi": "10.71113/jcsis.2025v2i1.1-18",
-      "title": "Reverse Teacher Questioning Strategy to Enlarge ZPD! ---- A New Approach to Improve Differentiated Classroom",
-      "hasAbstract": true,
-      "referenceCount": 0,
-      "hasLicense": true,
-      "hasArchive": false,
-      "documentType": "journal-article",
-      "publishedDate": "2025-01-05",
-      "depositDate": "2025-01-06",
-      "issueOrPeriod": "v2i1",
-      "containerTitle": "Journal of Current Social Issues Studies",
-      "authors": [
-        {
-          "affiliation": null,
-          "orcid": null,
-          "given_name": "Yunuo",
-          "family_name": "Feng"
-        }
-      ]
     }
   ],
   "sample_adequacy": {
@@ -860,7 +860,7 @@
   },
   "doi_resolution_checks": [
     {
-      "doi": "10.71113/jcsis.v3i2.597",
+      "doi": "10.71113/jcsis.v3i2.495",
       "resolved": true,
       "http_status": 302,
       "error": null
@@ -935,5 +935,5 @@
   "frequency_disclosed": "unknown",
   "first_publication_date_used": "2024-12-05",
   "works_methodology_version": "WORKS-1.0",
-  "snapshot_date": "2026-11-07"
+  "snapshot_date": "2026-12-07"
 }

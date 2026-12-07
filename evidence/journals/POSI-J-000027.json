@@ -140,6 +140,11 @@
       "http_status": 200
     },
     {
+      "url": "https://ojs.shiharr.com/index.php/rae/article/view/2148",
+      "fetch_status": "ok",
+      "http_status": 200
+    },
+    {
       "url": "https://ojs.shiharr.com/index.php/rae/gateway/plugin/WebFeedGatewayPlugin/atom",
       "fetch_status": "ok",
       "http_status": 200
@@ -190,9 +195,9 @@
       "http_status": 200
     },
     {
-      "url": "https://ojs.shiharr.com/index.php/rae/about/%7B$submissionGuidelinesUrl%7D",
-      "fetch_status": "not_found",
-      "http_status": 404
+      "url": "https://ojs.shiharr.com/index.php/index/forAuthors",
+      "fetch_status": "ok",
+      "http_status": 200
     },
     {
       "url": "https://ojs.shiharr.com/index.php/rae/user/setLocale/zh_CN?source=%2Findex.php%2Frae%2Fabout%2Fsubmissions",
@@ -216,140 +221,140 @@
       "weight": 2,
       "status": "met",
       "source_url": "https://ojs.shiharr.com/index.php/rae/about/submissions",
-      "retrieved_at": "2026-11-07T10:46:04.208Z"
+      "retrieved_at": "2026-12-07T14:34:03.270Z"
     },
     {
       "id": "editorial_board_public",
       "weight": 3,
       "status": "not_met",
       "source_url": "https://ojs.shiharr.com/index.php/rae",
-      "retrieved_at": "2026-11-07T10:46:03.475Z"
+      "retrieved_at": "2026-12-07T14:34:01.709Z"
     },
     {
       "id": "editor_identity_affiliation_verifiable",
       "weight": 2,
       "status": "not_met",
       "source_url": "https://ojs.shiharr.com/index.php/rae",
-      "retrieved_at": "2026-11-07T10:46:03.475Z"
+      "retrieved_at": "2026-12-07T14:34:01.709Z"
     },
     {
       "id": "peer_review_process_disclosed",
       "weight": 4,
       "status": "met",
       "source_url": "https://ojs.shiharr.com/index.php/rae/about/submissions",
-      "retrieved_at": "2026-11-07T10:46:04.208Z"
+      "retrieved_at": "2026-12-07T14:34:03.270Z"
     },
     {
       "id": "reviewer_editorial_guidelines",
       "weight": 2,
       "status": "not_met",
       "source_url": "https://ojs.shiharr.com/index.php/rae",
-      "retrieved_at": "2026-11-07T10:46:03.475Z"
+      "retrieved_at": "2026-12-07T14:34:01.709Z"
     },
     {
       "id": "complaints_appeals",
       "weight": 2,
       "status": "not_met",
       "source_url": "https://ojs.shiharr.com/index.php/rae",
-      "retrieved_at": "2026-11-07T10:46:03.475Z"
+      "retrieved_at": "2026-12-07T14:34:01.709Z"
     },
     {
       "id": "publication_ethics_policy",
       "weight": 3,
       "status": "not_met",
       "source_url": "https://ojs.shiharr.com/index.php/rae",
-      "retrieved_at": "2026-11-07T10:46:03.475Z"
+      "retrieved_at": "2026-12-07T14:34:01.709Z"
     },
     {
       "id": "corrections_retractions_policy",
       "weight": 3,
       "status": "not_met",
       "source_url": "https://ojs.shiharr.com/index.php/rae",
-      "retrieved_at": "2026-11-07T10:46:03.475Z"
+      "retrieved_at": "2026-12-07T14:34:01.709Z"
     },
     {
       "id": "authorship_contributorship_policy",
       "weight": 2,
       "status": "not_met",
       "source_url": "https://ojs.shiharr.com/index.php/rae",
-      "retrieved_at": "2026-11-07T10:46:03.475Z"
+      "retrieved_at": "2026-12-07T14:34:01.709Z"
     },
     {
       "id": "conflict_of_interest_policy",
       "weight": 2,
       "status": "not_met",
       "source_url": "https://ojs.shiharr.com/index.php/rae",
-      "retrieved_at": "2026-11-07T10:46:03.475Z"
+      "retrieved_at": "2026-12-07T14:34:01.709Z"
     },
     {
       "id": "plagiarism_similarity_policy",
       "weight": 2,
       "status": "not_met",
       "source_url": "https://ojs.shiharr.com/index.php/rae",
-      "retrieved_at": "2026-11-07T10:46:03.475Z"
+      "retrieved_at": "2026-12-07T14:34:01.709Z"
     },
     {
       "id": "human_animal_ethics_consent",
       "weight": 1,
       "status": "not_met",
       "source_url": "https://ojs.shiharr.com/index.php/rae",
-      "retrieved_at": "2026-11-07T10:46:03.475Z"
+      "retrieved_at": "2026-12-07T14:34:01.709Z"
     },
     {
       "id": "data_availability_sharing",
       "weight": 1,
       "status": "not_met",
       "source_url": "https://ojs.shiharr.com/index.php/rae",
-      "retrieved_at": "2026-11-07T10:46:03.475Z"
+      "retrieved_at": "2026-12-07T14:34:01.709Z"
     },
     {
       "id": "ai_use_policy",
       "weight": 1,
       "status": "not_met",
       "source_url": "https://ojs.shiharr.com/index.php/rae",
-      "retrieved_at": "2026-11-07T10:46:03.475Z"
+      "retrieved_at": "2026-12-07T14:34:01.709Z"
     },
     {
       "id": "fee_disclosure",
       "weight": 2,
       "status": "not_met",
       "source_url": "https://ojs.shiharr.com/index.php/rae",
-      "retrieved_at": "2026-11-07T10:46:03.475Z"
+      "retrieved_at": "2026-12-07T14:34:01.709Z"
     },
     {
       "id": "copyright_licensing",
       "weight": 2,
-      "status": "not_met",
-      "source_url": "https://ojs.shiharr.com/index.php/rae",
-      "retrieved_at": "2026-11-07T10:46:03.475Z"
+      "status": "met",
+      "source_url": "https://ojs.shiharr.com/index.php/rae/article/view/2148",
+      "retrieved_at": "2026-12-07T14:34:07.002Z"
     },
     {
       "id": "access_model_disclosure",
       "weight": 1,
       "status": "met",
       "source_url": "https://ojs.shiharr.com/index.php/rae/about",
-      "retrieved_at": "2026-11-07T10:46:03.475Z"
+      "retrieved_at": "2026-12-07T14:34:01.710Z"
     },
     {
       "id": "publisher_ownership_contact",
       "weight": 2,
       "status": "met",
       "source_url": "https://ojs.shiharr.com/index.php/rae/about/contact",
-      "retrieved_at": "2026-11-07T10:46:07.634Z"
+      "retrieved_at": "2026-12-07T14:34:07.002Z"
     },
     {
       "id": "author_guidelines",
       "weight": 1,
       "status": "met",
       "source_url": "https://ojs.shiharr.com/index.php/rae/about/submissions",
-      "retrieved_at": "2026-11-07T10:46:04.208Z"
+      "retrieved_at": "2026-12-07T14:34:03.270Z"
     },
     {
       "id": "advertising_sponsorship_disclosure",
       "weight": 1,
       "status": "not_met",
       "source_url": "https://ojs.shiharr.com/index.php/rae",
-      "retrieved_at": "2026-11-07T10:46:03.475Z"
+      "retrieved_at": "2026-12-07T14:34:01.709Z"
     },
     {
       "id": "other_applicable_terms",
@@ -361,8 +366,8 @@
   ],
   "crossref_evidence": {
     "articles": 28,
-    "since": "2023-11-07",
-    "until": "2026-11-07",
+    "since": "2023-12-07",
+    "until": "2026-12-07",
     "failed": false,
     "attempts": [
       {
@@ -400,12 +405,12 @@
       }
     },
     "transparency": {
-      "score": 4.44,
+      "score": 6.67,
       "coverage": {
         "coverage_percent": 100,
         "applicable_weight": 9,
         "resolved_weight": 9,
-        "met_weight": 4,
+        "met_weight": 6,
         "not_applicable_weight": 1
       }
     }
@@ -414,12 +419,12 @@
     "coverage_percent": 100,
     "applicable_weight": 39,
     "resolved_weight": 39,
-    "met_weight": 10,
+    "met_weight": 12,
     "not_applicable_weight": 1
   },
   "site_evidence_coverage_percent": 100,
   "evidence_methodology_version": "EC-1.1",
-  "snapshot_date": "2026-11-07",
+  "snapshot_date": "2026-12-07",
   "evidence_snapshot_status": "complete",
   "recrawl_required": false
 }

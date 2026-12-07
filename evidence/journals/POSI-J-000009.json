@@ -380,141 +380,141 @@
       "id": "aims_scope_explicit",
       "weight": 2,
       "status": "met",
-      "source_url": "https://journals.panorama-sg.com/Resonance/mission-scope",
-      "retrieved_at": "2026-11-07T10:42:48.051Z"
+      "source_url": "https://journals.panorama-sg.com/Resonance/submission-guidelines",
+      "retrieved_at": "2026-12-07T14:19:20.120Z"
     },
     {
       "id": "editorial_board_public",
       "weight": 3,
       "status": "met",
       "source_url": "https://journals.panorama-sg.com/Resonance/editorial-board",
-      "retrieved_at": "2026-11-07T10:42:38.025Z"
+      "retrieved_at": "2026-12-07T14:19:09.758Z"
     },
     {
       "id": "editor_identity_affiliation_verifiable",
       "weight": 2,
       "status": "met",
       "source_url": "https://journals.panorama-sg.com/Resonance/editorial-board",
-      "retrieved_at": "2026-11-07T10:42:38.025Z"
+      "retrieved_at": "2026-12-07T14:19:09.758Z"
     },
     {
       "id": "peer_review_process_disclosed",
       "weight": 4,
       "status": "met",
       "source_url": "https://journals.panorama-sg.com/Resonance/submission-guidelines",
-      "retrieved_at": "2026-11-07T10:42:48.052Z"
+      "retrieved_at": "2026-12-07T14:19:20.120Z"
     },
     {
       "id": "reviewer_editorial_guidelines",
       "weight": 2,
       "status": "not_met",
       "source_url": "https://journals.panorama-sg.com/Resonance",
-      "retrieved_at": "2026-11-07T10:42:36.730Z"
+      "retrieved_at": "2026-12-07T14:19:08.395Z"
     },
     {
       "id": "complaints_appeals",
       "weight": 2,
       "status": "met",
       "source_url": "https://journals.panorama-sg.com/Resonance/publication-ethics",
-      "retrieved_at": "2026-11-07T10:42:39.211Z"
+      "retrieved_at": "2026-12-07T14:19:10.901Z"
     },
     {
       "id": "publication_ethics_policy",
       "weight": 3,
       "status": "met",
       "source_url": "https://journals.panorama-sg.com/Resonance/publication-ethics",
-      "retrieved_at": "2026-11-07T10:42:39.211Z"
+      "retrieved_at": "2026-12-07T14:19:10.901Z"
     },
     {
       "id": "corrections_retractions_policy",
       "weight": 3,
       "status": "met",
       "source_url": "https://journals.panorama-sg.com/Resonance/publication-ethics",
-      "retrieved_at": "2026-11-07T10:42:39.211Z"
+      "retrieved_at": "2026-12-07T14:19:10.901Z"
     },
     {
       "id": "authorship_contributorship_policy",
       "weight": 2,
       "status": "met",
       "source_url": "https://journals.panorama-sg.com/Resonance/publication-ethics",
-      "retrieved_at": "2026-11-07T10:42:39.211Z"
+      "retrieved_at": "2026-12-07T14:19:10.901Z"
     },
     {
       "id": "conflict_of_interest_policy",
       "weight": 2,
       "status": "met",
       "source_url": "https://journals.panorama-sg.com/Resonance/publication-ethics",
-      "retrieved_at": "2026-11-07T10:42:39.211Z"
+      "retrieved_at": "2026-12-07T14:19:10.901Z"
     },
     {
       "id": "plagiarism_similarity_policy",
       "weight": 2,
       "status": "met",
       "source_url": "https://journals.panorama-sg.com/Resonance/plagiarism-policy",
-      "retrieved_at": "2026-11-07T10:42:49.435Z"
+      "retrieved_at": "2026-12-07T14:19:21.315Z"
     },
     {
       "id": "human_animal_ethics_consent",
       "weight": 1,
       "status": "met",
       "source_url": "https://journals.panorama-sg.com/Resonance/publication-ethics",
-      "retrieved_at": "2026-11-07T10:42:39.211Z"
+      "retrieved_at": "2026-12-07T14:19:10.901Z"
     },
     {
       "id": "data_availability_sharing",
       "weight": 1,
       "status": "met",
       "source_url": "https://journals.panorama-sg.com/Resonance/publication-ethics",
-      "retrieved_at": "2026-11-07T10:42:39.211Z"
+      "retrieved_at": "2026-12-07T14:19:10.901Z"
     },
     {
       "id": "ai_use_policy",
       "weight": 1,
       "status": "met",
       "source_url": "https://journals.panorama-sg.com/Resonance/publication-ethics",
-      "retrieved_at": "2026-11-07T10:42:39.211Z"
+      "retrieved_at": "2026-12-07T14:19:10.901Z"
     },
     {
       "id": "fee_disclosure",
       "weight": 2,
       "status": "met",
       "source_url": "https://journals.panorama-sg.com/Resonance/article-processing-charges-apc",
-      "retrieved_at": "2026-11-07T10:42:49.435Z"
+      "retrieved_at": "2026-12-07T14:19:21.316Z"
     },
     {
       "id": "copyright_licensing",
       "weight": 2,
       "status": "met",
       "source_url": "https://journals.panorama-sg.com/Resonance",
-      "retrieved_at": "2026-11-07T10:42:36.730Z"
+      "retrieved_at": "2026-12-07T14:19:08.395Z"
     },
     {
       "id": "access_model_disclosure",
       "weight": 1,
       "status": "met",
       "source_url": "https://journals.panorama-sg.com/Resonance/article-processing-charges-apc",
-      "retrieved_at": "2026-11-07T10:42:49.435Z"
+      "retrieved_at": "2026-12-07T14:19:21.316Z"
     },
     {
       "id": "publisher_ownership_contact",
       "weight": 2,
       "status": "not_met",
       "source_url": "https://journals.panorama-sg.com/Resonance",
-      "retrieved_at": "2026-11-07T10:42:36.730Z"
+      "retrieved_at": "2026-12-07T14:19:08.395Z"
     },
     {
       "id": "author_guidelines",
       "weight": 1,
       "status": "met",
       "source_url": "https://journals.panorama-sg.com/Resonance/submission-guidelines",
-      "retrieved_at": "2026-11-07T10:42:48.052Z"
+      "retrieved_at": "2026-12-07T14:19:20.120Z"
     },
     {
       "id": "advertising_sponsorship_disclosure",
       "weight": 1,
       "status": "met",
       "source_url": "https://journals.panorama-sg.com/Resonance/publication-ethics",
-      "retrieved_at": "2026-11-07T10:42:39.211Z"
+      "retrieved_at": "2026-12-07T14:19:10.901Z"
     },
     {
       "id": "other_applicable_terms",
@@ -525,9 +525,9 @@
     }
   ],
   "crossref_evidence": {
-    "articles": 20,
-    "since": "2023-11-07",
-    "until": "2026-11-07",
+    "articles": 21,
+    "since": "2023-12-07",
+    "until": "2026-12-07",
     "failed": false,
     "attempts": [
       {
@@ -537,9 +537,9 @@
       }
     ],
     "item_shares": {
-      "articles": 20,
+      "articles": 21,
       "copyright_licensing": 0,
-      "corrections_retractions_policy": 0.05
+      "corrections_retractions_policy": 0.048
     },
     "upgraded": []
   },
@@ -584,7 +584,7 @@
   },
   "site_evidence_coverage_percent": 100,
   "evidence_methodology_version": "EC-1.1",
-  "snapshot_date": "2026-11-07",
+  "snapshot_date": "2026-12-07",
   "evidence_snapshot_status": "complete",
   "recrawl_required": false
 }

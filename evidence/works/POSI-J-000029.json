@@ -5,33 +5,51 @@
   "issn_queried": "3030-5322",
   "crossref_status": 200,
   "works_source": "crossref",
-  "total_results": 39,
-  "works_fetched": 39,
+  "total_results": 48,
+  "works_fetched": 48,
   "article_sample": [
     {
-      "doi": "10.64744/tjiss.2026.332",
-      "title": "&lt;b&gt;Developmental Characteristics of Achievement Motivation and Its Longitudinal Relations with Social Support Among Undergraduates: A Three-Wave Study&lt;/b&gt;",
+      "doi": "10.64744/tjiss.2026.313",
+      "title": "&lt;b&gt;Explaining Organizational Decoupling through Informal Governance: A Latent Mediation Model of Academic Discipline&lt;/b&gt;",
       "hasAbstract": true,
       "referenceCount": 0,
       "hasLicense": true,
       "hasArchive": false,
       "documentType": "journal-article",
-      "publishedDate": "2026-10-08",
-      "depositDate": "2026-10-27",
+      "publishedDate": "2026-12-03",
+      "depositDate": "2026-11-06",
       "issueOrPeriod": "v2i4",
       "containerTitle": "The Journal of Interactive Social Sciences",
       "authors": [
         {
           "affiliation": null,
           "orcid": null,
-          "given_name": "Aohan",
-          "family_name": "Li"
+          "given_name": "Han Xia",
+          "family_name": "Wang"
         },
         {
           "affiliation": null,
           "orcid": null,
-          "given_name": "Ying",
-          "family_name": "Zhan"
+          "given_name": "Jiali",
+          "family_name": "Yan"
+        },
+        {
+          "affiliation": null,
+          "orcid": null,
+          "given_name": "Yahui",
+          "family_name": "Tian"
+        },
+        {
+          "affiliation": null,
+          "orcid": null,
+          "given_name": "Shangxuan",
+          "family_name": "Tong"
+        },
+        {
+          "affiliation": null,
+          "orcid": null,
+          "given_name": "Jiaheng",
+          "family_name": "Niu"
         }
       ]
     },
@@ -194,7 +212,7 @@
       "hasArchive": false,
       "documentType": "journal-article",
       "publishedDate": "2025-03-16",
-      "depositDate": "2025-08-29",
+      "depositDate": "2026-12-04",
       "issueOrPeriod": "v1i1",
       "containerTitle": "THE JOURNAL OF INTERACTIVE SOCIAL SCIENCES",
       "authors": [
@@ -215,6 +233,51 @@
           "orcid": null,
           "given_name": "Weiyin",
           "family_name": "Lu"
+        }
+      ]
+    },
+    {
+      "doi": "10.64744/tjiss.2026.312",
+      "title": "&lt;b&gt;Institutional Work-Driven Transformation among Chinese University Students: A Conceptual Model of Loose Coupling and Academic Resilience&lt;/b&gt;",
+      "hasAbstract": true,
+      "referenceCount": 0,
+      "hasLicense": true,
+      "hasArchive": false,
+      "documentType": "journal-article",
+      "publishedDate": "2026-12-03",
+      "depositDate": "2026-11-06",
+      "issueOrPeriod": "v2i4",
+      "containerTitle": "The Journal of Interactive Social Sciences",
+      "authors": [
+        {
+          "affiliation": null,
+          "orcid": null,
+          "given_name": "Jiali",
+          "family_name": "Yan"
+        },
+        {
+          "affiliation": null,
+          "orcid": null,
+          "given_name": "Hanxia",
+          "family_name": "Wang"
+        },
+        {
+          "affiliation": null,
+          "orcid": null,
+          "given_name": "Zhoushi",
+          "family_name": "Yan"
+        },
+        {
+          "affiliation": null,
+          "orcid": null,
+          "given_name": "Yahui",
+          "family_name": "Tian"
+        },
+        {
+          "affiliation": null,
+          "orcid": null,
+          "given_name": "Jiaheng",
+          "family_name": "Niu"
         }
       ]
     },
@@ -384,6 +447,27 @@
       ]
     },
     {
+      "doi": "10.64744/tjiss.2026.308",
+      "title": "Strategic and Cultural Antecedents of Supply Chain Digitalization and Supply Chain Performance: The Mediating Role of Supply Chain Resilience in Chinese B2C E-Commerce",
+      "hasAbstract": true,
+      "referenceCount": 0,
+      "hasLicense": true,
+      "hasArchive": false,
+      "documentType": "journal-article",
+      "publishedDate": "2026-12-02",
+      "depositDate": "2026-09-21",
+      "issueOrPeriod": "v2i4",
+      "containerTitle": "The Journal of Interactive Social Sciences",
+      "authors": [
+        {
+          "affiliation": null,
+          "orcid": null,
+          "given_name": "Yunqi",
+          "family_name": "Huang"
+        }
+      ]
+    },
+    {
       "doi": "10.64744/tjiss.2026.317",
       "title": "&lt;b&gt;A Study on Pathways for Cultivating Aesthetic Expression Skills in the Course “Rendering Techniques for Product Design” in the Context of Digital and Intelligent Transformation&lt;/b&gt;",
       "hasAbstract": true,
@@ -548,7 +632,7 @@
       "hasArchive": false,
       "documentType": "journal-article",
       "publishedDate": "2025-03-16",
-      "depositDate": "2025-08-29",
+      "depositDate": "2026-12-04",
       "issueOrPeriod": "v1i1",
       "containerTitle": "THE JOURNAL OF INTERACTIVE SOCIAL SCIENCES",
       "authors": [
@@ -557,6 +641,51 @@
           "orcid": null,
           "given_name": "Ziyi",
           "family_name": "Zhang"
+        }
+      ]
+    },
+    {
+      "doi": "10.64744/tjiss.2026.307",
+      "title": "&lt;b&gt;Integrating Teacher-school Interaction, Organizational Interactive Support, and Educational Behavioral Management: A Multi-level Conceptual Framework&lt;/b&gt;",
+      "hasAbstract": true,
+      "referenceCount": 0,
+      "hasLicense": true,
+      "hasArchive": false,
+      "documentType": "journal-article",
+      "publishedDate": "2026-12-02",
+      "depositDate": "2026-09-21",
+      "issueOrPeriod": "v2i4",
+      "containerTitle": "The Journal of Interactive Social Sciences",
+      "authors": [
+        {
+          "affiliation": null,
+          "orcid": null,
+          "given_name": "Guibin",
+          "family_name": "Bai"
+        },
+        {
+          "affiliation": null,
+          "orcid": null,
+          "given_name": "Mingxuan",
+          "family_name": "Wu"
+        },
+        {
+          "affiliation": null,
+          "orcid": null,
+          "given_name": "Yun",
+          "family_name": "Xing"
+        },
+        {
+          "affiliation": null,
+          "orcid": null,
+          "given_name": "Qiyi",
+          "family_name": "Jiang"
+        },
+        {
+          "affiliation": null,
+          "orcid": null,
+          "given_name": "Zhengyang",
+          "family_name": "Zhao"
         }
       ]
     },
@@ -694,129 +823,6 @@
           "family_name": "Huang"
         }
       ]
-    },
-    {
-      "doi": "10.64744/tjiss.2025.23",
-      "title": "&lt;b&gt;Green Management of Sports Events from a Twin Transformation Perspective How Digitalization Empowers Sustainable Events&lt;/b&gt;",
-      "hasAbstract": true,
-      "referenceCount": 0,
-      "hasLicense": true,
-      "hasArchive": false,
-      "documentType": "journal-article",
-      "publishedDate": "2025-06-08",
-      "depositDate": "2025-12-27",
-      "issueOrPeriod": "v1i2",
-      "containerTitle": "THE JOURNAL OF INTERACTIVE SOCIAL SCIENCES",
-      "authors": [
-        {
-          "affiliation": null,
-          "orcid": null,
-          "given_name": "Yuhang",
-          "family_name": "Zhang"
-        },
-        {
-          "affiliation": null,
-          "orcid": null,
-          "given_name": "Tongxin",
-          "family_name": "Song"
-        },
-        {
-          "affiliation": null,
-          "orcid": null,
-          "given_name": "Dexin",
-          "family_name": "Feng"
-        },
-        {
-          "affiliation": "Chongqing Yongchuan District Culture and Tourism Development Commission",
-          "orcid": null,
-          "given_name": "Zhengxiao",
-          "family_name": "Huang"
-        },
-        {
-          "affiliation": null,
-          "orcid": null,
-          "given_name": "Zijun",
-          "family_name": "Lei"
-        }
-      ]
-    },
-    {
-      "doi": "10.64744/tjiss.2025.3",
-      "title": "Childhood Focalization and Folk Locality: Literary Value in Old Things in the South of the City",
-      "hasAbstract": true,
-      "referenceCount": 0,
-      "hasLicense": true,
-      "hasArchive": false,
-      "documentType": "journal-article",
-      "publishedDate": "2025-03-16",
-      "depositDate": "2025-08-29",
-      "issueOrPeriod": "v1i1",
-      "containerTitle": "THE JOURNAL OF INTERACTIVE SOCIAL SCIENCES",
-      "authors": [
-        {
-          "affiliation": "Fuzhou University of International Studies and Trade",
-          "orcid": null,
-          "given_name": "Feiyan",
-          "family_name": "Xu"
-        },
-        {
-          "affiliation": null,
-          "orcid": null,
-          "given_name": "Haoyu",
-          "family_name": "Liu"
-        },
-        {
-          "affiliation": null,
-          "orcid": null,
-          "given_name": "Jie",
-          "family_name": "Qin"
-        }
-      ]
-    },
-    {
-      "doi": "10.64744/tjiss.2026.253",
-      "title": "A Study on the Design of Portable Hand Exercise Toys for the Elderly Based on Multisensory Interaction",
-      "hasAbstract": true,
-      "referenceCount": 0,
-      "hasLicense": true,
-      "hasArchive": false,
-      "documentType": "journal-article",
-      "publishedDate": "2026-09-01",
-      "depositDate": "2026-07-03",
-      "issueOrPeriod": "v2i3",
-      "containerTitle": "The Journal of Interactive Social Sciences",
-      "authors": [
-        {
-          "affiliation": null,
-          "orcid": null,
-          "given_name": null,
-          "family_name": "Junquan Zhu"
-        },
-        {
-          "affiliation": null,
-          "orcid": null,
-          "given_name": null,
-          "family_name": "Shishuo Zheng"
-        },
-        {
-          "affiliation": null,
-          "orcid": null,
-          "given_name": null,
-          "family_name": "Siying Fang"
-        },
-        {
-          "affiliation": null,
-          "orcid": null,
-          "given_name": null,
-          "family_name": "Hongling Jiang"
-        },
-        {
-          "affiliation": null,
-          "orcid": null,
-          "given_name": null,
-          "family_name": "Hong Li"
-        }
-      ]
     }
   ],
   "sample_adequacy": {
@@ -836,7 +842,7 @@
   },
   "doi_resolution_checks": [
     {
-      "doi": "10.64744/tjiss.2026.332",
+      "doi": "10.64744/tjiss.2026.313",
       "resolved": true,
       "http_status": 302,
       "error": null
@@ -884,13 +890,13 @@
       "error": null
     },
     {
-      "doi": "10.64744/tjiss.2026.257",
+      "doi": "10.64744/tjiss.2026.312",
       "resolved": true,
       "http_status": 302,
       "error": null
     },
     {
-      "doi": "10.64744/tjiss.2026.238",
+      "doi": "10.64744/tjiss.2026.257",
       "resolved": true,
       "http_status": 302,
       "error": null
@@ -904,17 +910,17 @@
   },
   "publishing_stability": {
     "cadence": {
-      "expectedWindows": 6,
-      "metWindows": 6
+      "expectedWindows": 7,
+      "metWindows": 7
     },
     "continuity": {
       "totalWindows": 7,
       "activeWindows": 7
     },
-    "deposit_timeliness": "not_met"
+    "deposit_timeliness": "met"
   },
   "frequency_disclosed": "unknown",
   "first_publication_date_used": "2025-03-16",
   "works_methodology_version": "WORKS-1.0",
-  "snapshot_date": "2026-11-07"
+  "snapshot_date": "2026-12-07"
 }
