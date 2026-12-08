@@ -145,11 +145,6 @@
       "http_status": 200
     },
     {
-      "url": "https://ojs.shiharr.com/index.php/smn/about/%7B$submissionGuidelinesUrl%7D",
-      "fetch_status": "not_found",
-      "http_status": 404
-    },
-    {
       "url": "https://ojs.shiharr.com/index.php/smn/user/register?source=%2Findex.php%2Fsmn%2Fsubmissions",
       "fetch_status": "ok",
       "http_status": 200
@@ -161,140 +156,140 @@
       "weight": 2,
       "status": "met",
       "source_url": "https://ojs.shiharr.com/index.php/smn/about/submissions",
-      "retrieved_at": "2026-11-07T10:45:26.462Z"
+      "retrieved_at": "2026-12-07T14:30:28.850Z"
     },
     {
       "id": "editorial_board_public",
       "weight": 3,
       "status": "met",
       "source_url": "https://ojs.shiharr.com/index.php/smn/about/editorialTeam",
-      "retrieved_at": "2026-11-07T10:45:25.709Z"
+      "retrieved_at": "2026-12-07T14:30:26.745Z"
     },
     {
       "id": "editor_identity_affiliation_verifiable",
       "weight": 2,
       "status": "met",
       "source_url": "https://ojs.shiharr.com/index.php/smn/about/editorialTeam",
-      "retrieved_at": "2026-11-07T10:45:25.709Z"
+      "retrieved_at": "2026-12-07T14:30:26.745Z"
     },
     {
       "id": "peer_review_process_disclosed",
       "weight": 4,
       "status": "met",
       "source_url": "https://ojs.shiharr.com/index.php/smn/about/submissions",
-      "retrieved_at": "2026-11-07T10:45:26.462Z"
+      "retrieved_at": "2026-12-07T14:30:28.850Z"
     },
     {
       "id": "reviewer_editorial_guidelines",
       "weight": 2,
       "status": "not_met",
       "source_url": "https://ojs.shiharr.com/index.php/smn",
-      "retrieved_at": "2026-11-07T10:45:25.708Z"
+      "retrieved_at": "2026-12-07T14:30:26.743Z"
     },
     {
       "id": "complaints_appeals",
       "weight": 2,
       "status": "not_met",
       "source_url": "https://ojs.shiharr.com/index.php/smn",
-      "retrieved_at": "2026-11-07T10:45:25.708Z"
+      "retrieved_at": "2026-12-07T14:30:26.743Z"
     },
     {
       "id": "publication_ethics_policy",
       "weight": 3,
       "status": "met",
       "source_url": "https://ojs.shiharr.com/index.php/smn",
-      "retrieved_at": "2026-11-07T10:45:25.708Z"
+      "retrieved_at": "2026-12-07T14:30:26.743Z"
     },
     {
       "id": "corrections_retractions_policy",
       "weight": 3,
       "status": "not_met",
       "source_url": "https://ojs.shiharr.com/index.php/smn",
-      "retrieved_at": "2026-11-07T10:45:25.708Z"
+      "retrieved_at": "2026-12-07T14:30:26.743Z"
     },
     {
       "id": "authorship_contributorship_policy",
       "weight": 2,
       "status": "not_met",
       "source_url": "https://ojs.shiharr.com/index.php/smn",
-      "retrieved_at": "2026-11-07T10:45:25.708Z"
+      "retrieved_at": "2026-12-07T14:30:26.743Z"
     },
     {
       "id": "conflict_of_interest_policy",
       "weight": 2,
       "status": "not_met",
       "source_url": "https://ojs.shiharr.com/index.php/smn",
-      "retrieved_at": "2026-11-07T10:45:25.708Z"
+      "retrieved_at": "2026-12-07T14:30:26.743Z"
     },
     {
       "id": "plagiarism_similarity_policy",
       "weight": 2,
       "status": "met",
       "source_url": "https://ojs.shiharr.com/index.php/smn/about/submissions",
-      "retrieved_at": "2026-11-07T10:45:26.462Z"
+      "retrieved_at": "2026-12-07T14:30:28.850Z"
     },
     {
       "id": "human_animal_ethics_consent",
       "weight": 1,
       "status": "met",
       "source_url": "https://ojs.shiharr.com/index.php/smn/about/submissions",
-      "retrieved_at": "2026-11-07T10:45:26.462Z"
+      "retrieved_at": "2026-12-07T14:30:28.850Z"
     },
     {
       "id": "data_availability_sharing",
       "weight": 1,
       "status": "not_met",
       "source_url": "https://ojs.shiharr.com/index.php/smn",
-      "retrieved_at": "2026-11-07T10:45:25.708Z"
+      "retrieved_at": "2026-12-07T14:30:26.743Z"
     },
     {
       "id": "ai_use_policy",
       "weight": 1,
       "status": "not_met",
       "source_url": "https://ojs.shiharr.com/index.php/smn",
-      "retrieved_at": "2026-11-07T10:45:25.708Z"
+      "retrieved_at": "2026-12-07T14:30:26.743Z"
     },
     {
       "id": "fee_disclosure",
       "weight": 2,
       "status": "not_met",
       "source_url": "https://ojs.shiharr.com/index.php/smn",
-      "retrieved_at": "2026-11-07T10:45:25.708Z"
+      "retrieved_at": "2026-12-07T14:30:26.743Z"
     },
     {
       "id": "copyright_licensing",
       "weight": 2,
       "status": "met",
       "source_url": "https://ojs.shiharr.com/index.php/smn/about/submissions",
-      "retrieved_at": "2026-11-07T10:45:26.462Z"
+      "retrieved_at": "2026-12-07T14:30:28.850Z"
     },
     {
       "id": "access_model_disclosure",
       "weight": 1,
       "status": "met",
       "source_url": "https://ojs.shiharr.com/index.php/smn",
-      "retrieved_at": "2026-11-07T10:45:25.708Z"
+      "retrieved_at": "2026-12-07T14:30:26.743Z"
     },
     {
       "id": "publisher_ownership_contact",
       "weight": 2,
       "status": "met",
       "source_url": "https://ojs.shiharr.com/index.php/smn/about/contact",
-      "retrieved_at": "2026-11-07T10:45:29.913Z"
+      "retrieved_at": "2026-12-07T14:30:32.629Z"
     },
     {
       "id": "author_guidelines",
       "weight": 1,
       "status": "met",
       "source_url": "https://ojs.shiharr.com/index.php/smn/about/submissions",
-      "retrieved_at": "2026-11-07T10:45:26.462Z"
+      "retrieved_at": "2026-12-07T14:30:28.850Z"
     },
     {
       "id": "advertising_sponsorship_disclosure",
       "weight": 1,
       "status": "not_met",
       "source_url": "https://ojs.shiharr.com/index.php/smn",
-      "retrieved_at": "2026-11-07T10:45:25.708Z"
+      "retrieved_at": "2026-12-07T14:30:26.743Z"
     },
     {
       "id": "other_applicable_terms",
@@ -306,12 +301,17 @@
   ],
   "crossref_evidence": {
     "articles": 9,
-    "since": "2023-11-07",
-    "until": "2026-11-07",
+    "since": "2023-12-07",
+    "until": "2026-12-07",
     "failed": false,
     "attempts": [
       {
         "issn": "3106-3713",
+        "status": null,
+        "error": "The operation was aborted due to timeout"
+      },
+      {
+        "issn": "3106-3659",
         "status": 200,
         "error": null
       }
@@ -364,7 +364,7 @@
   },
   "site_evidence_coverage_percent": 100,
   "evidence_methodology_version": "EC-1.1",
-  "snapshot_date": "2026-11-07",
+  "snapshot_date": "2026-12-07",
   "evidence_snapshot_status": "complete",
   "recrawl_required": false
 }

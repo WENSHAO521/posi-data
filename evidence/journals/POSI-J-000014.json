@@ -26,8 +26,8 @@
     },
     {
       "url": "https://atripress.org/index.php/jcsis/about/editorialMasthead",
-      "fetch_status": "ok",
-      "http_status": 200
+      "fetch_status": "forbidden",
+      "http_status": 403
     },
     {
       "url": "https://atripress.org/index.php/jcsis/about/submissions",
@@ -195,11 +195,6 @@
       "http_status": 200
     },
     {
-      "url": "https://atripress.org/jcsis/about/editorialHistory",
-      "fetch_status": "ok",
-      "http_status": 200
-    },
-    {
       "url": "https://atripress.org/index.php/index/Charge",
       "fetch_status": "ok",
       "http_status": 200
@@ -220,6 +215,11 @@
       "http_status": 200
     },
     {
+      "url": "https://atripress.org/jcsis/about/editorialHistory",
+      "fetch_status": "ok",
+      "http_status": 200
+    },
+    {
       "url": "https://atripress.org/jcsis/user/register?source=%2Findex.php%2Fjcsis%2Fsubmissions",
       "fetch_status": "ok",
       "http_status": 200
@@ -231,140 +231,140 @@
       "weight": 2,
       "status": "met",
       "source_url": "https://atripress.org/index.php/jcsis",
-      "retrieved_at": "2026-11-07T10:44:14.948Z"
+      "retrieved_at": "2026-12-07T14:23:27.583Z"
     },
     {
       "id": "editorial_board_public",
       "weight": 3,
       "status": "met",
-      "source_url": "https://atripress.org/index.php/jcsis/about/editorialMasthead",
-      "retrieved_at": "2026-11-07T10:44:16.252Z"
+      "source_url": "https://atripress.org/jcsis/about/editorialMasthead",
+      "retrieved_at": "2026-12-07T14:23:38.818Z"
     },
     {
       "id": "editor_identity_affiliation_verifiable",
       "weight": 2,
       "status": "met",
       "source_url": "https://atripress.org/jcsis/editors",
-      "retrieved_at": "2026-11-07T10:44:22.116Z"
+      "retrieved_at": "2026-12-07T14:23:35.935Z"
     },
     {
       "id": "peer_review_process_disclosed",
       "weight": 4,
       "status": "met",
       "source_url": "https://atripress.org/index.php/jcsis/about/submissions",
-      "retrieved_at": "2026-11-07T10:44:16.253Z"
+      "retrieved_at": "2026-12-07T14:23:29.420Z"
     },
     {
       "id": "reviewer_editorial_guidelines",
       "weight": 2,
       "status": "not_met",
       "source_url": "https://atripress.org/index.php/jcsis",
-      "retrieved_at": "2026-11-07T10:44:14.948Z"
+      "retrieved_at": "2026-12-07T14:23:27.583Z"
     },
     {
       "id": "complaints_appeals",
       "weight": 2,
       "status": "not_met",
       "source_url": "https://atripress.org/index.php/jcsis",
-      "retrieved_at": "2026-11-07T10:44:14.948Z"
+      "retrieved_at": "2026-12-07T14:23:27.583Z"
     },
     {
       "id": "publication_ethics_policy",
       "weight": 3,
       "status": "met",
       "source_url": "https://atripress.org/index.php/jcsis/about",
-      "retrieved_at": "2026-11-07T10:44:14.949Z"
+      "retrieved_at": "2026-12-07T14:23:27.584Z"
     },
     {
       "id": "corrections_retractions_policy",
       "weight": 3,
       "status": "met",
       "source_url": "https://atripress.org/jcsis/gateway/plugin/AnnouncementFeedGatewayPlugin/atom",
-      "retrieved_at": "2026-11-07T10:44:24.655Z"
+      "retrieved_at": "2026-12-07T14:23:38.818Z"
     },
     {
       "id": "authorship_contributorship_policy",
       "weight": 2,
       "status": "met",
       "source_url": "https://atripress.org/index.php/jcsis/about/submissions",
-      "retrieved_at": "2026-11-07T10:44:16.253Z"
+      "retrieved_at": "2026-12-07T14:23:29.420Z"
     },
     {
       "id": "conflict_of_interest_policy",
       "weight": 2,
       "status": "met",
       "source_url": "https://atripress.org/index.php/jcsis/about/submissions",
-      "retrieved_at": "2026-11-07T10:44:16.253Z"
+      "retrieved_at": "2026-12-07T14:23:29.420Z"
     },
     {
       "id": "plagiarism_similarity_policy",
       "weight": 2,
       "status": "not_met",
       "source_url": "https://atripress.org/index.php/jcsis",
-      "retrieved_at": "2026-11-07T10:44:14.948Z"
+      "retrieved_at": "2026-12-07T14:23:27.583Z"
     },
     {
       "id": "human_animal_ethics_consent",
       "weight": 1,
       "status": "not_met",
       "source_url": "https://atripress.org/index.php/jcsis",
-      "retrieved_at": "2026-11-07T10:44:14.948Z"
+      "retrieved_at": "2026-12-07T14:23:27.583Z"
     },
     {
       "id": "data_availability_sharing",
       "weight": 1,
       "status": "not_met",
       "source_url": "https://atripress.org/index.php/jcsis",
-      "retrieved_at": "2026-11-07T10:44:14.948Z"
+      "retrieved_at": "2026-12-07T14:23:27.583Z"
     },
     {
       "id": "ai_use_policy",
       "weight": 1,
       "status": "not_met",
       "source_url": "https://atripress.org/index.php/jcsis",
-      "retrieved_at": "2026-11-07T10:44:14.948Z"
+      "retrieved_at": "2026-12-07T14:23:27.583Z"
     },
     {
       "id": "fee_disclosure",
       "weight": 2,
       "status": "met",
       "source_url": "https://atripress.org/jcsis/APC",
-      "retrieved_at": "2026-11-07T10:44:23.399Z"
+      "retrieved_at": "2026-12-07T14:23:37.448Z"
     },
     {
       "id": "copyright_licensing",
       "weight": 2,
       "status": "met",
       "source_url": "https://atripress.org/index.php/index/Charge",
-      "retrieved_at": "2026-11-07T10:44:26.563Z"
+      "retrieved_at": "2026-12-07T14:23:42.791Z"
     },
     {
       "id": "access_model_disclosure",
       "weight": 1,
       "status": "met",
       "source_url": "https://atripress.org/jcsis/APC",
-      "retrieved_at": "2026-11-07T10:44:23.399Z"
+      "retrieved_at": "2026-12-07T14:23:37.448Z"
     },
     {
       "id": "publisher_ownership_contact",
       "weight": 2,
       "status": "met",
       "source_url": "https://atripress.org/jcsis/gateway/plugin/AnnouncementFeedGatewayPlugin/atom",
-      "retrieved_at": "2026-11-07T10:44:24.655Z"
+      "retrieved_at": "2026-12-07T14:23:38.818Z"
     },
     {
       "id": "author_guidelines",
       "weight": 1,
       "status": "met",
       "source_url": "https://atripress.org/index.php/jcsis/about/submissions",
-      "retrieved_at": "2026-11-07T10:44:16.253Z"
+      "retrieved_at": "2026-12-07T14:23:29.420Z"
     },
     {
       "id": "advertising_sponsorship_disclosure",
       "weight": 1,
       "status": "met",
       "source_url": "https://atripress.org/index.php/index/Charge",
-      "retrieved_at": "2026-11-07T10:44:26.563Z"
+      "retrieved_at": "2026-12-07T14:23:42.791Z"
     },
     {
       "id": "other_applicable_terms",
@@ -375,9 +375,9 @@
     }
   ],
   "crossref_evidence": {
-    "articles": 61,
-    "since": "2023-11-07",
-    "until": "2026-11-07",
+    "articles": 62,
+    "since": "2023-12-07",
+    "until": "2026-12-07",
     "failed": false,
     "attempts": [
       {
@@ -387,7 +387,7 @@
       }
     ],
     "item_shares": {
-      "articles": 61,
+      "articles": 62,
       "copyright_licensing": 0,
       "corrections_retractions_policy": 0
     },
@@ -434,7 +434,7 @@
   },
   "site_evidence_coverage_percent": 100,
   "evidence_methodology_version": "EC-1.1",
-  "snapshot_date": "2026-11-07",
+  "snapshot_date": "2026-12-07",
   "evidence_snapshot_status": "complete",
   "recrawl_required": false
 }

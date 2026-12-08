@@ -150,11 +150,6 @@
       "http_status": 200
     },
     {
-      "url": "https://ojs.shiharr.com/index.php/yishu/about/%7B$submissionGuidelinesUrl%7D",
-      "fetch_status": "not_found",
-      "http_status": 404
-    },
-    {
       "url": "https://ojs.shiharr.com/index.php/yishu/user/register?source=%2Findex.php%2Fyishu%2Fsubmissions",
       "fetch_status": "ok",
       "http_status": 200
@@ -166,140 +161,140 @@
       "weight": 2,
       "status": "not_met",
       "source_url": "https://ojs.shiharr.com/index.php/yishu",
-      "retrieved_at": "2026-11-07T10:45:12.483Z"
+      "retrieved_at": "2026-12-07T14:28:56.359Z"
     },
     {
       "id": "editorial_board_public",
       "weight": 3,
       "status": "met",
       "source_url": "https://ojs.shiharr.com/index.php/yishu/about/editorialTeam",
-      "retrieved_at": "2026-11-07T10:45:12.484Z"
+      "retrieved_at": "2026-12-07T14:28:56.360Z"
     },
     {
       "id": "editor_identity_affiliation_verifiable",
       "weight": 2,
       "status": "met",
       "source_url": "https://ojs.shiharr.com/index.php/yishu/about/editorialTeam",
-      "retrieved_at": "2026-11-07T10:45:12.484Z"
+      "retrieved_at": "2026-12-07T14:28:56.360Z"
     },
     {
       "id": "peer_review_process_disclosed",
       "weight": 4,
       "status": "met",
       "source_url": "https://ojs.shiharr.com/index.php/yishu/about/submissions",
-      "retrieved_at": "2026-11-07T10:45:13.278Z"
+      "retrieved_at": "2026-12-07T14:28:58.377Z"
     },
     {
       "id": "reviewer_editorial_guidelines",
       "weight": 2,
       "status": "not_met",
       "source_url": "https://ojs.shiharr.com/index.php/yishu",
-      "retrieved_at": "2026-11-07T10:45:12.483Z"
+      "retrieved_at": "2026-12-07T14:28:56.359Z"
     },
     {
       "id": "complaints_appeals",
       "weight": 2,
       "status": "not_met",
       "source_url": "https://ojs.shiharr.com/index.php/yishu",
-      "retrieved_at": "2026-11-07T10:45:12.483Z"
+      "retrieved_at": "2026-12-07T14:28:56.359Z"
     },
     {
       "id": "publication_ethics_policy",
       "weight": 3,
       "status": "not_met",
       "source_url": "https://ojs.shiharr.com/index.php/yishu",
-      "retrieved_at": "2026-11-07T10:45:12.483Z"
+      "retrieved_at": "2026-12-07T14:28:56.359Z"
     },
     {
       "id": "corrections_retractions_policy",
       "weight": 3,
       "status": "not_met",
       "source_url": "https://ojs.shiharr.com/index.php/yishu",
-      "retrieved_at": "2026-11-07T10:45:12.483Z"
+      "retrieved_at": "2026-12-07T14:28:56.359Z"
     },
     {
       "id": "authorship_contributorship_policy",
       "weight": 2,
       "status": "not_met",
       "source_url": "https://ojs.shiharr.com/index.php/yishu",
-      "retrieved_at": "2026-11-07T10:45:12.483Z"
+      "retrieved_at": "2026-12-07T14:28:56.359Z"
     },
     {
       "id": "conflict_of_interest_policy",
       "weight": 2,
       "status": "not_met",
       "source_url": "https://ojs.shiharr.com/index.php/yishu",
-      "retrieved_at": "2026-11-07T10:45:12.483Z"
+      "retrieved_at": "2026-12-07T14:28:56.359Z"
     },
     {
       "id": "plagiarism_similarity_policy",
       "weight": 2,
       "status": "not_met",
       "source_url": "https://ojs.shiharr.com/index.php/yishu",
-      "retrieved_at": "2026-11-07T10:45:12.483Z"
+      "retrieved_at": "2026-12-07T14:28:56.359Z"
     },
     {
       "id": "human_animal_ethics_consent",
       "weight": 1,
       "status": "met",
       "source_url": "https://ojs.shiharr.com/index.php/yishu/about/submissions",
-      "retrieved_at": "2026-11-07T10:45:13.278Z"
+      "retrieved_at": "2026-12-07T14:28:58.377Z"
     },
     {
       "id": "data_availability_sharing",
       "weight": 1,
       "status": "not_met",
       "source_url": "https://ojs.shiharr.com/index.php/yishu",
-      "retrieved_at": "2026-11-07T10:45:12.483Z"
+      "retrieved_at": "2026-12-07T14:28:56.359Z"
     },
     {
       "id": "ai_use_policy",
       "weight": 1,
       "status": "met",
       "source_url": "https://ojs.shiharr.com/index.php/yishu",
-      "retrieved_at": "2026-11-07T10:45:12.483Z"
+      "retrieved_at": "2026-12-07T14:28:56.359Z"
     },
     {
       "id": "fee_disclosure",
       "weight": 2,
       "status": "met",
       "source_url": "https://ojs.shiharr.com/index.php/yishu/APC2",
-      "retrieved_at": "2026-11-07T10:45:16.770Z"
+      "retrieved_at": "2026-12-07T14:29:02.179Z"
     },
     {
       "id": "copyright_licensing",
       "weight": 2,
       "status": "not_met",
       "source_url": "https://ojs.shiharr.com/index.php/yishu",
-      "retrieved_at": "2026-11-07T10:45:12.483Z"
+      "retrieved_at": "2026-12-07T14:28:56.359Z"
     },
     {
       "id": "access_model_disclosure",
       "weight": 1,
       "status": "met",
       "source_url": "https://ojs.shiharr.com/index.php/yishu/APC2",
-      "retrieved_at": "2026-11-07T10:45:16.770Z"
+      "retrieved_at": "2026-12-07T14:29:02.179Z"
     },
     {
       "id": "publisher_ownership_contact",
       "weight": 2,
       "status": "met",
       "source_url": "https://ojs.shiharr.com/index.php/yishu/about/contact",
-      "retrieved_at": "2026-11-07T10:45:16.770Z"
+      "retrieved_at": "2026-12-07T14:29:02.179Z"
     },
     {
       "id": "author_guidelines",
       "weight": 1,
       "status": "met",
       "source_url": "https://ojs.shiharr.com/index.php/yishu/about/submissions",
-      "retrieved_at": "2026-11-07T10:45:13.278Z"
+      "retrieved_at": "2026-12-07T14:28:58.377Z"
     },
     {
       "id": "advertising_sponsorship_disclosure",
       "weight": 1,
       "status": "not_met",
       "source_url": "https://ojs.shiharr.com/index.php/yishu",
-      "retrieved_at": "2026-11-07T10:45:12.483Z"
+      "retrieved_at": "2026-12-07T14:28:56.359Z"
     },
     {
       "id": "other_applicable_terms",
@@ -311,8 +306,8 @@
   ],
   "crossref_evidence": {
     "articles": 28,
-    "since": "2023-11-07",
-    "until": "2026-11-07",
+    "since": "2023-12-07",
+    "until": "2026-12-07",
     "failed": false,
     "attempts": [
       {
@@ -369,7 +364,7 @@
   },
   "site_evidence_coverage_percent": 100,
   "evidence_methodology_version": "EC-1.1",
-  "snapshot_date": "2026-11-07",
+  "snapshot_date": "2026-12-07",
   "evidence_snapshot_status": "complete",
   "recrawl_required": false
 }

@@ -225,12 +225,12 @@
       "http_status": 404
     },
     {
-      "url": "https://journals.panorama-sg.com/HealthNexus/Author-Guidelines",
+      "url": "https://journals.panorama-sg.com/healthnexus/author-guidelines",
       "fetch_status": "ok",
       "http_status": 200
     },
     {
-      "url": "https://journals.panorama-sg.com/HealthNexus/APC-Waiver-Policy",
+      "url": "https://journals.panorama-sg.com/healthnexus/submission-process",
       "fetch_status": "ok",
       "http_status": 200
     },
@@ -241,6 +241,11 @@
     },
     {
       "url": "https://journals.panorama-sg.com/healthnexus/complaints-appeals-policy",
+      "fetch_status": "ok",
+      "http_status": 200
+    },
+    {
+      "url": "https://journals.panorama-sg.com/HealthNexus/APC-Waiver-Policy",
       "fetch_status": "ok",
       "http_status": 200
     },
@@ -275,12 +280,12 @@
       "http_status": 200
     },
     {
-      "url": "https://journals.panorama-sg.com/HealthNexus/Reviewer-Guidelines",
+      "url": "https://journals.panorama-sg.com/HealthNexus/Author-Guidelines",
       "fetch_status": "ok",
       "http_status": 200
     },
     {
-      "url": "https://journals.panorama-sg.com/healthnexus/apc-waiver-policy",
+      "url": "https://journals.panorama-sg.com/HealthNexus/Reviewer-Guidelines",
       "fetch_status": "ok",
       "http_status": 200
     },
@@ -310,17 +315,12 @@
       "http_status": 200
     },
     {
-      "url": "https://journals.panorama-sg.com/HealthNexus/announcement/view/93",
+      "url": "https://journals.panorama-sg.com/healthnexus/apc-waiver-policy",
       "fetch_status": "ok",
       "http_status": 200
     },
     {
       "url": "https://journals.panorama-sg.com/HealthNexus/citationstylelanguage/get/associacao-brasileira-de-normas-tecnicas?submissionId=154&amp;publicationId=155&amp;issueId=33&amp;return=json",
-      "fetch_status": "not_found",
-      "http_status": 404
-    },
-    {
-      "url": "https://journals.panorama-sg.com/HealthNexus/citationstylelanguage/get/acm-sig-proceedings?submissionId=154&amp;publicationId=155&amp;issueId=33&amp;return=json",
       "fetch_status": "not_found",
       "http_status": 404
     }
@@ -330,141 +330,141 @@
       "id": "aims_scope_explicit",
       "weight": 2,
       "status": "met",
-      "source_url": "https://journals.panorama-sg.com/HealthNexus/author-guidelines",
-      "retrieved_at": "2026-11-07T10:41:22.152Z"
+      "source_url": "https://journals.panorama-sg.com/HealthNexus",
+      "retrieved_at": "2026-12-07T14:15:03.516Z"
     },
     {
       "id": "editorial_board_public",
       "weight": 3,
       "status": "met",
       "source_url": "https://journals.panorama-sg.com/HealthNexus/editorial-board",
-      "retrieved_at": "2026-11-07T10:41:19.963Z"
+      "retrieved_at": "2026-12-07T14:15:05.249Z"
     },
     {
       "id": "editor_identity_affiliation_verifiable",
       "weight": 2,
       "status": "met",
       "source_url": "https://journals.panorama-sg.com/HealthNexus/editorial-board",
-      "retrieved_at": "2026-11-07T10:41:19.963Z"
+      "retrieved_at": "2026-12-07T14:15:05.249Z"
     },
     {
       "id": "peer_review_process_disclosed",
       "weight": 4,
       "status": "met",
       "source_url": "https://journals.panorama-sg.com/HealthNexus/peer-review-process",
-      "retrieved_at": "2026-11-07T10:41:25.347Z"
+      "retrieved_at": "2026-12-07T14:15:10.210Z"
     },
     {
       "id": "reviewer_editorial_guidelines",
       "weight": 2,
       "status": "met",
       "source_url": "https://journals.panorama-sg.com/HealthNexus/reviewer-guidelines",
-      "retrieved_at": "2026-11-07T10:41:27.865Z"
+      "retrieved_at": "2026-12-07T14:15:12.440Z"
     },
     {
       "id": "complaints_appeals",
       "weight": 2,
       "status": "met",
       "source_url": "https://journals.panorama-sg.com/HealthNexus/complaints-appeals-policy",
-      "retrieved_at": "2026-11-07T10:41:29.120Z"
+      "retrieved_at": "2026-12-07T14:15:13.560Z"
     },
     {
       "id": "publication_ethics_policy",
       "weight": 3,
       "status": "met",
-      "source_url": "https://journals.panorama-sg.com/HealthNexus/publication-ethics-requirements",
-      "retrieved_at": "2026-11-07T10:41:26.683Z"
+      "source_url": "https://journals.panorama-sg.com/HealthNexus/publication-ethics",
+      "retrieved_at": "2026-12-07T14:15:06.248Z"
     },
     {
       "id": "corrections_retractions_policy",
       "weight": 3,
       "status": "met",
       "source_url": "https://journals.panorama-sg.com/HealthNexus/retraction-policy",
-      "retrieved_at": "2026-11-07T10:41:29.120Z"
+      "retrieved_at": "2026-12-07T14:15:13.560Z"
     },
     {
       "id": "authorship_contributorship_policy",
       "weight": 2,
       "status": "met",
       "source_url": "https://journals.panorama-sg.com/HealthNexus/publication-ethics-requirements",
-      "retrieved_at": "2026-11-07T10:41:26.683Z"
+      "retrieved_at": "2026-12-07T14:15:11.336Z"
     },
     {
       "id": "conflict_of_interest_policy",
       "weight": 2,
       "status": "met",
       "source_url": "https://journals.panorama-sg.com/HealthNexus/conflict-of-interest-policy",
-      "retrieved_at": "2026-11-07T10:41:29.120Z"
+      "retrieved_at": "2026-12-07T14:15:13.561Z"
     },
     {
       "id": "plagiarism_similarity_policy",
       "weight": 2,
       "status": "met",
       "source_url": "https://journals.panorama-sg.com/HealthNexus/plagiarism-policy",
-      "retrieved_at": "2026-11-07T10:41:30.322Z"
+      "retrieved_at": "2026-12-07T14:15:14.680Z"
     },
     {
       "id": "human_animal_ethics_consent",
       "weight": 1,
       "status": "met",
-      "source_url": "https://journals.panorama-sg.com/HealthNexus/publication-ethics-requirements",
-      "retrieved_at": "2026-11-07T10:41:26.683Z"
+      "source_url": "https://journals.panorama-sg.com/HealthNexus/publication-ethics",
+      "retrieved_at": "2026-12-07T14:15:06.248Z"
     },
     {
       "id": "data_availability_sharing",
       "weight": 1,
       "status": "met",
       "source_url": "https://journals.panorama-sg.com/HealthNexus/data-policy",
-      "retrieved_at": "2026-11-07T10:41:24.657Z"
+      "retrieved_at": "2026-12-07T14:15:09.589Z"
     },
     {
       "id": "ai_use_policy",
       "weight": 1,
       "status": "met",
-      "source_url": "https://journals.panorama-sg.com/HealthNexus/author-guidelines",
-      "retrieved_at": "2026-11-07T10:41:22.152Z"
+      "source_url": "https://journals.panorama-sg.com/HealthNexus/publication-ethics-requirements",
+      "retrieved_at": "2026-12-07T14:15:11.336Z"
     },
     {
       "id": "fee_disclosure",
       "weight": 2,
       "status": "met",
       "source_url": "https://journals.panorama-sg.com/HealthNexus/apc-waiver-policy",
-      "retrieved_at": "2026-11-07T10:41:26.683Z"
+      "retrieved_at": "2026-12-07T14:15:11.336Z"
     },
     {
       "id": "copyright_licensing",
       "weight": 2,
       "status": "met",
       "source_url": "https://journals.panorama-sg.com/HealthNexus/copyright-licensing",
-      "retrieved_at": "2026-11-07T10:41:25.347Z"
+      "retrieved_at": "2026-12-07T14:15:10.210Z"
     },
     {
       "id": "access_model_disclosure",
       "weight": 1,
       "status": "met",
       "source_url": "https://journals.panorama-sg.com/HealthNexus/open-access-policy",
-      "retrieved_at": "2026-11-07T10:41:27.866Z"
+      "retrieved_at": "2026-12-07T14:15:12.441Z"
     },
     {
       "id": "publisher_ownership_contact",
       "weight": 2,
       "status": "met",
       "source_url": "https://journals.panorama-sg.com/HealthNexus/complaints-appeals-policy",
-      "retrieved_at": "2026-11-07T10:41:29.120Z"
+      "retrieved_at": "2026-12-07T14:15:13.560Z"
     },
     {
       "id": "author_guidelines",
       "weight": 1,
       "status": "met",
       "source_url": "https://journals.panorama-sg.com/HealthNexus/author-guidelines",
-      "retrieved_at": "2026-11-07T10:41:22.152Z"
+      "retrieved_at": "2026-12-07T14:15:07.336Z"
     },
     {
       "id": "advertising_sponsorship_disclosure",
       "weight": 1,
       "status": "met",
       "source_url": "https://journals.panorama-sg.com/HealthNexus/conflict-of-interest-policy",
-      "retrieved_at": "2026-11-07T10:41:29.120Z"
+      "retrieved_at": "2026-12-07T14:15:13.561Z"
     },
     {
       "id": "other_applicable_terms",
@@ -476,8 +476,8 @@
   ],
   "crossref_evidence": {
     "articles": 12,
-    "since": "2023-11-07",
-    "until": "2026-11-07",
+    "since": "2023-12-07",
+    "until": "2026-12-07",
     "failed": false,
     "attempts": [
       {
@@ -534,7 +534,7 @@
   },
   "site_evidence_coverage_percent": 100,
   "evidence_methodology_version": "EC-1.1",
-  "snapshot_date": "2026-11-07",
+  "snapshot_date": "2026-12-07",
   "evidence_snapshot_status": "complete",
   "recrawl_required": false
 }

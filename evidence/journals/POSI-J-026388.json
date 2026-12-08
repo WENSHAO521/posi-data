@@ -240,6 +240,126 @@
       "http_status": 200
     },
     {
+      "url": "https://www.ai-press.org/journal/aimed/credential/AIMED-EIC-2026-000001",
+      "fetch_status": "ok",
+      "http_status": 200
+    },
+    {
+      "url": "https://www.ai-press.org/journal/aimed/credential/AIMED-EB-2026-000002",
+      "fetch_status": "ok",
+      "http_status": 200
+    },
+    {
+      "url": "https://www.ai-press.org/journal/aimed/credential/AIMED-EB-2026-000003",
+      "fetch_status": "ok",
+      "http_status": 200
+    },
+    {
+      "url": "https://www.ai-press.org/journal/aimed/credential/AIMED-EB-2026-000004",
+      "fetch_status": "ok",
+      "http_status": 200
+    },
+    {
+      "url": "https://www.ai-press.org/journal/aimed/credential/AIMED-EB-2026-000005",
+      "fetch_status": "ok",
+      "http_status": 200
+    },
+    {
+      "url": "https://www.ai-press.org/journal/aimed/credential/AIMED-EB-2026-000006",
+      "fetch_status": "ok",
+      "http_status": 200
+    },
+    {
+      "url": "https://www.ai-press.org/journal/aimed/credential/AIMED-EB-2026-000007",
+      "fetch_status": "ok",
+      "http_status": 200
+    },
+    {
+      "url": "https://www.ai-press.org/journal/aimed/credential/AIMED-EB-2026-000008",
+      "fetch_status": "ok",
+      "http_status": 200
+    },
+    {
+      "url": "https://www.ai-press.org/journal/aimed/credential/AIMED-EB-2026-000009",
+      "fetch_status": "ok",
+      "http_status": 200
+    },
+    {
+      "url": "https://www.ai-press.org/journal/aimed/credential/AIMED-EB-2026-000010",
+      "fetch_status": "ok",
+      "http_status": 200
+    },
+    {
+      "url": "https://www.ai-press.org/journal/aimed/credential/AIMED-EB-2026-000011",
+      "fetch_status": "ok",
+      "http_status": 200
+    },
+    {
+      "url": "https://www.ai-press.org/journal/aimed/credential/AIMED-EB-2026-000012",
+      "fetch_status": "ok",
+      "http_status": 200
+    },
+    {
+      "url": "https://www.ai-press.org/journal/aimed/credential/AIMED-EB-2026-000013",
+      "fetch_status": "ok",
+      "http_status": 200
+    },
+    {
+      "url": "https://www.ai-press.org/journal/aimed/credential/AIMED-EB-2026-000014",
+      "fetch_status": "ok",
+      "http_status": 200
+    },
+    {
+      "url": "https://www.ai-press.org/journal/aimed/credential/AIMED-EB-2026-000015",
+      "fetch_status": "ok",
+      "http_status": 200
+    },
+    {
+      "url": "https://www.ai-press.org/journal/aimed/credential/AIMED-EB-2026-000016",
+      "fetch_status": "ok",
+      "http_status": 200
+    },
+    {
+      "url": "https://www.ai-press.org/journal/aimed/credential/AIMED-EB-2026-000017",
+      "fetch_status": "ok",
+      "http_status": 200
+    },
+    {
+      "url": "https://www.ai-press.org/journal/aimed/credential/AIMED-EB-2026-000018",
+      "fetch_status": "ok",
+      "http_status": 200
+    },
+    {
+      "url": "https://www.ai-press.org/journal/aimed/credential/AIMED-EB-2026-000019",
+      "fetch_status": "ok",
+      "http_status": 200
+    },
+    {
+      "url": "https://www.ai-press.org/journal/aimed/credential/AIMED-EB-2026-000020",
+      "fetch_status": "ok",
+      "http_status": 200
+    },
+    {
+      "url": "https://www.ai-press.org/journal/aimed/credential/AIMED-EB-2026-000021",
+      "fetch_status": "ok",
+      "http_status": 200
+    },
+    {
+      "url": "https://www.ai-press.org/journal/aimed/credential/AIMED-EB-2026-000022",
+      "fetch_status": "ok",
+      "http_status": 200
+    },
+    {
+      "url": "https://www.ai-press.org/journal/aimed/credential/AIMED-EB-2026-000023",
+      "fetch_status": "ok",
+      "http_status": 200
+    },
+    {
+      "url": "https://www.ai-press.org/journal/aimed/credential/AIMED-EB-2026-000024",
+      "fetch_status": "ok",
+      "http_status": 200
+    },
+    {
       "url": "https://www.ai-press.org/index.php/aimed/submission",
       "fetch_status": "ok",
       "http_status": 200
@@ -253,71 +373,6 @@
       "url": "https://www.ai-press.org/about",
       "fetch_status": "ok",
       "http_status": 200
-    },
-    {
-      "url": "https://www.ai-press.org/about/governance",
-      "fetch_status": "ok",
-      "http_status": 200
-    },
-    {
-      "url": "https://www.ai-press.org/contact",
-      "fetch_status": "ok",
-      "http_status": 200
-    },
-    {
-      "url": "https://www.ai-press.org/journal/aimed/page/editorial-board",
-      "fetch_status": "ok",
-      "http_status": 200
-    },
-    {
-      "url": "https://www.ai-press.org/index.php/aimed/issue/archive",
-      "fetch_status": "ok",
-      "http_status": 200
-    },
-    {
-      "url": "https://www.ai-press.org/index.php/aimed/search",
-      "fetch_status": "ok",
-      "http_status": 200
-    },
-    {
-      "url": "https://www.ai-press.org/index.php/aimed/user/register?source=%2Findex.php%2Faimed%2Fsubmissions",
-      "fetch_status": "ok",
-      "http_status": 200
-    },
-    {
-      "url": "https://www.ai-press.org/index.php/aimed/about/contact",
-      "fetch_status": "ok",
-      "http_status": 200
-    },
-    {
-      "url": "https://www.ai-press.org/index.php/aimed/page/privacy-policy",
-      "fetch_status": "ok",
-      "http_status": 200
-    },
-    {
-      "url": "https://www.ai-press.org/index.php/aimed/open-access-policy",
-      "fetch_status": "ok",
-      "http_status": 200
-    },
-    {
-      "url": "https://www.ai-press.org/index.php/aimed/peer-review-process",
-      "fetch_status": "ok",
-      "http_status": 200
-    },
-    {
-      "url": "https://www.ai-press.org/index.php/aimed/article-processing-charge",
-      "fetch_status": "ok",
-      "http_status": 200
-    },
-    {
-      "url": "https://www.ai-press.org/index.php/aimed/indexing-archiving",
-      "fetch_status": "ok",
-      "http_status": 200
-    },
-    {
-      "url": "https://www.ai-press.org/index.php/aimed/about/aboutThisPublishingSystem",
-      "fetch_status": "ok",
-      "http_status": 200
     }
   ],
   "evidence_items": [
@@ -326,140 +381,140 @@
       "weight": 2,
       "status": "met",
       "source_url": "https://www.ai-press.org/journal/aimed/page/about",
-      "retrieved_at": "2026-11-07T10:46:49.723Z"
+      "retrieved_at": "2026-12-07T14:35:41.957Z"
     },
     {
       "id": "editorial_board_public",
       "weight": 3,
       "status": "met",
       "source_url": "https://www.ai-press.org/journal/aimed/editors",
-      "retrieved_at": "2026-11-07T10:46:49.725Z"
+      "retrieved_at": "2026-12-07T14:35:41.958Z"
     },
     {
       "id": "editor_identity_affiliation_verifiable",
       "weight": 2,
       "status": "met",
       "source_url": "https://www.ai-press.org/journal/aimed/editors",
-      "retrieved_at": "2026-11-07T10:46:49.725Z"
+      "retrieved_at": "2026-12-07T14:35:41.958Z"
     },
     {
       "id": "peer_review_process_disclosed",
       "weight": 4,
       "status": "met",
       "source_url": "https://www.ai-press.org/journal/aimed/page/peer-review-process",
-      "retrieved_at": "2026-11-07T10:46:56.603Z"
+      "retrieved_at": "2026-12-07T14:35:49.203Z"
     },
     {
       "id": "reviewer_editorial_guidelines",
       "weight": 2,
       "status": "not_met",
       "source_url": "https://www.ai-press.org/index.php/aimed",
-      "retrieved_at": "2026-11-07T10:46:49.723Z"
+      "retrieved_at": "2026-12-07T14:35:41.956Z"
     },
     {
       "id": "complaints_appeals",
       "weight": 2,
       "status": "met",
       "source_url": "https://www.ai-press.org/journal/aimed/page/complaints-and-appeals",
-      "retrieved_at": "2026-11-07T10:47:01.084Z"
+      "retrieved_at": "2026-12-07T14:35:53.682Z"
     },
     {
       "id": "publication_ethics_policy",
       "weight": 3,
       "status": "met",
       "source_url": "https://www.ai-press.org/journal/aimed/page/publication-ethics-archive-2026",
-      "retrieved_at": "2026-11-07T10:46:56.604Z"
+      "retrieved_at": "2026-12-07T14:35:49.203Z"
     },
     {
       "id": "corrections_retractions_policy",
       "weight": 3,
       "status": "met",
       "source_url": "https://www.ai-press.org/journal/aimed/page/retraction-and-correction-policy",
-      "retrieved_at": "2026-11-07T10:46:57.722Z"
+      "retrieved_at": "2026-12-07T14:35:50.294Z"
     },
     {
       "id": "authorship_contributorship_policy",
       "weight": 2,
       "status": "not_met",
       "source_url": "https://www.ai-press.org/index.php/aimed",
-      "retrieved_at": "2026-11-07T10:46:49.723Z"
+      "retrieved_at": "2026-12-07T14:35:41.956Z"
     },
     {
       "id": "conflict_of_interest_policy",
       "weight": 2,
       "status": "met",
       "source_url": "https://www.ai-press.org/journal/aimed/page/editorial-process",
-      "retrieved_at": "2026-11-07T10:46:57.722Z"
+      "retrieved_at": "2026-12-07T14:35:50.294Z"
     },
     {
       "id": "plagiarism_similarity_policy",
       "weight": 2,
       "status": "met",
       "source_url": "https://www.ai-press.org/journal/aimed/page/research-misconduct",
-      "retrieved_at": "2026-11-07T10:46:59.978Z"
+      "retrieved_at": "2026-12-07T14:35:52.566Z"
     },
     {
       "id": "human_animal_ethics_consent",
       "weight": 1,
       "status": "met",
       "source_url": "https://www.ai-press.org/journal/aimed/page/human-and-animal-ethics",
-      "retrieved_at": "2026-11-07T10:46:59.978Z"
+      "retrieved_at": "2026-12-07T14:35:52.566Z"
     },
     {
       "id": "data_availability_sharing",
       "weight": 1,
       "status": "met",
       "source_url": "https://www.ai-press.org/journal/aimed/page/guide-for-authors",
-      "retrieved_at": "2026-11-07T10:46:51.676Z"
+      "retrieved_at": "2026-12-07T14:35:44.082Z"
     },
     {
       "id": "ai_use_policy",
       "weight": 1,
       "status": "met",
       "source_url": "https://www.ai-press.org/journal/aimed/page/guide-for-authors",
-      "retrieved_at": "2026-11-07T10:46:51.676Z"
+      "retrieved_at": "2026-12-07T14:35:44.082Z"
     },
     {
       "id": "fee_disclosure",
       "weight": 2,
       "status": "met",
       "source_url": "https://www.ai-press.org/journal/aimed/page/article-processing-charge",
-      "retrieved_at": "2026-11-07T10:46:56.603Z"
+      "retrieved_at": "2026-12-07T14:35:49.203Z"
     },
     {
       "id": "copyright_licensing",
       "weight": 2,
       "status": "met",
       "source_url": "https://www.ai-press.org/journal/aimed/page/copyright-licensing",
-      "retrieved_at": "2026-11-07T10:46:58.846Z"
+      "retrieved_at": "2026-12-07T14:35:51.388Z"
     },
     {
       "id": "access_model_disclosure",
       "weight": 1,
       "status": "met",
       "source_url": "https://www.ai-press.org/journal/aimed/page/open-access-policy",
-      "retrieved_at": "2026-11-07T10:46:57.721Z"
+      "retrieved_at": "2026-12-07T14:35:50.294Z"
     },
     {
       "id": "publisher_ownership_contact",
       "weight": 2,
-      "status": "met",
-      "source_url": "https://www.ai-press.org/journal/aimed/page/contact-us",
-      "retrieved_at": "2026-11-07T10:47:04.123Z"
+      "status": "not_met",
+      "source_url": "https://www.ai-press.org/index.php/aimed",
+      "retrieved_at": "2026-12-07T14:35:41.956Z"
     },
     {
       "id": "author_guidelines",
       "weight": 1,
       "status": "met",
       "source_url": "https://www.ai-press.org/journal/aimed/page/guide-for-authors",
-      "retrieved_at": "2026-11-07T10:46:51.676Z"
+      "retrieved_at": "2026-12-07T14:35:44.082Z"
     },
     {
       "id": "advertising_sponsorship_disclosure",
       "weight": 1,
       "status": "not_met",
       "source_url": "https://www.ai-press.org/index.php/aimed",
-      "retrieved_at": "2026-11-07T10:46:49.723Z"
+      "retrieved_at": "2026-12-07T14:35:41.956Z"
     },
     {
       "id": "other_applicable_terms",
@@ -471,8 +526,8 @@
   ],
   "crossref_evidence": {
     "articles": 15,
-    "since": "2023-11-07",
-    "until": "2026-11-07",
+    "since": "2023-12-07",
+    "until": "2026-12-07",
     "failed": false,
     "attempts": [
       {
@@ -510,12 +565,12 @@
       }
     },
     "transparency": {
-      "score": 8.89,
+      "score": 6.67,
       "coverage": {
         "coverage_percent": 100,
         "applicable_weight": 9,
         "resolved_weight": 9,
-        "met_weight": 8,
+        "met_weight": 6,
         "not_applicable_weight": 1
       }
     }
@@ -524,12 +579,12 @@
     "coverage_percent": 100,
     "applicable_weight": 39,
     "resolved_weight": 39,
-    "met_weight": 34,
+    "met_weight": 32,
     "not_applicable_weight": 1
   },
   "site_evidence_coverage_percent": 100,
   "evidence_methodology_version": "EC-1.1",
-  "snapshot_date": "2026-11-07",
+  "snapshot_date": "2026-12-07",
   "evidence_snapshot_status": "partial_source_unavailable",
   "recrawl_required": true,
   "recrawl_reason": "source_host_errors",

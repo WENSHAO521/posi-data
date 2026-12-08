@@ -99,27 +99,6 @@
       ]
     },
     {
-      "doi": "10.71411/xw.2025.v1i1.1059",
-      "title": "新《治安管理处罚法》中高空抛物处罚条款的适用困境与完善路径研究",
-      "hasAbstract": true,
-      "referenceCount": 15,
-      "hasLicense": true,
-      "hasArchive": false,
-      "documentType": "journal-article",
-      "publishedDate": "2025-08-25",
-      "depositDate": "2026-07-10",
-      "issueOrPeriod": "v1i1",
-      "containerTitle": "新闻与传播学刊",
-      "authors": [
-        {
-          "affiliation": null,
-          "orcid": null,
-          "given_name": null,
-          "family_name": "张琦"
-        }
-      ]
-    },
-    {
       "doi": "10.71411/xw.2025.v1i1.1115",
       "title": "从“闲暇时光”到“景观时间”：大学生时间消费的价值转向",
       "hasAbstract": true,
@@ -137,6 +116,27 @@
           "orcid": null,
           "given_name": "潘悦",
           "family_name": "潘"
+        }
+      ]
+    },
+    {
+      "doi": "10.71411/xw.2025.v1i1.1059",
+      "title": "新《治安管理处罚法》中高空抛物处罚条款的适用困境与完善路径研究",
+      "hasAbstract": true,
+      "referenceCount": 15,
+      "hasLicense": true,
+      "hasArchive": false,
+      "documentType": "journal-article",
+      "publishedDate": "2025-08-25",
+      "depositDate": "2026-07-10",
+      "issueOrPeriod": "v1i1",
+      "containerTitle": "新闻与传播学刊",
+      "authors": [
+        {
+          "affiliation": null,
+          "orcid": null,
+          "given_name": null,
+          "family_name": "张琦"
         }
       ]
     },
@@ -251,13 +251,13 @@
       "error": null
     },
     {
-      "doi": "10.71411/xw.2025.v1i1.1059",
+      "doi": "10.71411/xw.2025.v1i1.1115",
       "resolved": true,
       "http_status": 302,
       "error": null
     },
     {
-      "doi": "10.71411/xw.2025.v1i1.1115",
+      "doi": "10.71411/xw.2025.v1i1.1059",
       "resolved": true,
       "http_status": 302,
       "error": null
@@ -293,7 +293,7 @@
       "metWindows": 0
     },
     "continuity": {
-      "totalWindows": 5,
+      "totalWindows": 6,
       "activeWindows": 2
     },
     "deposit_timeliness": "not_met"
@@ -301,5 +301,5 @@
   "frequency_disclosed": "unknown",
   "first_publication_date_used": "2025-08-25",
   "works_methodology_version": "WORKS-1.0",
-  "snapshot_date": "2026-11-07"
+  "snapshot_date": "2026-12-07"
 }
