@@ -9,3 +9,5 @@ Recomputed locally from the DOAJ journal CSV homepage vs posi-data discovered re
 - suspicious (manual): 94
 
 Applied records keep DOAJ provenance and updated_at. Manual items are in manual-review.csv; applied items in applied.csv.
+
+Note: `journals/discovered/initial-journal-migration-2026.jsonl` (23 MB, 92 of the applied records) exceeds the 16 MiB connector push limit and could not be pushed in this PR. Its exact diff is in `initial-journal-migration.patch` in this directory; apply with `git apply` and push to complete the 174. The other 82 applied records are in this PR.
