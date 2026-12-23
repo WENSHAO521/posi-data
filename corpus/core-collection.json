@@ -2686,17 +2686,17 @@
     "doaj_status": "not_listed",
     "openalex_source_id": "S5407049358",
     "pqf": {
-      "total": 61,
-      "grade": "B",
+      "total": 76,
+      "grade": "B+",
       "subfactors": {
-        "jtf": 21,
-        "mqf": 12,
-        "egf": 18,
-        "tdf": 4,
-        "cvf": 5,
-        "rif": 1
+        "jtf": 25,
+        "mqf": 9,
+        "egf": 20,
+        "tdf": 8,
+        "cvf": 10,
+        "rif": 4
       },
-      "evaluated_at": "2026-10-09",
+      "evaluated_at": "2026-12-23",
       "version": "PQF v1.0"
     },
     "early_stage_rating": {
@@ -2745,7 +2745,7 @@
     "psc_category": "P3.02",
     "psc_confidence": "low",
     "created_at": "2026-10-08T00:00:00Z",
-    "updated_at": "2026-10-09T11:53:22.000Z",
+    "updated_at": "2026-12-23T00:00:00Z",
     "source_group": "indexed",
     "posi_id": "POSI-J-026388",
     "apc": {
@@ -2755,8 +2755,8 @@
       "source_url": "https://www.ai-press.org/journal/aimed/page/about",
       "checked_at": "2026-10-08"
     },
-    "metadata_quality_score": 48,
-    "transparency_score": 84,
+    "metadata_quality_score": 36,
+    "transparency_score": 100,
     "indexing_readiness": "B",
     "article_count": 15
   },
@@ -2780,7 +2780,20 @@
     "registration_country": "Germany",
     "doaj_status": "not_listed",
     "openalex_source_id": "S7407089650",
-    "pqf": null,
+    "pqf": {
+      "total": 87,
+      "grade": "A",
+      "subfactors": {
+        "jtf": 25,
+        "mqf": 20,
+        "egf": 20,
+        "tdf": 8,
+        "cvf": 10,
+        "rif": 4
+      },
+      "evaluated_at": "2026-12-23",
+      "version": "PQF v1.0"
+    },
     "early_stage_rating": {
       "lifecycle_stage": "unknown",
       "months_since_launch": null,
@@ -2819,7 +2832,7 @@
     "psc_category": null,
     "psc_confidence": null,
     "created_at": "2026-10-15T00:00:00Z",
-    "updated_at": "2026-10-15T00:00:00Z",
+    "updated_at": "2026-12-23T00:00:00Z",
     "source_group": "psg",
     "posi_id": "POSI-J-028380",
     "apc": {
@@ -2829,6 +2842,9 @@
       "source_url": "https://journals.panorama-sg.com/hndh/apc-and-waiver-policy",
       "checked_at": "2026-10-15"
     },
-    "article_count": 4
+    "article_count": 4,
+    "metadata_quality_score": 80,
+    "transparency_score": 100,
+    "indexing_readiness": "A"
   }
 ]
