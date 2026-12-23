@@ -3,9 +3,11 @@
 > **POSI-EVAL-1.0 (2026-09-28) — read this first.** **Superseded by POSI-ZONES-2.0** ([POSI-EVAL-1.0-SPEC.md](./POSI-EVAL-1.0-SPEC.md) § 8–9): zones are read from the PNCI mid-rank percentile (≥ 95 Zone 1, ≥ 80 Zone 2, ≥ 50 Zone 3, else Zone 4) within PSC categories only, with category-size rules (official zones need N ≥ 50). The PCS-Q-based trial below is history.
 
 > **Status: trial, published 2026-09-27.** Zones are shown on the website from
-> the current PCS-Q edition. The first release of record accompanies the
-> annual POSI-R release in December; this document may change before then,
-> and any change is recorded in [CHANGELOG.md](./CHANGELOG.md).
+> the PCS-Q edition of that date. The trial ended on 2026-09-28, when
+> POSI-ZONES-2.0 replaced it with the 2026 Citation Ranking; the release of
+> record this document once planned for December 2026 was not issued. The next
+> Citation Ranking edition is due in December 2027. Changes are recorded in
+> [CHANGELOG.md](./CHANGELOG.md).
 
 ## 1. What zones are
 
@@ -44,7 +46,7 @@ Always "Zone 1" … "Zone 4" (English) or "1区" … "4区" with the POSI name
 (Chinese), so they cannot be mistaken for zones or quartiles published by
 other services.
 
-## 5. Planned for the release of record
+## 5. Planned for the release of record (history; not carried out under 1.0)
 
 Under consideration for December, each as a versioned change: a three-year
 PCS average for stability, a cap on self-citation, separate handling of
