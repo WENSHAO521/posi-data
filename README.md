@@ -77,9 +77,11 @@ this repo ──publish-data-snapshot.mjs──▶ posi-data-delivery ──▶ 
   if a check fails or the number of rated journals falls by over a quarter.
 - posi-data-delivery builds an immutable snapshot whenever the published
   collections change.
-- posi-engine's pqf-review workflow finds, on the 1st of each month, the Core
-  Collection journals due for their yearly PQF review, computes an automated
-  pre-score for each and lists them in an issue there. It changes no PQF score.
+- posi-engine's pqf-review workflow scores again, on the 1st of each month, the
+  Core Collection journals due for their yearly PQF review. Complete scores of
+  70 or more without a sudden fall arrive as a pull request, branch
+  `pqf-review/<YYYY-MM>`, merged once the checks pass; the others are listed in
+  a posi-engine issue for an editorial decision and keep their score.
 - `.github/workflows/validate.yml` validates records against `schema/` on
   every push and pull request.
 
