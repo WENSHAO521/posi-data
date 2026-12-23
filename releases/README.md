@@ -7,7 +7,10 @@ One directory per POSI-R platform release, each holding the reviewed
 |---|---|---|---|
 | [POSI-R-2026.1](./POSI-R-2026.1/manifest.json) | 2026-09-27 | 2026-09-27 | First official release: Core Collection, Global Benchmark, PCS, PCI, Citation Q and the PCS-Q 2026 ranking edition |
 
-Official releases are cut once a year, in December. Between releases the
+Official releases are cut once a year, in December. The 2026 release came out
+early, on 27 September, at the start of full operation, so there is no second
+release in December 2026; the next is POSI-R-2027.1, due in December 2027.
+Between releases the
 data keeps updating: snapshots built from newer data are published as
 `post_release_data_snapshot`, naming the release they follow, and are not
 releases themselves.
