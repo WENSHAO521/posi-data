@@ -76,8 +76,27 @@ journals commonly type their articles that way). `pcs_source` says which
 registry a value came from. DataCite's citation counts come from a
 different, generally sparser citation graph than Crossref's, so a
 `datacite` PCS is not directly comparable with a `crossref` one; it is
-reported rather than leaving the journal with no PCS at all. Journals
-with works in Crossref are unaffected, so PCS stays at 1.0.
+reported rather than leaving the journal with no PCS at all.
+
+**Journals that use both (2026-12-28).** A journal can register part of its
+articles with Crossref and part with DataCite, for example a section that
+publishes free of charge on Zenodo. Both parts are its articles, so for a
+journal with works in Crossref the records DataCite holds under its ISSNs
+are added when they are further articles of it: typed `JournalArticle` by
+the depositor, not declared identical to, a version or variant of, or a
+supplement to a DOI registered elsewhere, and with neither the DOI nor the
+title of a work already counted (a title shorter than 12 characters, such as
+"Editorial", is compared together with its year). This leaves out repository
+copies of Crossref articles, supplementary data and older versions of one
+deposit, each of which would count an article twice; the stricter type rule
+is deliberate, since `Dataset`, `Text` and `Other` are supplements as often
+as articles in such a journal. The added items carry DataCite's
+`citationCount`, and `pcs_source` is `"crossref+datacite"`. Because that
+citation graph is sparser, the value can be lower than one computed from the
+Crossref part alone. If DataCite cannot be read, the Crossref value stands
+and the engine's result says so. A journal with nothing to add keeps
+`"crossref"` and its value unchanged. The formula, window and eligible types
+are the same for every source, so PCS stays at 1.0.
 
 ## 4. Eligible works
 
@@ -185,8 +204,8 @@ retrieved, and how complete the underlying fetch was:
   post-document-type-filtering), and is separate from, and not fed into,
   the platform's general Evidence Coverage model (AJR-SPEC.md § 6), which
   governs AJR-E/AJR-M rating eligibility, not citation-indicator display.
-- `pcs_source` — `"crossref"`, or `"datacite"` for a journal read from
-  DataCite (§ 3), stated explicitly so a reader never has to assume which
+- `pcs_source` — `"crossref"`, `"datacite"` for a journal read from
+  DataCite, or `"crossref+datacite"` for one read from both (§ 3), stated explicitly so a reader never has to assume which
   citation graph a `pcs` value came from (unlike `pci`/`pci_5yr`/`pnci`,
   which are OpenAlex-sourced).
 - `pcs_source_retrieved_at` — the date the Crossref fetch for this

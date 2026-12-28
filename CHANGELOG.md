@@ -10,6 +10,25 @@ whether two PCI values across years were computed the same way." This file
 existing at all is itself new — no top-level CHANGELOG previously existed
 despite PJR-SPEC.md referencing one since v1.0.
 
+## 2026-12-28 — Journals that register with both Crossref and DataCite
+
+**No version change.** Formulas, weights and thresholds are unchanged, and
+so is every value for a journal whose articles are all registered with one
+of the two. A journal with works in Crossref had its DataCite articles
+(Zenodo included) left out; they are now counted.
+
+### Changed
+
+- PCS-1.0-SPEC.md § 3 / § 9 and `schema/metric.schema.json`: further
+  articles DataCite holds under the ISSNs of a journal with works in
+  Crossref are added, repository copies, supplements and older versions left
+  out; `pcs_source` may be `"crossref+datacite"`. The per-item citation
+  cells of PNCI-1.0 come from the same items, so the next yearly Citation
+  Ranking includes them.
+- Article-Sample ETL (posi-engine `scripts/run-works-etl.mjs`, AJR
+  dimensions 3–6): the same rule; `works_source` may be
+  `"crossref+datacite"`.
+
 ## 2026-10-26 — DataCite fallback for article-level data
 
 **No version change.** Formulas, weights and thresholds are unchanged, and
