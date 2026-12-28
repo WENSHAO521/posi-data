@@ -86,7 +86,8 @@ are added when they are further articles of it: typed `JournalArticle` by
 the depositor, not declared identical to, a version or variant of, or a
 supplement to a DOI registered elsewhere, and with neither the DOI nor the
 title of a work already counted (a title shorter than 12 characters, such as
-"Editorial", is compared together with its year). This leaves out repository
+"Editorial", is compared together with its year). A record titled like the
+journal itself is not an article either. This leaves out repository
 copies of Crossref articles, supplementary data and older versions of one
 deposit, each of which would count an article twice; the stricter type rule
 is deliberate, since `Dataset`, `Text` and `Other` are supplements as often
