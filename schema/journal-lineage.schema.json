@@ -1,0 +1,19 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://raw.githubusercontent.com/WENSHAO521/posi-data/master/schema/journal-lineage.schema.json",
+  "title": "POSI Journal Lineage Event",
+  "description": "One line of registry/journal-lineage.jsonl: how registered journals relate through renames, mergers, splits, transfers and ISSN changes. The file is append-only and records evidence; it changes no id and no published metric.",
+  "type": "object",
+  "additionalProperties": false,
+  "required": ["event_id", "event", "from", "to", "effective", "continuity", "evidence", "recorded_at"],
+  "properties": {
+    "event_id": { "type": "string", "pattern": "^POSI-L-[0-9]{6}$" },
+    "event": { "enum": ["renamed", "merged", "split", "publisher_transfer", "ceased", "resumed", "print_to_online", "issn_changed", "publication_model_changed", "duplicate_record"] },
+    "from": { "type": "array", "minItems": 1, "uniqueItems": true, "items": { "type": "string", "pattern": "^POSI-J-[0-9]{6}$" } },
+    "to": { "type": "array", "uniqueItems": true, "items": { "type": "string", "pattern": "^POSI-J-[0-9]{6}$" } },
+    "effective": { "type": ["string", "null"], "pattern": "^[0-9]{4}(-[0-9]{2}){0,2}$", "description": "When the change took effect, as precisely as the evidence states it; null when the evidence does not say." },
+    "continuity": { "enum": ["continuous", "separate", "review"], "description": "Whether the two sides are one journal for metrics. 'review' means nobody has decided yet." },
+    "evidence": { "type": "string", "minLength": 1 },
+    "recorded_at": { "type": "string", "format": "date" }
+  }
+}

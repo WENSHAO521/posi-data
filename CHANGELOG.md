@@ -10,6 +10,18 @@ whether two PCI values across years were computed the same way." This file
 existing at all is itself new — no top-level CHANGELOG previously existed
 despite PJR-SPEC.md referencing one since v1.0.
 
+## 2026-12-31 — Journal lineage registry
+
+**No version change.** No formula, weight, threshold, id or published value
+changes.
+
+### Added
+- `registry/journal-lineage.jsonl` and `schema/journal-lineage.schema.json`:
+  renames, ISSN changes, cessations and duplicate records as dated events with
+  evidence. The first 83 restate `registry/superseded-ids.csv`.
+- `audits/next-generation-phase-1-2026-12/`: measurements of citation
+  extraction, work matching and journal identity.
+
 ## 2026-12-28 — Journals that register with both Crossref and DataCite
 
 **No version change.** Formulas, weights and thresholds are unchanged, and

@@ -71,6 +71,20 @@ that happen to share an upstream OpenAlex Source record — see
 for two real examples. Those keep both ids; nothing goes in
 `superseded-ids.csv` for them.
 
+## `journal-lineage.jsonl` — how journals relate over time
+
+One event per line, append-only, against `schema/journal-lineage.schema.json`:
+renames, mergers, splits, publisher transfers, cessations, resumptions, ISSN
+changes and duplicate records. `superseded-ids.csv` says which id to use;
+this file says what happened to the journal, when, and whether metrics of the
+two sides belong together (`continuity`: `continuous`, `separate`, or `review`
+while nobody has decided). It changes no id and no published metric.
+
+The first 83 events restate the rows of `superseded-ids.csv`, with the reason
+recorded there as evidence. An `effective` date is given only where that
+reason states one. `review` marks one case: the retired umbrella title
+Mutation Research.
+
 ## Before the first bulk migration
 
 Per the migration plan, a **dry run** produces a Migration Audit Report

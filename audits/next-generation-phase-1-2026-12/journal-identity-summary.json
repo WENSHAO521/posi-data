@@ -1,0 +1,20 @@
+{
+  "corpus": 192330,
+  "registered_records": 29294,
+  "keyed_by_permanent_id": 4320,
+  "status": {
+    "unregistered": 163340,
+    "registered": 28837,
+    "shared": 73,
+    "conflict": 80
+  },
+  "gone_keys": {
+    "total": 6519,
+    "status": {
+      "successor": 4272,
+      "gone": 2216,
+      "ambiguous": 31
+    },
+    "title_changed": 97
+  }
+}

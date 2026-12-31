@@ -1,0 +1,71 @@
+{
+  "trial_shards": [
+    {
+      "snapshot": "2026-10-14",
+      "shard": "101/1000",
+      "years": [
+        2021,
+        2026
+      ],
+      "files": 1,
+      "bytes": 703565001,
+      "records": 358990,
+      "journal_works": 219735,
+      "citing_works": 33845,
+      "edges": 1109851,
+      "seconds": 61.197
+    },
+    {
+      "snapshot": "2026-10-14",
+      "shard": "102/1000",
+      "years": [
+        2021,
+        2026
+      ],
+      "files": 1,
+      "bytes": 703447323,
+      "records": 358819,
+      "journal_works": 219745,
+      "citing_works": 33660,
+      "edges": 1100119,
+      "seconds": 60.561
+    },
+    {
+      "snapshot": "2026-10-14",
+      "shard": "103/1000",
+      "years": [
+        2021,
+        2026
+      ],
+      "files": 1,
+      "bytes": 703333922,
+      "records": 358110,
+      "journal_works": 219419,
+      "citing_works": 34016,
+      "edges": 1108643,
+      "seconds": 60.159
+    }
+  ],
+  "compressed_bytes": {
+    "edges": 22502877,
+    "works": 17575298
+  },
+  "opencitations_check": {
+    "works": 60,
+    "failed": 0,
+    "reported": 3364,
+    "united": 1911,
+    "duplicates": 1453,
+    "dropped": {
+      "unresolved": 0,
+      "self_loop": 0
+    },
+    "conflicts": 0,
+    "overlap": {
+      "openalex_snapshot+opencitations": 1453,
+      "openalex_snapshot": 434,
+      "opencitations": 24
+    },
+    "oc_zero": 10
+  }
+}
