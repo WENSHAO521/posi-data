@@ -55,6 +55,7 @@ and kept only as archive.
 | [PSC-CROSSWALK](./PSC-CROSSWALK.md) | Subject classification |
 | [CITATION-GRAPH-0.1](./CITATION-GRAPH-0.1-SPEC.md) | Publication inventory, citation graph and data quality: experimental, read by no published metric |
 | [CITATION-INDICATORS-2.0](./CITATION-INDICATORS-2.0-SPEC.md) | PCI, PCS and PNCI from citation relations: experimental, read by no published metric |
+| [CITATION-INTEGRITY-1.0](./CITATION-INTEGRITY-1.0-SPEC.md) | Signals of unusual citation, for review by a person: experimental, read by no published metric |
 | [GLOBAL-INDEX-1.0](./GLOBAL-INDEX-1.0-SPEC.md) | The global journal index cycle |
 | [POSI-R-1.0](./POSI-R-1.0-SPEC.md) | Platform releases |
 | [PCS-Q-1.0](./PCS-Q-1.0-SPEC.md), [POSI-ZONES-1.0](./POSI-ZONES-1.0-SPEC.md), [EARLY-STAGE-RATING](./EARLY-STAGE-RATING-SPEC.md) | Superseded, kept for the record |

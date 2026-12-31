@@ -521,6 +521,37 @@
       "implementation": "src/graph/",
       "engine_constant": null,
       "previous_versions": []
+    },
+    {
+      "id": "CITATION-INTEGRITY",
+      "name": "Citation anomaly signals",
+      "status": "experimental",
+      "version": "CITATION-INTEGRITY-1.0-shadow.1",
+      "stamps": [
+        "CITATION-INTEGRITY-1.0-shadow.1"
+      ],
+      "first_applied": null,
+      "purpose": "Points a reviewer to journals with unusual citation. A signal is not a finding of misconduct and enters no metric, rating or ranking.",
+      "formula": "Four signals: self-citation over 30% and over the 95th percentile of the category (over 50% always); one other journal giving over 15% and five times its share in the category; two journals giving each other over 15%; PCI more than doubling beyond category and chance with half of the rise from one origin.",
+      "unit": "signals, and a reading priority",
+      "statistical_window": "Citations in year Y to items of the two preceding years, as PCI-2.0 counts them.",
+      "eligible_population": "Corpus journals with at least 20 such citations and 10 items.",
+      "data_requirements": "CITATION-GRAPH GRAPH-0.1 with its publication inventory, and journal subjects.",
+      "missing_data_policy": "Too few citations: not assessed. Under half of the journal's own articles with a visible reference: self-citation is reported as not observable, never as absent.",
+      "self_citation_policy": "This is what is measured. No self-citation is removed or penalised.",
+      "retraction_policy": "Citations to and from retracted works are not counted.",
+      "coverage_requirements": "At least half of the journal's own articles with a reference in the graph before silence about self-citation means anything.",
+      "publication_rules": "Shadow only. Totals are published; flagged journals are not named. Only a person can put a journal under review or decide on it.",
+      "known_limitations": [
+        "Not independently reviewed; the share of justified flags is unknown.",
+        "Journals in languages with few journals, and in physics, are flagged more often for ordinary reasons.",
+        "Citing journals without visible reference lists cannot be seen.",
+        "A pattern inside a large journal is too small a share to be flagged."
+      ],
+      "spec": "CITATION-INTEGRITY-1.0-SPEC.md",
+      "implementation": "src/integrity/",
+      "engine_constant": null,
+      "previous_versions": []
     }
   ]
 }

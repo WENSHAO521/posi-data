@@ -10,6 +10,18 @@ whether two PCI values across years were computed the same way." This file
 existing at all is itself new — no top-level CHANGELOG previously existed
 despite PJR-SPEC.md referencing one since v1.0.
 
+## 2026-12-31 — Signals of unusual citation as shadow
+
+**No change to any published value.** No metric reads the signals and no journal
+is named.
+
+### Added
+- `CITATION-INTEGRITY-1.0-SPEC.md`: self-citation, one concentrated source,
+  reciprocal citation and sudden rises, as reasons for a person to look.
+- `audits/next-generation-phase-5b-2026-12/`: the first run for 2023 to 2025,
+  compared with impact factors withheld elsewhere.
+- `governance/methodologies.json`: registered as experimental.
+
 ## 2026-12-31 — PCI, PCS and PNCI from citation relations as shadow
 
 **No change to any published value.** PCI-1.0, PCS-1.0 and PNCI-1.0 stay in

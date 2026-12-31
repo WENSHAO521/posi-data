@@ -1,0 +1,243 @@
+{
+  "shadow": true,
+  "version": "CITATION-INTEGRITY-1.0-shadow.1",
+  "limits": {
+    "citations": 20,
+    "items": 10,
+    "selfRate": 0.3,
+    "selfPercentile": 0.95,
+    "selfCeiling": 0.5,
+    "categoryJournals": 50,
+    "sourceShare": 0.15,
+    "sourceCitations": 15,
+    "sourceLift": 5,
+    "rise": 2,
+    "priorPci": 0.1,
+    "priorCitations": 10,
+    "driver": 0.5,
+    "references": 0.5,
+    "referencesChange": 0.25,
+    "oneSource": 0.8,
+    "focus": 0.1,
+    "z": 1.96
+  },
+  "graph": {
+    "graph_version": "GRAPH-0.1",
+    "openalex_snapshot": "2026-10-14",
+    "opencitations": "10.6084/m9.figshare.24356626.v8"
+  },
+  "journals": 175540,
+  "years": {
+    "2023": {
+      "status": {
+        "NOT_ASSESSED": 139959,
+        "NO_SIGNAL": 34156,
+        "RISK_FLAG": 1425
+      },
+      "priority": {
+        "normal": 760,
+        "high": 665
+      },
+      "reasons": {
+        "self_citation_not_observable": 5052,
+        "citations_from_one_database": 1939
+      },
+      "signals": {
+        "reciprocal_citation": 39,
+        "self_citation": 671,
+        "concentrated_source": 691,
+        "sudden_rise": 145
+      },
+      "rises": {
+        "broad": 891,
+        "self_citation": 94,
+        "one_item": 60,
+        "references_became_visible": 44,
+        "one_source": 48,
+        "few_citing_works": 3
+      },
+      "self_limit": {
+        "all": 0.3429,
+        "P1.01": 0.3055,
+        "P1.02": 0.3346,
+        "P1.03": 0.4002,
+        "P1.04": 0.3164,
+        "P1.05": 0.4036,
+        "P1.06": 0.3,
+        "P2.01": 0.4645,
+        "P2.02": 0.4162,
+        "P2.03": 0.5,
+        "P2.04": 0.3429,
+        "P2.05": 0.3932,
+        "P2.06": 0.3429,
+        "P2.07": 0.4783,
+        "P2.08": 0.3429,
+        "P2.10": 0.3429,
+        "P2.11": 0.3584,
+        "P3.01": 0.3,
+        "P3.02": 0.3,
+        "P3.03": 0.3,
+        "P3.04": 0.3,
+        "P3.05": 0.3429,
+        "P4.01": 0.3985,
+        "P4.02": 0.5,
+        "P4.03": 0.3,
+        "P4.04": 0.3429,
+        "P5.01": 0.3,
+        "P5.02": 0.3146,
+        "P5.03": 0.3658,
+        "P5.04": 0.3,
+        "P5.05": 0.4351,
+        "P5.06": 0.319,
+        "P5.07": 0.3777,
+        "P5.08": 0.3494,
+        "P6.01": 0.4669,
+        "P6.02": 0.399,
+        "P6.03": 0.3793,
+        "P6.04": 0.4799,
+        "P6.05": 0.3429
+      }
+    },
+    "2024": {
+      "status": {
+        "NOT_ASSESSED": 141485,
+        "NO_SIGNAL": 32767,
+        "RISK_FLAG": 1288
+      },
+      "priority": {
+        "high": 562,
+        "normal": 726
+      },
+      "reasons": {
+        "self_citation_not_observable": 7209,
+        "citations_from_one_database": 269
+      },
+      "signals": {
+        "self_citation": 605,
+        "reciprocal_citation": 25,
+        "concentrated_source": 627,
+        "sudden_rise": 89
+      },
+      "rises": {
+        "broad": 658,
+        "references_became_visible": 16,
+        "one_item": 54,
+        "one_source": 34,
+        "self_citation": 52,
+        "few_citing_works": 3
+      },
+      "self_limit": {
+        "all": 0.3333,
+        "P1.01": 0.3,
+        "P1.02": 0.3294,
+        "P1.03": 0.3835,
+        "P1.04": 0.3,
+        "P1.05": 0.3333,
+        "P1.06": 0.3,
+        "P2.01": 0.4872,
+        "P2.02": 0.4155,
+        "P2.03": 0.5,
+        "P2.04": 0.3333,
+        "P2.05": 0.3823,
+        "P2.06": 0.3333,
+        "P2.07": 0.3931,
+        "P2.08": 0.3333,
+        "P2.10": 0.3333,
+        "P2.11": 0.375,
+        "P3.01": 0.3,
+        "P3.02": 0.3,
+        "P3.03": 0.3,
+        "P3.04": 0.3,
+        "P3.05": 0.3333,
+        "P4.01": 0.4094,
+        "P4.02": 0.5,
+        "P4.03": 0.3224,
+        "P4.04": 0.3333,
+        "P5.01": 0.3,
+        "P5.02": 0.3048,
+        "P5.03": 0.3735,
+        "P5.04": 0.3,
+        "P5.05": 0.4195,
+        "P5.06": 0.3482,
+        "P5.07": 0.36,
+        "P5.08": 0.3604,
+        "P6.01": 0.4853,
+        "P6.02": 0.4246,
+        "P6.03": 0.3866,
+        "P6.04": 0.467,
+        "P6.05": 0.3333
+      }
+    },
+    "2025": {
+      "status": {
+        "NOT_ASSESSED": 141652,
+        "NO_SIGNAL": 32741,
+        "RISK_FLAG": 1147
+      },
+      "priority": {
+        "high": 466,
+        "normal": 681
+      },
+      "reasons": {
+        "self_citation_not_observable": 9993,
+        "citations_from_one_database": 80
+      },
+      "signals": {
+        "self_citation": 571,
+        "concentrated_source": 542,
+        "reciprocal_citation": 41,
+        "sudden_rise": 53
+      },
+      "rises": {
+        "broad": 666,
+        "one_item": 41,
+        "one_source": 18,
+        "self_citation": 34,
+        "references_became_visible": 12,
+        "few_citing_works": 1
+      },
+      "self_limit": {
+        "all": 0.32,
+        "P1.01": 0.3,
+        "P1.02": 0.3,
+        "P1.03": 0.3938,
+        "P1.04": 0.3,
+        "P1.05": 0.3333,
+        "P1.06": 0.3,
+        "P2.01": 0.4627,
+        "P2.02": 0.4,
+        "P2.03": 0.4361,
+        "P2.04": 0.32,
+        "P2.05": 0.3398,
+        "P2.06": 0.32,
+        "P2.07": 0.3717,
+        "P2.08": 0.32,
+        "P2.10": 0.32,
+        "P2.11": 0.4061,
+        "P3.01": 0.3,
+        "P3.02": 0.3,
+        "P3.03": 0.3,
+        "P3.04": 0.3,
+        "P3.05": 0.32,
+        "P4.01": 0.4242,
+        "P4.02": 0.5,
+        "P4.03": 0.3,
+        "P4.04": 0.32,
+        "P5.01": 0.3,
+        "P5.02": 0.3168,
+        "P5.03": 0.3793,
+        "P5.04": 0.3,
+        "P5.05": 0.5,
+        "P5.06": 0.32,
+        "P5.07": 0.3216,
+        "P5.08": 0.3,
+        "P6.01": 0.4651,
+        "P6.02": 0.4242,
+        "P6.03": 0.3672,
+        "P6.04": 0.4601,
+        "P6.05": 0.32
+      }
+    }
+  },
+  "signals_sha256": "06f40d9135c686409be675a0dd414a072335ac8320c44c25a1c5e1fdd52fb714"
+}
