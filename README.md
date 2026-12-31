@@ -57,6 +57,7 @@ and kept only as archive.
 | [CITATION-GRAPH-0.1](./CITATION-GRAPH-0.1-SPEC.md) | Publication inventory, citation graph and data quality: experimental, read by no published metric |
 | [CITATION-INDICATORS-2.0](./CITATION-INDICATORS-2.0-SPEC.md) | PCI, PCS and PNCI from citation relations: experimental, read by no published metric |
 | [WORK-UPDATES-1.0](./WORK-UPDATES-1.0-SPEC.md) | Register of retractions, corrections and expressions of concern: experimental, read by no published metric |
+| [CITATION-INTEGRITY-1.0](./CITATION-INTEGRITY-1.0-SPEC.md) | Signals of unusual citation, for review by a person: experimental, read by no published metric |
 | [GLOBAL-BENCHMARK-1.0](./GLOBAL-BENCHMARK-1.0-SPEC.md) | The population a journal is compared with, reasons for exclusion, annual snapshots: experimental, read by no published ranking |
 | [GLOBAL-INDEX-1.0](./GLOBAL-INDEX-1.0-SPEC.md) | The global journal index cycle |
 | [POSI-R-1.0](./POSI-R-1.0-SPEC.md) | Platform releases |
