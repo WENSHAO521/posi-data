@@ -1,0 +1,103 @@
+{
+  "titles": {
+    "several_sources": {
+      "works": 50817,
+      "sampled": 100,
+      "at_crossref": 100,
+      "title_says_so": 70
+    },
+    "only_retraction_watch": {
+      "works": 16950,
+      "sampled": 100,
+      "at_crossref": 97,
+      "title_says_so": 75
+    },
+    "only_pubmed": {
+      "works": 1449,
+      "sampled": 100,
+      "at_crossref": 93,
+      "title_says_so": 26
+    },
+    "only_crossref_notice": {
+      "works": 10528,
+      "sampled": 100,
+      "at_crossref": 100,
+      "title_says_so": 95
+    },
+    "only_crossref_own_record": {
+      "works": 9564,
+      "sampled": 100,
+      "at_crossref": 100,
+      "title_says_so": 92
+    }
+  },
+  "dates": {
+    "retraction_watch/pubmed": {
+      "works": 22600,
+      "same_day": 0.8634,
+      "within_31_days": 0.962,
+      "within_a_year": 0.9953
+    },
+    "retraction_watch/crossref": {
+      "works": 30854,
+      "same_day": 0.892,
+      "within_31_days": 0.9334,
+      "within_a_year": 0.9643
+    },
+    "pubmed/crossref": {
+      "works": 17701,
+      "same_day": 0.9007,
+      "within_31_days": 0.9596,
+      "within_a_year": 0.9773
+    }
+  },
+  "recount": [
+    {
+      "indicator": "pci",
+      "measured": {
+        "now": 5200,
+        "with_register": 6316
+      },
+      "counted_again": {
+        "now": 5200,
+        "with_register": 6316
+      },
+      "same": true
+    },
+    {
+      "indicator": "pci_5yr",
+      "measured": {
+        "now": 8057,
+        "with_register": 9175
+      },
+      "counted_again": {
+        "now": 8057,
+        "with_register": 9175
+      },
+      "same": true
+    },
+    {
+      "indicator": "pcs",
+      "measured": {
+        "now": 5466,
+        "with_register": 7821
+      },
+      "counted_again": {
+        "now": 5466,
+        "with_register": 7821
+      },
+      "same": true
+    }
+  ],
+  "undated": 11965,
+  "pubmed_only": {
+    "works_with_pubmed_as_only_source": 1389,
+    "marked_retracted_publication_by_pubmed": 1388
+  },
+  "flagged_only_by_openalex": {
+    "works": 3180,
+    "title_marked_at_crossref": 2418,
+    "unconfirmed": 762,
+    "unconfirmed_without_doi": 332
+  }
+}
