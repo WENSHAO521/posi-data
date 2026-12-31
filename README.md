@@ -29,7 +29,7 @@ and kept only as archive.
 |---|---|
 | `corpus/` | `core-collection.json` (31 certified journals) and `global-benchmark.json` (4,289 external reference journals), with PQF and AJR (`early_stage_rating.rating`) |
 | `journals/` | Canonical and discovered journal records, sharded |
-| `registry/` | Permanent `POSI-J-######` identity map, superseded ids, excluded identities |
+| `registry/` | Permanent `POSI-J-######` identity map, superseded ids, journal lineage, excluded identities |
 | `taxonomy/psc/` | POSI Subject Classification |
 | `rankings/citation/` | Citation Ranking editions (PNCI-1.0, CITATION-RANK-1.0), imported from posi-engine |
 | `rankings/pcs-q/` | PCS editions (PCS values; their PCS-Q quartiles are retired) |

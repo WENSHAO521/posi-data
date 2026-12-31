@@ -1,0 +1,486 @@
+{
+  "version": "WORK-MATCH-0.1",
+  "evaluated_at": "2026-12-31",
+  "sampled_works": 333,
+  "failed": {
+    "crossref": 0,
+    "negatives": 0,
+    "europe_pmc": 0
+  },
+  "all": {
+    "pairs": 644,
+    "positives": 333,
+    "merged_correctly": 207,
+    "negatives": 311,
+    "merged_wrongly": 2,
+    "classes": {
+      "high": {
+        "same": 207,
+        "different": 2
+      },
+      "medium": {
+        "same": 76,
+        "different": 2
+      },
+      "low": {
+        "same": 22,
+        "different": 6
+      },
+      "unresolved": {
+        "same": 27,
+        "different": 287
+      },
+      "conflicting": {
+        "same": 1,
+        "different": 14
+      }
+    },
+    "recall": 0.6216216216216216,
+    "precision": 0.9904306220095693
+  },
+  "by_kind": {
+    "openalex-crossref": {
+      "pairs": 333,
+      "positives": 333,
+      "merged_correctly": 207,
+      "negatives": 0,
+      "merged_wrongly": 0,
+      "classes": {
+        "high": {
+          "same": 207,
+          "different": 0
+        },
+        "medium": {
+          "same": 76,
+          "different": 0
+        },
+        "low": {
+          "same": 22,
+          "different": 0
+        },
+        "unresolved": {
+          "same": 27,
+          "different": 0
+        },
+        "conflicting": {
+          "same": 1,
+          "different": 0
+        }
+      },
+      "recall": 0.6216216216216216,
+      "precision": 1
+    },
+    "same-journal-and-year": {
+      "pairs": 311,
+      "positives": 0,
+      "merged_correctly": 0,
+      "negatives": 311,
+      "merged_wrongly": 2,
+      "classes": {
+        "unresolved": {
+          "same": 0,
+          "different": 287
+        },
+        "high": {
+          "same": 0,
+          "different": 2
+        },
+        "conflicting": {
+          "same": 0,
+          "different": 14
+        },
+        "low": {
+          "same": 0,
+          "different": 6
+        },
+        "medium": {
+          "same": 0,
+          "different": 2
+        }
+      },
+      "recall": null,
+      "precision": 0
+    }
+  },
+  "by_language": {
+    "ar": {
+      "pairs": 41,
+      "positives": 17,
+      "merged_correctly": 10,
+      "negatives": 24,
+      "merged_wrongly": 0,
+      "classes": {
+        "high": {
+          "same": 10,
+          "different": 0
+        },
+        "medium": {
+          "same": 7,
+          "different": 0
+        },
+        "conflicting": {
+          "same": 0,
+          "different": 2
+        },
+        "unresolved": {
+          "same": 0,
+          "different": 22
+        }
+      },
+      "recall": 0.5882352941176471,
+      "precision": 1
+    },
+    "de": {
+      "pairs": 54,
+      "positives": 30,
+      "merged_correctly": 13,
+      "negatives": 24,
+      "merged_wrongly": 0,
+      "classes": {
+        "medium": {
+          "same": 10,
+          "different": 0
+        },
+        "unresolved": {
+          "same": 7,
+          "different": 22
+        },
+        "high": {
+          "same": 13,
+          "different": 0
+        },
+        "conflicting": {
+          "same": 0,
+          "different": 2
+        }
+      },
+      "recall": 0.43333333333333335,
+      "precision": 1
+    },
+    "en": {
+      "pairs": 54,
+      "positives": 30,
+      "merged_correctly": 10,
+      "negatives": 24,
+      "merged_wrongly": 2,
+      "classes": {
+        "high": {
+          "same": 10,
+          "different": 2
+        },
+        "medium": {
+          "same": 12,
+          "different": 0
+        },
+        "low": {
+          "same": 7,
+          "different": 2
+        },
+        "unresolved": {
+          "same": 1,
+          "different": 18
+        },
+        "conflicting": {
+          "same": 0,
+          "different": 2
+        }
+      },
+      "recall": 0.3333333333333333,
+      "precision": 0.8333333333333334
+    },
+    "es": {
+      "pairs": 54,
+      "positives": 30,
+      "merged_correctly": 23,
+      "negatives": 24,
+      "merged_wrongly": 0,
+      "classes": {
+        "high": {
+          "same": 23,
+          "different": 0
+        },
+        "low": {
+          "same": 4,
+          "different": 1
+        },
+        "medium": {
+          "same": 2,
+          "different": 0
+        },
+        "conflicting": {
+          "same": 1,
+          "different": 0
+        },
+        "unresolved": {
+          "same": 0,
+          "different": 23
+        }
+      },
+      "recall": 0.7666666666666667,
+      "precision": 1
+    },
+    "fr": {
+      "pairs": 54,
+      "positives": 30,
+      "merged_correctly": 23,
+      "negatives": 24,
+      "merged_wrongly": 0,
+      "classes": {
+        "low": {
+          "same": 2,
+          "different": 0
+        },
+        "high": {
+          "same": 23,
+          "different": 0
+        },
+        "medium": {
+          "same": 5,
+          "different": 0
+        },
+        "unresolved": {
+          "same": 0,
+          "different": 16
+        },
+        "conflicting": {
+          "same": 0,
+          "different": 8
+        }
+      },
+      "recall": 0.7666666666666667,
+      "precision": 1
+    },
+    "id": {
+      "pairs": 53,
+      "positives": 30,
+      "merged_correctly": 16,
+      "negatives": 23,
+      "merged_wrongly": 0,
+      "classes": {
+        "medium": {
+          "same": 12,
+          "different": 0
+        },
+        "low": {
+          "same": 2,
+          "different": 0
+        },
+        "high": {
+          "same": 16,
+          "different": 0
+        },
+        "unresolved": {
+          "same": 0,
+          "different": 23
+        }
+      },
+      "recall": 0.5333333333333333,
+      "precision": 1
+    },
+    "ja": {
+      "pairs": 54,
+      "positives": 30,
+      "merged_correctly": 10,
+      "negatives": 24,
+      "merged_wrongly": 0,
+      "classes": {
+        "medium": {
+          "same": 5,
+          "different": 0
+        },
+        "unresolved": {
+          "same": 15,
+          "different": 21
+        },
+        "high": {
+          "same": 10,
+          "different": 0
+        },
+        "low": {
+          "same": 0,
+          "different": 3
+        }
+      },
+      "recall": 0.3333333333333333,
+      "precision": 1
+    },
+    "ko": {
+      "pairs": 30,
+      "positives": 6,
+      "merged_correctly": 6,
+      "negatives": 24,
+      "merged_wrongly": 0,
+      "classes": {
+        "high": {
+          "same": 6,
+          "different": 0
+        },
+        "unresolved": {
+          "same": 0,
+          "different": 24
+        }
+      },
+      "recall": 1,
+      "precision": 1
+    },
+    "pt": {
+      "pairs": 54,
+      "positives": 30,
+      "merged_correctly": 21,
+      "negatives": 24,
+      "merged_wrongly": 0,
+      "classes": {
+        "unresolved": {
+          "same": 1,
+          "different": 23
+        },
+        "high": {
+          "same": 21,
+          "different": 0
+        },
+        "medium": {
+          "same": 8,
+          "different": 1
+        }
+      },
+      "recall": 0.7,
+      "precision": 1
+    },
+    "ru": {
+      "pairs": 54,
+      "positives": 30,
+      "merged_correctly": 16,
+      "negatives": 24,
+      "merged_wrongly": 0,
+      "classes": {
+        "medium": {
+          "same": 7,
+          "different": 0
+        },
+        "unresolved": {
+          "same": 1,
+          "different": 24
+        },
+        "high": {
+          "same": 16,
+          "different": 0
+        },
+        "low": {
+          "same": 6,
+          "different": 0
+        }
+      },
+      "recall": 0.5333333333333333,
+      "precision": 1
+    },
+    "tr": {
+      "pairs": 54,
+      "positives": 30,
+      "merged_correctly": 24,
+      "negatives": 24,
+      "merged_wrongly": 0,
+      "classes": {
+        "medium": {
+          "same": 6,
+          "different": 1
+        },
+        "high": {
+          "same": 24,
+          "different": 0
+        },
+        "unresolved": {
+          "same": 0,
+          "different": 23
+        }
+      },
+      "recall": 0.8,
+      "precision": 1
+    },
+    "uk": {
+      "pairs": 39,
+      "positives": 15,
+      "merged_correctly": 11,
+      "negatives": 24,
+      "merged_wrongly": 0,
+      "classes": {
+        "high": {
+          "same": 11,
+          "different": 0
+        },
+        "medium": {
+          "same": 2,
+          "different": 0
+        },
+        "unresolved": {
+          "same": 2,
+          "different": 24
+        }
+      },
+      "recall": 0.7333333333333333,
+      "precision": 1
+    },
+    "zh": {
+      "pairs": 49,
+      "positives": 25,
+      "merged_correctly": 24,
+      "negatives": 24,
+      "merged_wrongly": 0,
+      "classes": {
+        "high": {
+          "same": 24,
+          "different": 0
+        },
+        "low": {
+          "same": 1,
+          "different": 0
+        },
+        "unresolved": {
+          "same": 0,
+          "different": 24
+        }
+      },
+      "recall": 0.96,
+      "precision": 1
+    }
+  },
+  "wrong_merges": [
+    {
+      "label": false,
+      "kind": "same-journal-and-year",
+      "language": "en",
+      "a_doi": "10.1177/0971344120210103",
+      "b_doi": "10.5958/0974-0279.2021.00003.3",
+      "a_title": "Rural non-farm employment in Uttar Pradesh, India: drivers and impact",
+      "b_title": "Rural non-farm employment in Uttar Pradesh, India: drivers and impact",
+      "match": "high",
+      "title_similarity": 1,
+      "evidence": {
+        "issn": true,
+        "author": true,
+        "volume": true,
+        "issue": true,
+        "page": true,
+        "year": true
+      }
+    },
+    {
+      "label": false,
+      "kind": "same-journal-and-year",
+      "language": "en",
+      "a_doi": "10.1177/0971344120210109",
+      "b_doi": "10.5958/0974-0279.2021.00009.4",
+      "a_title": "Gender role in wheat production and agricultural decision-making",
+      "b_title": "Gender role in wheat production and agricultural decision-making",
+      "match": "high",
+      "title_similarity": 1,
+      "evidence": {
+        "issn": true,
+        "author": true,
+        "volume": true,
+        "issue": true,
+        "page": true,
+        "year": true
+      }
+    }
+  ]
+}
