@@ -1,0 +1,209 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://raw.githubusercontent.com/WENSHAO521/posi-data/master/schema/governance.schema.json",
+  "title": "POSI evaluation governance records",
+  "description": "The files in governance/ (GOVERNANCE-1.0.md): $defs/methodologies, related_parties, decision (one line of decisions.jsonl), review (one line of reviews.jsonl) and review_status.",
+  "$defs": {
+    "text": { "type": "string", "minLength": 1 },
+    "date": { "type": "string", "format": "date" },
+    "url": { "type": "string", "pattern": "^https://", "format": "uri" },
+    "journal_id": { "type": "string", "pattern": "^POSI-J-[0-9]{6}$" },
+    "commit": { "type": "string", "pattern": "^[0-9a-f]{40}$" },
+    "result_layer": { "enum": ["pqf", "ajr", "citation_ranking"] },
+    "methodologies": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["registry_version", "methods"],
+      "properties": {
+        "registry_version": { "const": "GOVERNANCE-1.0" },
+        "methods": {
+          "type": "array",
+          "minItems": 1,
+          "items": {
+            "type": "object",
+            "additionalProperties": false,
+            "required": ["id", "name", "status", "version", "stamps", "first_applied", "purpose", "formula", "unit", "statistical_window", "eligible_population", "data_requirements", "missing_data_policy", "self_citation_policy", "retraction_policy", "coverage_requirements", "publication_rules", "known_limitations", "spec", "implementation", "engine_constant", "previous_versions"],
+            "properties": {
+              "id": { "type": "string", "pattern": "^[A-Z][A-Z0-9-]*$" },
+              "name": { "$ref": "#/$defs/text" },
+              "status": { "enum": ["in_force", "experimental", "retired"], "description": "experimental: computed beside the version in force and never published as an official result." },
+              "version": { "$ref": "#/$defs/text" },
+              "stamps": { "type": "array", "items": { "$ref": "#/$defs/text" }, "description": "How published records spell this version." },
+              "first_applied": { "type": ["string", "null"], "pattern": "^[0-9]{4}-[0-9]{2}(-[0-9]{2})?$", "description": "When the version was first applied to published results; null if it has not been." },
+              "purpose": { "$ref": "#/$defs/text" },
+              "formula": { "$ref": "#/$defs/text" },
+              "unit": { "$ref": "#/$defs/text" },
+              "statistical_window": { "$ref": "#/$defs/text" },
+              "eligible_population": { "$ref": "#/$defs/text" },
+              "data_requirements": { "$ref": "#/$defs/text" },
+              "missing_data_policy": { "$ref": "#/$defs/text" },
+              "self_citation_policy": { "$ref": "#/$defs/text" },
+              "retraction_policy": { "$ref": "#/$defs/text" },
+              "coverage_requirements": { "$ref": "#/$defs/text" },
+              "publication_rules": { "$ref": "#/$defs/text" },
+              "known_limitations": { "type": "array", "items": { "$ref": "#/$defs/text" } },
+              "spec": { "$ref": "#/$defs/text" },
+              "implementation": { "$ref": "#/$defs/text", "description": "Path in posi-engine." },
+              "engine_constant": {
+                "type": ["object", "null"],
+                "additionalProperties": false,
+                "required": ["module", "export"],
+                "properties": { "module": { "type": "string", "pattern": "^src/[a-z0-9/-]+\\.mjs$" }, "export": { "type": "string", "pattern": "^[A-Z][A-Z0-9_]*$" } },
+                "description": "The posi-engine constant that must equal version while the method is in force."
+              },
+              "previous_versions": { "type": "array", "items": { "$ref": "#/$defs/text" } }
+            }
+          }
+        }
+      }
+    },
+    "related_parties": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["registry_version", "operator", "parties"],
+      "properties": {
+        "registry_version": { "const": "GOVERNANCE-1.0" },
+        "operator": { "$ref": "#/$defs/text" },
+        "parties": {
+          "type": "array",
+          "minItems": 1,
+          "items": {
+            "type": "object",
+            "additionalProperties": false,
+            "required": ["id", "name", "relation", "statement", "publisher_names", "disclosed_at", "recorded_at"],
+            "properties": {
+              "id": { "type": "string", "pattern": "^[a-z][a-z0-9-]*$" },
+              "name": { "$ref": "#/$defs/text" },
+              "relation": { "enum": ["operator", "partner", "funder", "shared_control"] },
+              "statement": { "$ref": "#/$defs/text" },
+              "publisher_names": { "type": "array", "minItems": 1, "uniqueItems": true, "items": { "$ref": "#/$defs/text" } },
+              "disclosed_at": { "$ref": "#/$defs/url" },
+              "recorded_at": { "$ref": "#/$defs/date" }
+            }
+          }
+        }
+      }
+    },
+    "decision": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["decision_id", "date", "kind", "journals", "paths", "fields", "summary", "evidence", "decided_by", "related_party", "conflict_handling", "independent_review"],
+      "properties": {
+        "decision_id": { "type": "string", "pattern": "^POSI-G-[0-9]{6}$" },
+        "date": { "$ref": "#/$defs/date" },
+        "kind": { "enum": ["score_publication", "manual_correction", "classification", "coverage_change", "appeal_outcome", "edition_correction", "registry_correction"] },
+        "journals": { "type": "array", "uniqueItems": true, "items": { "$ref": "#/$defs/journal_id" } },
+        "paths": { "type": "array", "uniqueItems": true, "items": { "$ref": "#/$defs/text" }, "description": "Published editions or registry files the decision allows to change." },
+        "fields": { "type": "array", "uniqueItems": true, "items": { "$ref": "#/$defs/text" }, "description": "Core Collection fields the decision changes." },
+        "summary": { "$ref": "#/$defs/text" },
+        "evidence": { "type": "array", "minItems": 1, "items": { "$ref": "#/$defs/url" } },
+        "decided_by": { "enum": ["operator", "independent_reviewer"], "description": "A role, never a person's name." },
+        "related_party": { "type": "boolean", "description": "Whether any journal belongs to a party in related-parties.json." },
+        "conflict_handling": { "type": ["string", "null"], "minLength": 1 },
+        "independent_review": { "type": ["string", "null"], "pattern": "^POSI-V-[0-9]{6}$" }
+      }
+    },
+    "review": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["review_id", "completed", "subject", "reviewer", "independence", "materials", "outcome", "findings", "report_url"],
+      "properties": {
+        "review_id": { "type": "string", "pattern": "^POSI-V-[0-9]{6}$" },
+        "completed": { "$ref": "#/$defs/date" },
+        "subject": {
+          "oneOf": [
+            {
+              "type": "object",
+              "additionalProperties": false,
+              "required": ["type", "method", "version"],
+              "properties": { "type": { "const": "method" }, "method": { "$ref": "#/$defs/text" }, "version": { "$ref": "#/$defs/text" } }
+            },
+            {
+              "type": "object",
+              "additionalProperties": false,
+              "required": ["type", "layer", "versions", "journals_checked"],
+              "properties": {
+                "type": { "const": "related_party_results" },
+                "layer": { "$ref": "#/$defs/result_layer" },
+                "versions": { "type": "array", "minItems": 1, "items": { "$ref": "#/$defs/text" } },
+                "journals_checked": { "type": "array", "minItems": 1, "uniqueItems": true, "items": { "$ref": "#/$defs/journal_id" } }
+              }
+            },
+            {
+              "type": "object",
+              "additionalProperties": false,
+              "required": ["type", "decision_id"],
+              "properties": { "type": { "const": "decision" }, "decision_id": { "type": "string", "pattern": "^POSI-G-[0-9]{6}$" } }
+            }
+          ]
+        },
+        "reviewer": {
+          "type": "object",
+          "additionalProperties": false,
+          "required": ["name", "affiliation", "public_profile", "agreed_to_be_named"],
+          "properties": {
+            "name": { "$ref": "#/$defs/text" },
+            "affiliation": { "$ref": "#/$defs/text" },
+            "public_profile": { "$ref": "#/$defs/url" },
+            "agreed_to_be_named": { "const": true }
+          }
+        },
+        "independence": {
+          "type": "object",
+          "additionalProperties": false,
+          "required": ["no_employment", "no_editorial_role", "no_financial_interest", "did_not_design_the_method", "statement"],
+          "properties": {
+            "no_employment": { "const": true },
+            "no_editorial_role": { "const": true },
+            "no_financial_interest": { "const": true },
+            "did_not_design_the_method": { "const": true },
+            "statement": { "$ref": "#/$defs/text" }
+          }
+        },
+        "materials": {
+          "type": "object",
+          "additionalProperties": false,
+          "required": ["posi_data_commit", "posi_engine_commit"],
+          "properties": { "posi_data_commit": { "$ref": "#/$defs/commit" }, "posi_engine_commit": { "$ref": "#/$defs/commit" } }
+        },
+        "outcome": { "enum": ["confirmed", "confirmed_with_findings", "not_confirmed"] },
+        "findings": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "additionalProperties": false,
+            "required": ["severity", "finding", "response"],
+            "properties": {
+              "severity": { "enum": ["major", "minor"] },
+              "finding": { "$ref": "#/$defs/text" },
+              "response": { "type": ["string", "null"], "minLength": 1 }
+            }
+          }
+        },
+        "report_url": { "$ref": "#/$defs/url" }
+      }
+    },
+    "review_status": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["registry_version", "methods", "related_party_results"],
+      "properties": {
+        "registry_version": { "const": "GOVERNANCE-1.0" },
+        "methods": { "type": "array", "items": { "$ref": "#/$defs/status_row" } },
+        "related_party_results": { "type": "array", "items": { "$ref": "#/$defs/status_row" } }
+      }
+    },
+    "status_row": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["id", "versions", "status", "review_id", "valid_until"],
+      "properties": {
+        "id": { "$ref": "#/$defs/text" },
+        "versions": { "type": "array", "items": { "$ref": "#/$defs/text" } },
+        "status": { "enum": ["not_yet_independently_reviewed", "independently_reviewed", "review_not_confirmed"] },
+        "review_id": { "type": ["string", "null"] },
+        "valid_until": { "type": ["string", "null"], "format": "date" }
+      }
+    }
+  }
+}

@@ -1,0 +1,24 @@
+{
+  "registry_version": "GOVERNANCE-1.0",
+  "operator": "Panorama Scholarly Group Ltd.",
+  "parties": [
+    {
+      "id": "psg",
+      "name": "Panorama Scholarly Group",
+      "relation": "operator",
+      "statement": "Publishes POSI and also publishes journals that POSI evaluates.",
+      "publisher_names": ["Panorama Scholarly Group", "Panorama Scholarly Group Ltd.", "Panorama Scholarly Group Limited"],
+      "disclosed_at": "https://posi.panorama-sg.com/coi/",
+      "recorded_at": "2026-12-31"
+    },
+    {
+      "id": "atri",
+      "name": "Asia Technology Research Institute",
+      "relation": "partner",
+      "statement": "Publishing partner of POSI, named as such on the POSI home page, with journals that POSI evaluates.",
+      "publisher_names": ["Asia Technology Research Institute"],
+      "disclosed_at": "https://posi.panorama-sg.com/",
+      "recorded_at": "2026-12-31"
+    }
+  ]
+}
