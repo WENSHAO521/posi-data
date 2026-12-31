@@ -1,0 +1,671 @@
+{
+  "citation_block": {
+    "journals": 52874,
+    "spearman": {
+      "pci_pci5": 0.947,
+      "pci_pnci": 0.926,
+      "pci5_pnci": 0.954
+    },
+    "vif": {
+      "pci": 9.45,
+      "pci5": 15.29,
+      "pnci": 11.42
+    },
+    "points_35": {
+      "spearman": 0.973,
+      "median_gap": 0.97,
+      "p95_gap": 4.82
+    }
+  },
+  "split_half": {
+    "by_items": {
+      "5-9": {
+        "journals": 6883,
+        "reliability": 0.66
+      },
+      "10-19": {
+        "journals": 11016,
+        "reliability": 0.79
+      },
+      "20-29": {
+        "journals": 9332,
+        "reliability": 0.859
+      },
+      "30-49": {
+        "journals": 16855,
+        "reliability": 0.909
+      },
+      "50-99": {
+        "journals": 26772,
+        "reliability": 0.949
+      },
+      "100-199": {
+        "journals": 20102,
+        "reliability": 0.974
+      },
+      "200+": {
+        "journals": 20691,
+        "reliability": 0.991
+      }
+    },
+    "by_age_30_to_99_items": {
+      "12-23": {
+        "journals": 54,
+        "reliability": 0.898,
+        "median_pnci": 0.028
+      },
+      "24-35": {
+        "journals": 1290,
+        "reliability": 0.919,
+        "median_pnci": 0.086
+      },
+      "36-47": {
+        "journals": 2923,
+        "reliability": 0.932,
+        "median_pnci": 0.126
+      },
+      "48-59": {
+        "journals": 3971,
+        "reliability": 0.929,
+        "median_pnci": 0.149
+      },
+      "60-71": {
+        "journals": 4124,
+        "reliability": 0.93,
+        "median_pnci": 0.167
+      },
+      "72-119": {
+        "journals": 11687,
+        "reliability": 0.93,
+        "median_pnci": 0.17
+      },
+      "120+": {
+        "journals": 19578,
+        "reliability": 0.94,
+        "median_pnci": 0.197
+      }
+    }
+  },
+  "stage_replay": {
+    "age_only": {
+      "mature_2025": 106187
+    },
+    "one_limit_20_items_4_years": {
+      "mature_2025": 68221,
+      "entered": 34557,
+      "left": 19114,
+      "back_and_forth_within_two_years": 2593
+    },
+    "one_limit_30_items_5_years": {
+      "mature_2025": 60277,
+      "entered": 31639,
+      "left": 17743,
+      "back_and_forth_within_two_years": 2576
+    },
+    "chosen_two_limits": {
+      "mature_2025": 64755,
+      "entered": 30889,
+      "left": 12515,
+      "back_and_forth_within_two_years": 75
+    }
+  },
+  "evenness": {
+    "by_items_a_year": {
+      "<10": {
+        "journals": 2024,
+        "ajr_m_1_2": 0.634,
+        "ajr_m_2_0": 0.768
+      },
+      "10-24": {
+        "journals": 17023,
+        "ajr_m_1_2": 0.704,
+        "ajr_m_2_0": 0.806
+      },
+      "25-49": {
+        "journals": 13396,
+        "ajr_m_1_2": 0.727,
+        "ajr_m_2_0": 0.8
+      },
+      "50-99": {
+        "journals": 8176,
+        "ajr_m_1_2": 0.736,
+        "ajr_m_2_0": 0.788
+      },
+      "100-299": {
+        "journals": 5610,
+        "ajr_m_1_2": 0.746,
+        "ajr_m_2_0": 0.789
+      },
+      "300+": {
+        "journals": 2161,
+        "ajr_m_1_2": 0.738,
+        "ajr_m_2_0": 0.785
+      }
+    },
+    "by_trend": {
+      "growing": {
+        "journals": 15258,
+        "ajr_m_1_2": 0.642,
+        "ajr_m_2_0": 0.78
+      },
+      "level": {
+        "journals": 19580,
+        "ajr_m_1_2": 0.829,
+        "ajr_m_2_0": 0.889
+      },
+      "shrinking": {
+        "journals": 13552,
+        "ajr_m_1_2": 0.647,
+        "ajr_m_2_0": 0.683
+      }
+    }
+  },
+  "totals": {
+    "ajr_e": {
+      "journals": 198,
+      "median": 93.3,
+      "p10": 64.4,
+      "p90": 100,
+      "half_range_median": 10.3,
+      "letters": {
+        "A+": 120,
+        "A": 12,
+        "A−": 14,
+        "B+": 13,
+        "B": 8,
+        "B−": 10,
+        "C+": 5,
+        "C": 10,
+        "D": 6
+      },
+      "range_within_one_letter": 0,
+      "range_over_three_or_more_letters": 146
+    },
+    "ajr_e_early_stage_only": {
+      "journals": 143,
+      "median": 95.2,
+      "p10": 67.8,
+      "p90": 100,
+      "half_range_median": 9.7,
+      "letters": {
+        "A+": 91,
+        "A": 8,
+        "A−": 12,
+        "B+": 8,
+        "B": 7,
+        "B−": 5,
+        "C+": 4,
+        "C": 6,
+        "D": 2
+      },
+      "range_within_one_letter": 0,
+      "range_over_three_or_more_letters": 99
+    },
+    "ajr_m": {
+      "journals": 189,
+      "median": 78.3,
+      "p10": 58,
+      "p90": 91.9,
+      "half_range_median": 8.3,
+      "letters": {
+        "A+": 28,
+        "A": 23,
+        "A−": 30,
+        "B+": 35,
+        "B": 20,
+        "B−": 19,
+        "C+": 10,
+        "C": 18,
+        "D": 6
+      },
+      "range_within_one_letter": 3,
+      "range_over_three_or_more_letters": 169
+    }
+  },
+  "ajr_m_parts": {
+    "journals_with_every_part": 188,
+    "spearman": {
+      "governance_integrity": 0.7,
+      "governance_transparency": 0.44,
+      "governance_records": 0.35,
+      "governance_stability": 0.02,
+      "governance_citation": 0.19,
+      "integrity_transparency": 0.45,
+      "integrity_records": 0.45,
+      "integrity_stability": 0.16,
+      "integrity_citation": 0.23,
+      "transparency_records": 0.35,
+      "transparency_stability": 0.04,
+      "transparency_citation": 0.04,
+      "records_stability": 0.07,
+      "records_citation": 0.05,
+      "stability_citation": 0.08
+    },
+    "vif": {
+      "governance": 2.1,
+      "integrity": 2.37,
+      "transparency": 1.35,
+      "records": 1.33,
+      "stability": 1.04,
+      "citation": 1.08
+    },
+    "variance_share_of_total": {
+      "governance": 0.39,
+      "integrity": 0.5,
+      "transparency": 0.22,
+      "records": 0.16,
+      "stability": 0.07,
+      "citation": 0.65
+    },
+    "citation_share": {
+      "0": {
+        "spearman": 0.67,
+        "median_change": 10.8,
+        "other_letter": 0.8,
+        "variance_share": null
+      },
+      "10": {
+        "spearman": 0.856,
+        "median_change": 7.7,
+        "other_letter": 0.76,
+        "variance_share": 0.19
+      },
+      "15": {
+        "spearman": 0.916,
+        "median_change": 6.2,
+        "other_letter": 0.72,
+        "variance_share": 0.28
+      },
+      "20": {
+        "spearman": 0.959,
+        "median_change": 4.6,
+        "other_letter": 0.65,
+        "variance_share": 0.37
+      },
+      "25": {
+        "spearman": 0.983,
+        "median_change": 3.1,
+        "other_letter": 0.53,
+        "variance_share": 0.47
+      },
+      "35": {
+        "spearman": 1,
+        "median_change": 0,
+        "other_letter": 0,
+        "variance_share": 0.65
+      },
+      "50": {
+        "spearman": 0.976,
+        "median_change": 4.6,
+        "other_letter": 0.7,
+        "variance_share": 0.84
+      }
+    },
+    "citation_share_with_35_percent_of_the_variance": 19,
+    "without_a_part": {
+      "governance": {
+        "spearman": 0.991,
+        "median_change": 0.9,
+        "other_letter": 0.18
+      },
+      "integrity": {
+        "spearman": 0.971,
+        "median_change": 1,
+        "other_letter": 0.34
+      },
+      "transparency": {
+        "spearman": 0.991,
+        "median_change": 1.3,
+        "other_letter": 0.31
+      },
+      "records": {
+        "spearman": 0.992,
+        "median_change": 0.6,
+        "other_letter": 0.2
+      },
+      "stability": {
+        "spearman": 0.983,
+        "median_change": 1.3,
+        "other_letter": 0.28
+      }
+    },
+    "equal_parts": {
+      "spearman": 0.984,
+      "median_change": 0.6,
+      "other_letter": 0.23
+    },
+    "equal_items": {
+      "spearman": 0.981,
+      "median_change": 1.6,
+      "other_letter": 0.34
+    }
+  },
+  "ajr_e_parts": {
+    "variance_share_of_total": {
+      "governance": 0.71,
+      "integrity": 0.89,
+      "transparency": 0.44,
+      "records": 0.32,
+      "stability": 0.09
+    },
+    "without_a_part": {
+      "governance": {
+        "spearman": 0.974,
+        "median_change": 1.6,
+        "other_letter": 0.25
+      },
+      "integrity": {
+        "spearman": 0.957,
+        "median_change": 2.2,
+        "other_letter": 0.37
+      },
+      "transparency": {
+        "spearman": 0.986,
+        "median_change": 1.1,
+        "other_letter": 0.28
+      },
+      "records": {
+        "spearman": 0.992,
+        "median_change": 0.4,
+        "other_letter": 0.15
+      },
+      "stability": {
+        "spearman": 0.967,
+        "median_change": 0.8,
+        "other_letter": 0.23
+      }
+    },
+    "equal_parts": {
+      "spearman": 0.977,
+      "median_change": 1.2,
+      "other_letter": 0.29
+    },
+    "equal_items": {
+      "spearman": 0.991,
+      "median_change": 1.8,
+      "other_letter": 0.26
+    }
+  },
+  "checked_twice": {
+    "ajr_e": {
+      "pairs": 990,
+      "median_gap": 7,
+      "p90_gap": 17.1,
+      "same_letter": 0.26,
+      "same_or_next_letter": 0.59,
+      "same_of_three_bands": 0.68
+    },
+    "ajr_m": {
+      "pairs": 945,
+      "median_gap": 3.7,
+      "p90_gap": 9.4,
+      "same_letter": 0.38,
+      "same_or_next_letter": 0.83,
+      "same_of_three_bands": 0.77
+    }
+  },
+  "one_item_in_five_missing": {
+    "ajr_e": {
+      "median": 1,
+      "p90": 6.2
+    },
+    "ajr_m_without_citation_part": {
+      "median": 1.4,
+      "p90": 5.8
+    }
+  },
+  "both_models": {
+    "journals": 184,
+    "spearman": 0.624,
+    "median_e": 93.3,
+    "median_m": 78.2,
+    "change_p10": -25.2,
+    "change_median": -11.3,
+    "change_p90": 1.3
+  },
+  "by_group": {
+    "ajr_e_language": {
+      "en": {
+        "journals": 138,
+        "median": 95.6
+      },
+      "es": {
+        "journals": 18,
+        "median": 79.7
+      },
+      "pt": {
+        "journals": 8,
+        "median": 81.8
+      }
+    },
+    "ajr_m_language": {
+      "en": {
+        "journals": 108,
+        "median": 80.2
+      },
+      "es": {
+        "journals": 23,
+        "median": 81.9
+      },
+      "pt": {
+        "journals": 20,
+        "median": 69.4
+      },
+      "pl": {
+        "journals": 9,
+        "median": 70.2
+      }
+    },
+    "ajr_e_size": {
+      "under 100 items": {
+        "journals": 120,
+        "median": 93.6
+      },
+      "100-499": {
+        "journals": 64,
+        "median": 91.3
+      },
+      "500 and more": {
+        "journals": 14,
+        "median": 91.9
+      }
+    },
+    "ajr_m_size": {
+      "100-499": {
+        "journals": 103,
+        "median": 77.4
+      },
+      "500 and more": {
+        "journals": 79,
+        "median": 80.1
+      },
+      "under 100 items": {
+        "journals": 7,
+        "median": 69.1
+      }
+    },
+    "ajr_m_domain": {
+      "P1": {
+        "journals": 18,
+        "median": 75.2
+      },
+      "P2": {
+        "journals": 10,
+        "median": 74
+      },
+      "P3": {
+        "journals": 35,
+        "median": 79.4
+      },
+      "P4": {
+        "journals": 7,
+        "median": 78.5
+      },
+      "P5": {
+        "journals": 63,
+        "median": 78.3
+      },
+      "P6": {
+        "journals": 56,
+        "median": 78.9
+      }
+    }
+  },
+  "stage_by_language": {
+    "en": {
+      "journals_60_months": 74683,
+      "mature": 0.52,
+      "transition": 0.19,
+      "unobserved": 0.28
+    },
+    "id": {
+      "journals_60_months": 7170,
+      "mature": 0.54,
+      "transition": 0.24,
+      "unobserved": 0.21
+    },
+    "es": {
+      "journals_60_months": 6473,
+      "mature": 0.45,
+      "transition": 0.34,
+      "unobserved": 0.21
+    },
+    "pt": {
+      "journals_60_months": 4561,
+      "mature": 0.44,
+      "transition": 0.36,
+      "unobserved": 0.21
+    },
+    "ja": {
+      "journals_60_months": 3111,
+      "mature": 0,
+      "transition": 0.01,
+      "unobserved": 0.99
+    },
+    "zh": {
+      "journals_60_months": 2750,
+      "mature": 0.02,
+      "transition": 0.02,
+      "unobserved": 0.96
+    },
+    "fr": {
+      "journals_60_months": 2261,
+      "mature": 0.46,
+      "transition": 0.21,
+      "unobserved": 0.33
+    },
+    "de": {
+      "journals_60_months": 1678,
+      "mature": 0.53,
+      "transition": 0.14,
+      "unobserved": 0.34
+    },
+    "tr": {
+      "journals_60_months": 1490,
+      "mature": 0.58,
+      "transition": 0.29,
+      "unobserved": 0.14
+    },
+    "ru": {
+      "journals_60_months": 1411,
+      "mature": 0.4,
+      "transition": 0.25,
+      "unobserved": 0.35
+    },
+    "ar": {
+      "journals_60_months": 939,
+      "mature": 0.52,
+      "transition": 0.21,
+      "unobserved": 0.27
+    },
+    "pl": {
+      "journals_60_months": 928,
+      "mature": 0.47,
+      "transition": 0.23,
+      "unobserved": 0.3
+    },
+    "th": {
+      "journals_60_months": 627,
+      "mature": 0.04,
+      "transition": 0.94,
+      "unobserved": 0.02
+    },
+    "it": {
+      "journals_60_months": 563,
+      "mature": 0.4,
+      "transition": 0.21,
+      "unobserved": 0.39
+    },
+    "uk": {
+      "journals_60_months": 536,
+      "mature": 0.54,
+      "transition": 0.27,
+      "unobserved": 0.2
+    },
+    "fa": {
+      "journals_60_months": 481,
+      "mature": 0.06,
+      "transition": 0.1,
+      "unobserved": 0.84
+    },
+    "ko": {
+      "journals_60_months": 316,
+      "mature": 0.08,
+      "transition": 0.08,
+      "unobserved": 0.84
+    },
+    "hu": {
+      "journals_60_months": 273,
+      "mature": 0.54,
+      "transition": 0.32,
+      "unobserved": 0.14
+    },
+    "nl": {
+      "journals_60_months": 255,
+      "mature": 0.43,
+      "transition": 0.11,
+      "unobserved": 0.45
+    }
+  },
+  "core": {
+    "journals": 32,
+    "stage": {
+      "early_stage": 18,
+      "observation": 13,
+      "unknown": 1
+    },
+    "status": {
+      "STANDARD": 7,
+      "PROVISIONAL": 4,
+      "none": 14,
+      "INSUFFICIENT_DATA": 7
+    },
+    "both_scored": 10,
+    "spearman": 0.85,
+    "median_1_2": 82.6,
+    "median_2_0": 94.3,
+    "by_publisher": {
+      "operator": {
+        "journals": 14,
+        "scored_1_2": 7,
+        "mean_1_2": 88.5,
+        "scored_2_0": 5,
+        "mean_2_0": 97.6
+      },
+      "partner": {
+        "journals": 3,
+        "scored_1_2": 3,
+        "mean_1_2": 71.2,
+        "scored_2_0": 0,
+        "mean_2_0": null
+      },
+      "others": {
+        "journals": 15,
+        "scored_1_2": 9,
+        "mean_1_2": 59.6,
+        "scored_2_0": 6,
+        "mean_2_0": 72.6
+      }
+    }
+  }
+}

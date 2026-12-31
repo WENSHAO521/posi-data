@@ -101,6 +101,37 @@
       ]
     },
     {
+      "id": "AJR-E",
+      "name": "Early-stage Journal Rating",
+      "status": "experimental",
+      "version": "AJR-E-2.0-shadow.1",
+      "stamps": [
+        "AJR-E-2.0-shadow.1"
+      ],
+      "first_applied": null,
+      "purpose": "Rates how a journal that cannot yet be measured by citations is run.",
+      "formula": "Points obtained over points settled, times 100. Site statements 41 points (governance 13, integrity 15, transparency 9, records 4) and stability 10, each item with its points of AJR-E-1.2.",
+      "unit": "points, 0 to 100, with a range",
+      "statistical_window": "The cut-off date; output of up to 60 months before it.",
+      "eligible_population": "Journals at the early_stage or transition stage of LIFECYCLE-2.0-shadow.1.",
+      "data_requirements": "PQF 2.0 records, the publication inventory of the citation graph, and the stated frequency.",
+      "missing_data_policy": "What could not be settled is left out and lowers the coverage. A gap in the output counts only where Crossref confirms the inventory.",
+      "self_citation_policy": "Not applicable: citations are shown beside the rating and never scored.",
+      "retraction_policy": "Not applicable: uses no citation counts.",
+      "coverage_requirements": "Coverage of 80% or more standard, 60% to under 80% provisional, below 60% no score; at least 10 items.",
+      "publication_rules": "Shadow only. Totals are published; results of journals are not. The monthly ratings use the versions in force.",
+      "known_limitations": [
+        "Not independently reviewed.",
+        "Mostly a record of what a journal states on its website; many journals score near 100.",
+        "About one site finding in eight is wrong, so the nine-letter scale is finer than the data allow.",
+        "About a third of websites could not be read automatically."
+      ],
+      "spec": "AJR-2.0-SPEC.md",
+      "implementation": "src/ajr2/",
+      "engine_constant": null,
+      "previous_versions": []
+    },
+    {
       "id": "AJR-M",
       "name": "Mature Journal Rating",
       "status": "in_force",
@@ -134,6 +165,37 @@
         "AJR-M-1.0",
         "AJR-M-1.1"
       ]
+    },
+    {
+      "id": "AJR-M",
+      "name": "Mature Journal Rating",
+      "status": "experimental",
+      "version": "AJR-M-2.0-shadow.1",
+      "stamps": [
+        "AJR-M-2.0-shadow.1"
+      ],
+      "first_applied": null,
+      "purpose": "Rates how a journal of 60 months or more is run and how its articles are cited in their fields.",
+      "formula": "0.35 x PNCI percentile in the subject category + 0.65 x points obtained over points settled, times 100, for site statements and stability, each item with its points of AJR-M-1.2.",
+      "unit": "points, 0 to 100, with a range",
+      "statistical_window": "The cut-off date; output of the last five complete years; PNCI-2.0 of the last complete year.",
+      "eligible_population": "Journals at the mature stage of LIFECYCLE-2.0-shadow.1: 60 months, five years with items, 30 items in the PNCI window, and a PNCI.",
+      "data_requirements": "As AJR-E-2.0, with PNCI-2.0 and the subject classification of publications.",
+      "missing_data_policy": "As AJR-E-2.0. Without a PNCI no score is given.",
+      "self_citation_policy": "Included in PNCI; their share is shown.",
+      "retraction_policy": "As in PNCI-2.0: retracted items stay in the denominator without citations.",
+      "coverage_requirements": "Coverage of 80% or more standard, 60% to under 80% provisional, below 60% no score.",
+      "publication_rules": "Shadow only. Totals are published; results of journals are not. The monthly ratings use the versions in force.",
+      "known_limitations": [
+        "Not independently reviewed.",
+        "Citation has 35 points but decides far more than 35% of the differences between journals; the share is still to be decided.",
+        "Journals whose works have no DOI seldom have a PNCI and stay with AJR-E.",
+        "One metric year only."
+      ],
+      "spec": "AJR-2.0-SPEC.md",
+      "implementation": "src/ajr2/",
+      "engine_constant": null,
+      "previous_versions": []
     },
     {
       "id": "PCI",

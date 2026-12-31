@@ -10,6 +10,23 @@ whether two PCI values across years were computed the same way." This file
 existing at all is itself new — no top-level CHANGELOG previously existed
 despite PJR-SPEC.md referencing one since v1.0.
 
+## 2026-12-31 — AJR-E, AJR-M and the step between them, version 2.0 as shadow
+
+**No change to any published value.** AJR-E-1.2, AJR-M-1.2 and LIFECYCLE-1.1
+stay in force and the monthly ratings use them.
+
+### Added
+- `AJR-2.0-SPEC.md`: AJR-E-2.0, AJR-M-2.0 (one citation indicator instead of
+  three) and LIFECYCLE-2.0 (output, items and measured citations beside age), all
+  shadow.1.
+- `audits/next-generation-phase-3b-2026-12/`: the first run and its checks.
+- `governance/methodologies.json`: the two registered as experimental.
+
+### Found in the versions in force, not changed
+- `AJR-M-1.0-SPEC.md` § 2 says a citation indicator that is not available does not
+  count against a journal. posi-engine leaves its points out of the total without
+  lowering the maximum, so it does. No journal has been rated with AJR-M yet.
+
 ## 2026-12-31 — PCI, PCS and PNCI from citation relations as shadow
 
 **No change to any published value.** PCI-1.0, PCS-1.0 and PNCI-1.0 stay in
