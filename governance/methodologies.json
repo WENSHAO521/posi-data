@@ -460,6 +460,37 @@
       "previous_versions": []
     },
     {
+      "id": "GLOBAL-BENCHMARK",
+      "name": "Global Benchmark Population",
+      "status": "experimental",
+      "version": "GLOBAL-BENCHMARK-1.0-shadow.1",
+      "stamps": [
+        "GLOBAL-BENCHMARK-1.0-shadow.1"
+      ],
+      "first_applied": null,
+      "purpose": "Says which journals a journal is compared with in its subject category, and records why each other journal is not among them. Computes no rank.",
+      "formula": "A journal is in the population of its primary category when its identity is settled, PNCI-2.0 can be stated for it and its category is known with high confidence or was set by a reviewer.",
+      "unit": "membership, with every reason for exclusion",
+      "statistical_window": "As PNCI-2.0: items of Y-4 to Y-1.",
+      "eligible_population": "Every journal of the global corpus.",
+      "data_requirements": "The global corpus, journal identities, CITATION-GRAPH GRAPH-0.1, PNCI-2.0 with its reliability, and PSC-CROSSWALK-1.0.",
+      "missing_data_policy": "A journal whose citations cannot be observed is left out with that reason. It is not taken as uncited.",
+      "self_citation_policy": "As PNCI-2.0; membership depends on no citation count.",
+      "retraction_policy": "As PNCI-2.0.",
+      "coverage_requirements": "At least 10 items and 75% of them observable; provisional under 20 items, 90% or two publication years. At least 20 members for a category to be ranked.",
+      "publication_rules": "Shadow only. Totals are published in annual snapshots that are never edited; the list of journals is not published.",
+      "known_limitations": [
+        "Not independently reviewed.",
+        "Journals without DOIs are almost absent, because their citations can seldom be observed.",
+        "37% of the journals with a value have no place because their subject is uncertain or not single.",
+        "Journals of South-East Asia are left out for their subject more often than others."
+      ],
+      "spec": "GLOBAL-BENCHMARK-1.0-SPEC.md",
+      "implementation": "src/benchmark/",
+      "engine_constant": null,
+      "previous_versions": []
+    },
+    {
       "id": "GLOBAL-INDEX",
       "name": "Global index population",
       "status": "in_force",

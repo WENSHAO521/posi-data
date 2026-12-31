@@ -1,0 +1,10 @@
+{
+ "question": "Do the works of journals with more Crossref works than Crossref counts belong to another journal?",
+ "sample": "Two works of up to 60 journals per band, looked up at Crossref on 2026-12-31",
+ "ratio_of_inventory_to_crossref_count": {
+  "0.9 to 1.1": { "this_journal": 119, "request_failed": 1 },
+  "1.1 to 1.5": { "this_journal": 114, "no_issn_in_record": 6 },
+  "1.5 to 2": { "this_journal": 86, "no_issn_in_record": 28, "request_failed": 2 },
+  "over 2": { "this_journal": 40, "no_issn_in_record": 78, "request_failed": 2 }
+ }
+}
