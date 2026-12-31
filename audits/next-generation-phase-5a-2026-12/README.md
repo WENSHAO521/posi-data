@@ -56,7 +56,7 @@ Of the 92,438 works taken back:
 
 100 works were drawn from each row. A title without a mark does not contradict
 the register: many publishers leave the title as it was, as the first row shows.
-For the third row, PubMed itself lists 1,388 of 1,389 works as "Retracted
+For the third row, PubMed itself lists 1,388 of the 1,389 works looked up there as "Retracted
 Publication"; the last is a notice.
 
 - **Dates.** Two sources that both give a day agree within 31 days for 93% to 96%
