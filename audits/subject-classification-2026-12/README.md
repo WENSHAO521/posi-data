@@ -31,7 +31,7 @@ and correct the crosswalk; the figures below are from the odd half.
 | High confidence as published | 7,610 | 78.6% | 82.2% |
 | High confidence in the shadow run | 6,679 | 80.5% | 90.9% |
 | High in both, different category | 877 | 27.5% | 79.4% |
-| Medium in the shadow run | 1,505 | 59.1% | 72.7% |
+| Medium in the shadow run | 1,505 | 59.1% | 72.8% |
 | Low in the shadow run | 853 | 57.0% | 62.3% |
 
 A journal agrees when its category is one that the Library of Congress class
