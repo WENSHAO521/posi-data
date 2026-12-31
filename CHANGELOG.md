@@ -10,6 +10,23 @@ whether two PCI values across years were computed the same way." This file
 existing at all is itself new — no top-level CHANGELOG previously existed
 despite PJR-SPEC.md referencing one since v1.0.
 
+## 2026-12-31 — Observed zeros in the shadow citation indicators
+
+**No change to any published value.** Affects experimental methods only.
+
+### Changed
+- `CITATION-INDICATORS-2.0-SPEC.md`: PCI, PCS and PNCI 2.0 go to `shadow.2`. An
+  uncited item counts as zero only if works with its kind of identifier are measured to
+  be found cited at least 75% as reliably as those at Crossref (§ 5). DOIs that are not
+  registered, and those at DataCite, do not pass now.
+- `benchmarks/GB-2025-shadow.2/`: new snapshot from it; replaces GB-2025-shadow.1,
+  which stays.
+- `governance/methodologies.json`: the new versions.
+
+### Added
+- `audits/next-generation-doi-observability-2026-12/`: the measurement, and the
+  benchmark and ranking before and after.
+
 ## 2026-12-31 — Register of retractions, corrections and expressions of concern (experimental)
 
 **No change to any published value.** PJR-SPEC.md § 7 is unchanged; the register

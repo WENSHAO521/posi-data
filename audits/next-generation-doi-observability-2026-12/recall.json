@@ -1,0 +1,100 @@
+{
+ "measured_at": "2026-12-31",
+ "graph_version": "GRAPH-0.1",
+ "metric_year": 2025,
+ "window": {
+  "items": [
+   2021,
+   2024
+  ],
+  "citing": [
+   2021,
+   2025
+  ]
+ },
+ "source": "Semantic Scholar API",
+ "classes": {
+  "crossref": {
+   "items_asked": 6680,
+   "items_known_to_the_source": 6418,
+   "journals": 2381,
+   "relations": 11469,
+   "found": 9431,
+   "with_references": 9819,
+   "with_references_found": 9192
+  },
+  "datacite": {
+   "items_asked": 8000,
+   "items_known_to_the_source": 830,
+   "journals": 216,
+   "relations": 851,
+   "found": 405,
+   "with_references": 673,
+   "with_references_found": 402
+  },
+  "other": {
+   "items_asked": 4082,
+   "items_known_to_the_source": 3221,
+   "journals": 438,
+   "relations": 3555,
+   "found": 2502,
+   "with_references": 3323,
+   "with_references_found": 2496
+  },
+  "unregistered": {
+   "items_asked": 8000,
+   "items_known_to_the_source": 2745,
+   "journals": 768,
+   "relations": 3514,
+   "found": 1597,
+   "with_references": 2430,
+   "with_references_found": 1597
+  }
+ },
+ "result": {
+  "crossref": {
+   "recall": 0.822,
+   "recall_with_references": 0.936,
+   "relative": 1,
+   "relative_range_95": [
+    1,
+    1
+   ],
+   "observable": true,
+   "same_verdict_in_draws": 1
+  },
+  "datacite": {
+   "recall": 0.476,
+   "recall_with_references": 0.597,
+   "relative": 0.579,
+   "relative_range_95": [
+    0.463,
+    0.682
+   ],
+   "observable": false,
+   "same_verdict_in_draws": 1
+  },
+  "other": {
+   "recall": 0.704,
+   "recall_with_references": 0.751,
+   "relative": 0.802,
+   "relative_range_95": [
+    0.727,
+    0.867
+   ],
+   "observable": true,
+   "same_verdict_in_draws": 0.919
+  },
+  "unregistered": {
+   "recall": 0.454,
+   "recall_with_references": 0.657,
+   "relative": 0.553,
+   "relative_range_95": [
+    0.514,
+    0.593
+   ],
+   "observable": false,
+   "same_verdict_in_draws": 1
+  }
+ }
+}

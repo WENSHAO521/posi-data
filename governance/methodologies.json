@@ -233,9 +233,9 @@
       "id": "PCI",
       "name": "POSI Citation Impact",
       "status": "experimental",
-      "version": "PCI-2.0-shadow.1",
+      "version": "PCI-2.0-shadow.2",
       "stamps": [
-        "PCI-2.0-shadow.1"
+        "PCI-2.0-shadow.2"
       ],
       "first_applied": null,
       "purpose": "Average citations in one year to a journal's items of the two preceding years, from citation relations.",
@@ -243,8 +243,8 @@
       "unit": "citations per item",
       "statistical_window": "Citations in year Y; items of the two preceding years.",
       "eligible_population": "Every corpus journal; articles, reviews, data papers and software papers, with or without a DOI.",
-      "data_requirements": "CITATION-GRAPH GRAPH-0.1 with its publication inventory.",
-      "missing_data_policy": "All eligible items stay in the denominator, so the value is a floor. Items whose citations cannot be observed lower the coverage, and under 75% no value is given.",
+      "data_requirements": "CITATION-GRAPH GRAPH-0.1 with its publication inventory, doi.org for the DOIs in no registry, and a recall measurement against Semantic Scholar.",
+      "missing_data_policy": "All eligible items stay in the denominator, so the value is a floor. An uncited item is a zero only if works with its kind of identifier are measured to be found cited at least 75% as reliably as those at Crossref; otherwise it lowers the coverage, and under 75% no value is given.",
       "self_citation_policy": "Included; also given without them.",
       "retraction_policy": "Retracted works stay in the denominator. Citations to and from them are not counted.",
       "coverage_requirements": "No value under 75% observable items or under 10 items; provisional under 90% or under 20 items.",
@@ -252,13 +252,16 @@
       "known_limitations": [
         "Not independently reviewed.",
         "Works without a DOI are rarely seen as cited, so few journals in Thai, Japanese or Korean get a value.",
+        "Journals whose DOIs are mostly unregistered or registered at DataCite seldom get a value.",
         "Some citations of books are attributed to their reviews; journals with most citations from one source are marked provisional.",
         "Conference papers are not counted, which is still to be decided."
       ],
       "spec": "CITATION-INDICATORS-2.0-SPEC.md",
       "implementation": "src/indicators/",
       "engine_constant": null,
-      "previous_versions": []
+      "previous_versions": [
+        "PCI-2.0-shadow.1"
+      ]
     },
     {
       "id": "PNCI",
@@ -298,9 +301,9 @@
       "id": "PNCI",
       "name": "POSI Normalized Citation Indicator",
       "status": "experimental",
-      "version": "PNCI-2.0-shadow.1",
+      "version": "PNCI-2.0-shadow.2",
       "stamps": [
-        "PNCI-2.0-shadow.1"
+        "PNCI-2.0-shadow.2"
       ],
       "first_applied": null,
       "purpose": "Citation impact normalized by the publication's own subject, year and type.",
@@ -308,8 +311,8 @@
       "unit": "ratio; 1.00 is the average of the comparison population",
       "statistical_window": "Items of Y-4 to Y-1; citations of Y-4 to Y.",
       "eligible_population": "Every corpus journal; articles, reviews, data papers and software papers, with or without a DOI.",
-      "data_requirements": "CITATION-GRAPH GRAPH-0.1 with its publication inventory. Publication subjects of PSC-CROSSWALK-1.0-shadow.",
-      "missing_data_policy": "All eligible items stay in the denominator, so the value is a floor. Items whose citations cannot be observed lower the coverage, and under 75% no value is given. Items without a subject are left out.",
+      "data_requirements": "CITATION-GRAPH GRAPH-0.1 with its publication inventory, doi.org for the DOIs in no registry, and a recall measurement against Semantic Scholar. Publication subjects of PSC-CROSSWALK-1.0-shadow.",
+      "missing_data_policy": "All eligible items stay in the denominator, so the value is a floor. An uncited item is a zero only if works with its kind of identifier are measured to be found cited at least 75% as reliably as those at Crossref; otherwise it lowers the coverage, and under 75% no value is given. Items without a subject are left out.",
       "self_citation_policy": "Included; the share due to them is given.",
       "retraction_policy": "Retracted works stay in the denominator. Citations to and from them are not counted.",
       "coverage_requirements": "No value under 75% observable items or under 10 items; provisional under 90% or under 20 items.",
@@ -317,6 +320,7 @@
       "known_limitations": [
         "Not independently reviewed.",
         "Works without a DOI are rarely seen as cited, so few journals in Thai, Japanese or Korean get a value.",
+        "Journals whose DOIs are mostly unregistered or registered at DataCite seldom get a value.",
         "Some citations of books are attributed to their reviews; journals with most citations from one source are marked provisional.",
         "Conference papers are not counted, which is still to be decided.",
         "The interval given holds the true mean less often than 95% in small journals.",
@@ -325,7 +329,9 @@
       "spec": "CITATION-INDICATORS-2.0-SPEC.md",
       "implementation": "src/indicators/",
       "engine_constant": null,
-      "previous_versions": []
+      "previous_versions": [
+        "PNCI-2.0-shadow.1"
+      ]
     },
     {
       "id": "PCS",
@@ -363,9 +369,9 @@
       "id": "PCS",
       "name": "POSI Citation Score",
       "status": "experimental",
-      "version": "PCS-2.0-shadow.1",
+      "version": "PCS-2.0-shadow.2",
       "stamps": [
-        "PCS-2.0-shadow.1"
+        "PCS-2.0-shadow.2"
       ],
       "first_applied": null,
       "purpose": "Four-year average of citations per item, with citing and cited works in the same four years. Runs beside PCS-1.0 and does not replace it.",
@@ -373,8 +379,8 @@
       "unit": "citations per item",
       "statistical_window": "Items and citations of Y-3 to Y.",
       "eligible_population": "Every corpus journal; articles, reviews, data papers and software papers, with or without a DOI.",
-      "data_requirements": "CITATION-GRAPH GRAPH-0.1 with its publication inventory.",
-      "missing_data_policy": "All eligible items stay in the denominator, so the value is a floor. Items whose citations cannot be observed lower the coverage, and under 75% no value is given.",
+      "data_requirements": "CITATION-GRAPH GRAPH-0.1 with its publication inventory, doi.org for the DOIs in no registry, and a recall measurement against Semantic Scholar.",
+      "missing_data_policy": "All eligible items stay in the denominator, so the value is a floor. An uncited item is a zero only if works with its kind of identifier are measured to be found cited at least 75% as reliably as those at Crossref; otherwise it lowers the coverage, and under 75% no value is given.",
       "self_citation_policy": "Included; also given without them.",
       "retraction_policy": "Retracted works stay in the denominator. Citations to and from them are not counted.",
       "coverage_requirements": "No value under 75% observable items or under 10 items; provisional under 90% or under 20 items.",
@@ -382,6 +388,7 @@
       "known_limitations": [
         "Not independently reviewed.",
         "Works without a DOI are rarely seen as cited, so few journals in Thai, Japanese or Korean get a value.",
+        "Journals whose DOIs are mostly unregistered or registered at DataCite seldom get a value.",
         "Some citations of books are attributed to their reviews; journals with most citations from one source are marked provisional.",
         "Conference papers are not counted, which is still to be decided.",
         "Its window differs from PCS-1.0; the two are not comparable."
@@ -389,7 +396,9 @@
       "spec": "CITATION-INDICATORS-2.0-SPEC.md",
       "implementation": "src/indicators/",
       "engine_constant": null,
-      "previous_versions": []
+      "previous_versions": [
+        "PCS-2.0-shadow.1"
+      ]
     },
     {
       "id": "CITATION-RANK",
@@ -574,7 +583,7 @@
       "publication_rules": "Shadow only. Totals are published; results by journal are not.",
       "known_limitations": [
         "Not independently reviewed.",
-        "Journals whose DOIs are mostly registered outside Crossref stand 28 percentile points lower than comparable journals, probably in part because their citations are missed.",
+        "Journals whose DOIs are registered at agencies other than Crossref and DataCite stand about 17 percentile points lower than comparable journals; measured missing citations explain only a small part.",
         "For 45% of ranked journals the quartile does not hold in nine of ten redraws of their publications.",
         "Zones cut the same percentile as quartiles and add no information."
       ],

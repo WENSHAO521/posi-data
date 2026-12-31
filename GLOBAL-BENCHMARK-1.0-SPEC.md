@@ -7,7 +7,8 @@ edition of December 2027.
 
 Version: `GLOBAL-BENCHMARK-1.0-shadow.1`. Implementation: posi-engine
 `src/benchmark/`, `scripts/benchmark/`. First snapshot:
-[benchmarks/GB-2025-shadow.1](./benchmarks/GB-2025-shadow.1/manifest.json).
+[benchmarks/GB-2025-shadow.1](./benchmarks/GB-2025-shadow.1/manifest.json), replaced by
+[GB-2025-shadow.2](./benchmarks/GB-2025-shadow.2/manifest.json).
 Evidence: [audits/next-generation-phase-4b-2026-12](./audits/next-generation-phase-4b-2026-12/README.md).
 
 ## 1. What it is for
@@ -101,7 +102,8 @@ it again.
 - **Journals without DOIs are almost absent.** They are not excluded for it, but
   their citations can seldom be observed, and a zero would be invented. An item
   without a DOI becomes observable by being cited, so those that do enter are the
-  cited ones.
+  cited ones. From GB-2025-shadow.2 on the same holds for journals whose DOIs are
+  mostly unregistered or registered at DataCite.
 - A journal whose subject is not certain has a value but no place. This falls more
   often on some regions than on others.
 - The registry holds the journals with an ISSN that OpenAlex or Crossref know. It

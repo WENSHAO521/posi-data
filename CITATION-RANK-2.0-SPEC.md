@@ -8,6 +8,8 @@ reviewed. The target is the edition of December 2027.
 Version: `CITATION-RANK-2.0-shadow.1`. Implementation: posi-engine
 `src/ranking2/`, `scripts/ranking2/`. First run and checks:
 [audits/next-generation-phase-4c-2026-12](./audits/next-generation-phase-4c-2026-12/README.md).
+Run again on PNCI-2.0-shadow.2:
+[audits/next-generation-doi-observability-2026-12](./audits/next-generation-doi-observability-2026-12/README.md).
 
 ## 1. What changes from 1.0
 
@@ -75,7 +77,7 @@ category is ranked again, 200 times, from a fixed seed. The middle 90% of a
 journal's percentiles is its `percentile_range`; the share of draws in its
 quartile is `quartile_held`. They show how much a rank depends on which
 publications are in the window. They are not confidence intervals (those of small
-journals are too narrow, CITATION-INDICATORS-2.0 § 5), say nothing about missing
+journals are too narrow, CITATION-INDICATORS-2.0 § 6), say nothing about missing
 citations, and decide nothing.
 
 ## 6. Editions
@@ -90,9 +92,6 @@ the method is shown apart from that of the journal.
 
 ## 7. To be decided before this comes into force
 
-- **DOIs registered outside Crossref.** Their items count as observable, but their
-  citations are seen far less often. This has to be settled in
-  CITATION-INDICATORS-2.0 first.
 - Whether positions are published, and how they are told apart from ranks.
 - Whether zones stay, as they add no information of their own.
 - Whether PNCI excludes a journal's own citations.

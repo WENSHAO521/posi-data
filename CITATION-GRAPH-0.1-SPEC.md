@@ -85,7 +85,7 @@ State of the citation count of a work:
 | State | When |
 |---|---|
 | `OBSERVED_POSITIVE` | at least one relation |
-| `OBSERVED_ZERO` | none, and the work has a DOI, so both sources could name it |
+| `OBSERVED_ZERO` | none, and the work has a DOI, so both sources could name it. **Too wide:** many such DOIs are not registered or seldom matched; indicators use [CITATION-INDICATORS-2.0](./CITATION-INDICATORS-2.0-SPEC.md) § 5 |
 | `NOT_OBSERVABLE` | none, and the work has no DOI |
 | `UNRESOLVED_IDENTITY` | none, and the work cannot be identified (section 2) |
 | `PENDING_VERIFICATION` | suspected duplicate |
