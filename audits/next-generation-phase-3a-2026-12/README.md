@@ -71,7 +71,7 @@ The AI system that wrote the method read a random 160 findings and all
 | Nothing found, mandatory, first pass | 41 of 52 |
 | Nothing found, mandatory, after corrections | 34 of 39 |
 
-The patterns behind the errors, and seven faults found in code review, were
+The patterns behind the errors, and six faults found in code review, were
 corrected and the sample run again; the results above are from that last run.
 Between the last two runs 3 of 282 outcomes changed. Accuracy after the last corrections has
 not been measured on new journals.
