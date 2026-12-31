@@ -120,5 +120,8 @@ Core Collection journals. No rule reads a publisher.
 - Some pairs are registered the wrong way round. 57 publications marked as retracted in
   their title, 48 of them with ten references or more, are named as notices and not as
   retracted; they stay items and their citations count. To be mended in the register.
-- Notices were looked for from 2020 on, which covers every window used here.
+- Notices were looked for from 2020 on, which covers every window of the indicators and
+  signals. The shadow AJR also reads when a journal began. Leaving out all 19,088 older
+  candidates too, without looking at their titles, changes no stage and moves the start
+  of one journal.
 - The benchmark GB-2025-shadow.2 and Citation Ranking 2.0 still rest on PNCI shadow.2.
