@@ -35,6 +35,37 @@
       "previous_versions": []
     },
     {
+      "id": "PQF",
+      "name": "Publication Quality Framework",
+      "status": "experimental",
+      "version": "PQF-2.0-shadow.1",
+      "stamps": [
+        "PQF-2.0-shadow.1"
+      ],
+      "first_applied": null,
+      "purpose": "Records whether a journal states publicly how it is governed, one criterion at a time. Not a ranking and not a measure of impact.",
+      "formula": "No score and no weights. Eligible when all eight mandatory criteria are verified; Insufficient Evidence when one was looked for and not found; Review Required when one could not be settled; Not Eligible only when a reviewer has confirmed non-compliance or a critical concern.",
+      "unit": "status per criterion and an outcome",
+      "statistical_window": "The journal's website on the assessment date; evidence is valid for 365 days.",
+      "eligible_population": "Any journal with a public website.",
+      "data_requirements": "The journal's own public pages. No DOI, database listing or citation data.",
+      "missing_data_policy": "A page that could not be read leaves the criterion pending. Nothing found is not a violation.",
+      "self_citation_policy": "Not applicable: uses no citation counts.",
+      "retraction_policy": "Not applicable: records whether a corrections policy is published, not retracted works.",
+      "coverage_requirements": "At least three inner pages read before nothing found is reported.",
+      "publication_rules": "Shadow only. Totals are published; results by journal are not.",
+      "known_limitations": [
+        "Not independently reviewed; accuracy was checked only by the AI system that wrote the method.",
+        "About one finding in ten was wrong in that check.",
+        "About a third of sampled websites could not be read automatically, all 14 Persian ones included.",
+        "The outcome depends strongly on which criteria are mandatory."
+      ],
+      "spec": "PQF-2.0-SPEC.md",
+      "implementation": "src/pqf2/assess.mjs",
+      "engine_constant": null,
+      "previous_versions": []
+    },
+    {
       "id": "AJR-E",
       "name": "Early-stage Journal Rating",
       "status": "in_force",

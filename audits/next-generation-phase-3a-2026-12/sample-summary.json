@@ -1,0 +1,830 @@
+{
+ "methodology_version": "PQF-2.0-shadow.1",
+ "official": false,
+ "all": {
+  "journals": 282,
+  "pqf1": {
+   "scored": 282,
+   "mean": 47.8,
+   "status": {
+    "not_eligible": 101,
+    "insufficient_evidence": 69,
+    "review_required": 78,
+    "eligible": 34
+   }
+  },
+  "pqf2": {
+   "site_read": 192,
+   "outcome": {
+    "review_required": 138,
+    "eligible": 113,
+    "insufficient_evidence": 31
+   },
+   "outcome_site_read": {
+    "review_required": 48,
+    "eligible": 113,
+    "insufficient_evidence": 31
+   }
+  }
+ },
+ "site_not_read": {
+  "robots_txt": 11,
+  "address_not_found": 4,
+  "site_refused": 29,
+  "site_unreachable": 43,
+  "page_needs_browser": 3
+ },
+ "pqf1_status_against_pqf2_outcome": {
+  "insufficient_evidence": {
+   "review_required": 7,
+   "eligible": 26,
+   "insufficient_evidence": 8
+  },
+  "review_required": {
+   "review_required": 15,
+   "eligible": 29,
+   "insufficient_evidence": 5
+  },
+  "not_eligible": {
+   "eligible": 38,
+   "insufficient_evidence": 13,
+   "review_required": 23
+  },
+  "eligible": {
+   "eligible": 20,
+   "insufficient_evidence": 5,
+   "review_required": 3
+  }
+ },
+ "pqf1_mean_by_pqf2_outcome": {
+  "eligible": 49,
+  "insufficient_evidence": 46.1,
+  "review_required": 47.5
+ },
+ "rank_correlation_pqf1_score_with_verified_criteria": {
+  "journals": 192,
+  "spearman": -0.003
+ },
+ "criteria": {
+  "PQF2-EG-1": {
+   "class": "mandatory",
+   "pending_verification": 20,
+   "verified": 170,
+   "no_public_evidence": 2
+  },
+  "PQF2-EG-2": {
+   "class": "mandatory",
+   "pending_verification": 21,
+   "verified": 170,
+   "no_public_evidence": 1
+  },
+  "PQF2-EI-1": {
+   "class": "recommended",
+   "pending_verification": 42,
+   "no_public_evidence": 107,
+   "verified": 43
+  },
+  "PQF2-PR-1": {
+   "class": "mandatory",
+   "pending_verification": 13,
+   "verified": 179
+  },
+  "PQF2-PR-2": {
+   "class": "recommended",
+   "pending_verification": 44,
+   "no_public_evidence": 60,
+   "verified": 88
+  },
+  "PQF2-PE-1": {
+   "class": "mandatory",
+   "pending_verification": 42,
+   "verified": 135,
+   "no_public_evidence": 15
+  },
+  "PQF2-RI-1": {
+   "class": "recommended",
+   "pending_verification": 25,
+   "verified": 147,
+   "no_public_evidence": 20
+  },
+  "PQF2-RI-2": {
+   "class": "recommended",
+   "pending_verification": 37,
+   "verified": 65,
+   "no_public_evidence": 90
+  },
+  "PQF2-AT-1": {
+   "class": "recommended",
+   "pending_verification": 43,
+   "verified": 123,
+   "no_public_evidence": 26
+  },
+  "PQF2-AT-2": {
+   "class": "recommended",
+   "pending_verification": 24,
+   "verified": 166,
+   "no_public_evidence": 2
+  },
+  "PQF2-FT-1": {
+   "class": "mandatory",
+   "pending_verification": 22,
+   "verified": 162,
+   "no_public_evidence": 8
+  },
+  "PQF2-FT-2": {
+   "class": "recommended",
+   "pending_verification": 41,
+   "verified": 26,
+   "no_public_evidence": 125
+  },
+  "PQF2-FT-3": {
+   "class": "recommended",
+   "pending_verification": 46,
+   "no_public_evidence": 69,
+   "verified": 77
+  },
+  "PQF2-CL-1": {
+   "class": "mandatory",
+   "pending_verification": 19,
+   "verified": 172,
+   "no_public_evidence": 1
+  },
+  "PQF2-CL-2": {
+   "class": "recommended",
+   "pending_verification": 13,
+   "verified": 177,
+   "no_public_evidence": 2
+  },
+  "PQF2-DP-1": {
+   "class": "recommended",
+   "pending_verification": 26,
+   "verified": 128,
+   "no_public_evidence": 38
+  },
+  "PQF2-RG-1": {
+   "class": "recommended",
+   "pending_verification": 19,
+   "verified": 157,
+   "no_public_evidence": 16
+  },
+  "PQF2-CR-1": {
+   "class": "recommended",
+   "pending_verification": 43,
+   "verified": 107,
+   "no_public_evidence": 42
+  },
+  "PQF2-CA-1": {
+   "class": "recommended",
+   "pending_verification": 44,
+   "no_public_evidence": 70,
+   "verified": 78
+  },
+  "PQF2-CI-1": {
+   "class": "recommended",
+   "pending_verification": 46,
+   "verified": 112,
+   "no_public_evidence": 34
+  },
+  "PQF2-DM-1": {
+   "class": "recommended",
+   "pending_verification": 45,
+   "verified": 69,
+   "no_public_evidence": 78
+  },
+  "PQF2-AI-1": {
+   "class": "recommended",
+   "pending_verification": 37,
+   "no_public_evidence": 65,
+   "verified": 90
+  },
+  "PQF2-PA-1": {
+   "class": "mandatory",
+   "pending_verification": 13,
+   "verified": 168,
+   "no_public_evidence": 11
+  },
+  "PQF2-PA-2": {
+   "class": "mandatory",
+   "verified": 180,
+   "pending_verification": 10,
+   "no_public_evidence": 2
+  },
+  "PQF2-MD-1": {
+   "class": "informational",
+   "pending_verification": 91,
+   "verified": 98,
+   "no_public_evidence": 3
+  },
+  "PQF2-MD-2": {
+   "class": "informational",
+   "no_public_evidence": 43,
+   "verified": 149
+  },
+  "PQF2-AC-1": {
+   "class": "informational",
+   "verified": 170,
+   "no_public_evidence": 22
+  }
+ },
+ "pending_reasons_mandatory": {
+  "few_pages_read": 116,
+  "on_another_site": 9,
+  "mentioned_only": 27,
+  "language_not_covered": 1,
+  "document_to_read": 5,
+  "site_unreachable": 1,
+  "site_refused": 1
+ },
+ "mandatory_set_sensitivity": {
+  "chosen": {
+   "criteria": [
+    "PQF2-EG-1",
+    "PQF2-EG-2",
+    "PQF2-PR-1",
+    "PQF2-PE-1",
+    "PQF2-FT-1",
+    "PQF2-CL-1",
+    "PQF2-PA-1",
+    "PQF2-PA-2"
+   ],
+   "outcome": {
+    "review_required": 48,
+    "eligible": 113,
+    "insufficient_evidence": 31
+   }
+  },
+  "every_must": {
+   "criteria": [
+    "PQF2-EG-1",
+    "PQF2-EG-2",
+    "PQF2-PR-1",
+    "PQF2-PE-1",
+    "PQF2-RI-1",
+    "PQF2-AT-1",
+    "PQF2-FT-1",
+    "PQF2-CL-1",
+    "PQF2-CA-1",
+    "PQF2-CI-1",
+    "PQF2-AI-1",
+    "PQF2-PA-1",
+    "PQF2-PA-2"
+   ],
+   "outcome": {
+    "review_required": 44,
+    "insufficient_evidence": 103,
+    "eligible": 45
+   }
+  }
+ },
+ "by_language": {
+  "Arabic": {
+   "journals": 14,
+   "pqf1": {
+    "scored": 14,
+    "mean": 55.4,
+    "status": {
+     "review_required": 8,
+     "insufficient_evidence": 4,
+     "eligible": 2
+    }
+   },
+   "pqf2": {
+    "site_read": 5,
+    "outcome": {
+     "review_required": 9,
+     "eligible": 5
+    },
+    "outcome_site_read": {
+     "eligible": 5
+    }
+   }
+  },
+  "Catalan": {
+   "journals": 14,
+   "pqf1": {
+    "scored": 14,
+    "mean": 36.1,
+    "status": {
+     "not_eligible": 8,
+     "insufficient_evidence": 4,
+     "review_required": 2
+    }
+   },
+   "pqf2": {
+    "site_read": 10,
+    "outcome": {
+     "review_required": 4,
+     "eligible": 5,
+     "insufficient_evidence": 5
+    },
+    "outcome_site_read": {
+     "eligible": 5,
+     "insufficient_evidence": 5
+    }
+   }
+  },
+  "Chinese": {
+   "journals": 14,
+   "pqf1": {
+    "scored": 14,
+    "mean": 59,
+    "status": {
+     "review_required": 9,
+     "insufficient_evidence": 1,
+     "not_eligible": 3,
+     "eligible": 1
+    }
+   },
+   "pqf2": {
+    "site_read": 12,
+    "outcome": {
+     "review_required": 12,
+     "insufficient_evidence": 2
+    },
+    "outcome_site_read": {
+     "review_required": 10,
+     "insufficient_evidence": 2
+    }
+   }
+  },
+  "English": {
+   "journals": 67,
+   "pqf1": {
+    "scored": 67,
+    "mean": 48.4,
+    "status": {
+     "not_eligible": 28,
+     "insufficient_evidence": 13,
+     "review_required": 18,
+     "eligible": 8
+    }
+   },
+   "pqf2": {
+    "site_read": 46,
+    "outcome": {
+     "review_required": 33,
+     "eligible": 30,
+     "insufficient_evidence": 4
+    },
+    "outcome_site_read": {
+     "eligible": 30,
+     "insufficient_evidence": 4,
+     "review_required": 12
+    }
+   }
+  },
+  "French": {
+   "journals": 14,
+   "pqf1": {
+    "scored": 14,
+    "mean": 41,
+    "status": {
+     "insufficient_evidence": 2,
+     "not_eligible": 8,
+     "review_required": 3,
+     "eligible": 1
+    }
+   },
+   "pqf2": {
+    "site_read": 13,
+    "outcome": {
+     "review_required": 4,
+     "insufficient_evidence": 8,
+     "eligible": 2
+    },
+    "outcome_site_read": {
+     "review_required": 3,
+     "insufficient_evidence": 8,
+     "eligible": 2
+    }
+   }
+  },
+  "German": {
+   "journals": 14,
+   "pqf1": {
+    "scored": 14,
+    "mean": 45.7,
+    "status": {
+     "review_required": 4,
+     "insufficient_evidence": 6,
+     "not_eligible": 4
+    }
+   },
+   "pqf2": {
+    "site_read": 10,
+    "outcome": {
+     "review_required": 9,
+     "eligible": 5
+    },
+    "outcome_site_read": {
+     "review_required": 5,
+     "eligible": 5
+    }
+   }
+  },
+  "Indonesian": {
+   "journals": 14,
+   "pqf1": {
+    "scored": 14,
+    "mean": 53.9,
+    "status": {
+     "insufficient_evidence": 3,
+     "not_eligible": 4,
+     "review_required": 2,
+     "eligible": 5
+    }
+   },
+   "pqf2": {
+    "site_read": 9,
+    "outcome": {
+     "review_required": 7,
+     "eligible": 6,
+     "insufficient_evidence": 1
+    },
+    "outcome_site_read": {
+     "review_required": 2,
+     "eligible": 6,
+     "insufficient_evidence": 1
+    }
+   }
+  },
+  "Italian": {
+   "journals": 14,
+   "pqf1": {
+    "scored": 14,
+    "mean": 50.4,
+    "status": {
+     "not_eligible": 5,
+     "review_required": 4,
+     "insufficient_evidence": 3,
+     "eligible": 2
+    }
+   },
+   "pqf2": {
+    "site_read": 9,
+    "outcome": {
+     "review_required": 7,
+     "eligible": 7
+    },
+    "outcome_site_read": {
+     "eligible": 7,
+     "review_required": 2
+    }
+   }
+  },
+  "Korean": {
+   "journals": 12,
+   "pqf1": {
+    "scored": 12,
+    "mean": 54.5,
+    "status": {
+     "not_eligible": 3,
+     "review_required": 3,
+     "eligible": 4,
+     "insufficient_evidence": 2
+    }
+   },
+   "pqf2": {
+    "site_read": 10,
+    "outcome": {
+     "eligible": 10,
+     "review_required": 2
+    },
+    "outcome_site_read": {
+     "eligible": 10
+    }
+   }
+  },
+  "Persian": {
+   "journals": 14,
+   "pqf1": {
+    "scored": 14,
+    "mean": 52.9,
+    "status": {
+     "review_required": 4,
+     "eligible": 3,
+     "insufficient_evidence": 5,
+     "not_eligible": 2
+    }
+   },
+   "pqf2": {
+    "site_read": 0,
+    "outcome": {
+     "review_required": 14
+    },
+    "outcome_site_read": {}
+   }
+  },
+  "Polish": {
+   "journals": 14,
+   "pqf1": {
+    "scored": 14,
+    "mean": 51.1,
+    "status": {
+     "insufficient_evidence": 7,
+     "eligible": 4,
+     "not_eligible": 2,
+     "review_required": 1
+    }
+   },
+   "pqf2": {
+    "site_read": 11,
+    "outcome": {
+     "review_required": 4,
+     "eligible": 9,
+     "insufficient_evidence": 1
+    },
+    "outcome_site_read": {
+     "eligible": 9,
+     "insufficient_evidence": 1,
+     "review_required": 1
+    }
+   }
+  },
+  "Portuguese": {
+   "journals": 14,
+   "pqf1": {
+    "scored": 14,
+    "mean": 39.9,
+    "status": {
+     "not_eligible": 7,
+     "insufficient_evidence": 3,
+     "review_required": 4
+    }
+   },
+   "pqf2": {
+    "site_read": 10,
+    "outcome": {
+     "review_required": 7,
+     "eligible": 5,
+     "insufficient_evidence": 2
+    },
+    "outcome_site_read": {
+     "review_required": 3,
+     "eligible": 5,
+     "insufficient_evidence": 2
+    }
+   }
+  },
+  "Russian": {
+   "journals": 14,
+   "pqf1": {
+    "scored": 14,
+    "mean": 49.9,
+    "status": {
+     "review_required": 7,
+     "eligible": 1,
+     "insufficient_evidence": 3,
+     "not_eligible": 3
+    }
+   },
+   "pqf2": {
+    "site_read": 7,
+    "outcome": {
+     "review_required": 8,
+     "eligible": 5,
+     "insufficient_evidence": 1
+    },
+    "outcome_site_read": {
+     "eligible": 5,
+     "review_required": 1,
+     "insufficient_evidence": 1
+    }
+   }
+  },
+  "Spanish": {
+   "journals": 15,
+   "pqf1": {
+    "scored": 15,
+    "mean": 42.5,
+    "status": {
+     "insufficient_evidence": 4,
+     "not_eligible": 8,
+     "review_required": 2,
+     "eligible": 1
+    }
+   },
+   "pqf2": {
+    "site_read": 10,
+    "outcome": {
+     "review_required": 7,
+     "eligible": 5,
+     "insufficient_evidence": 3
+    },
+    "outcome_site_read": {
+     "review_required": 2,
+     "eligible": 5,
+     "insufficient_evidence": 3
+    }
+   }
+  },
+  "Turkish": {
+   "journals": 14,
+   "pqf1": {
+    "scored": 14,
+    "mean": 44.3,
+    "status": {
+     "review_required": 4,
+     "not_eligible": 7,
+     "insufficient_evidence": 3
+    }
+   },
+   "pqf2": {
+    "site_read": 12,
+    "outcome": {
+     "review_required": 4,
+     "eligible": 9,
+     "insufficient_evidence": 1
+    },
+    "outcome_site_read": {
+     "review_required": 2,
+     "eligible": 9,
+     "insufficient_evidence": 1
+    }
+   }
+  },
+  "Ukrainian": {
+   "journals": 15,
+   "pqf1": {
+    "scored": 15,
+    "mean": 42.1,
+    "status": {
+     "not_eligible": 7,
+     "review_required": 3,
+     "insufficient_evidence": 4,
+     "eligible": 1
+    }
+   },
+   "pqf2": {
+    "site_read": 13,
+    "outcome": {
+     "eligible": 10,
+     "review_required": 3,
+     "insufficient_evidence": 2
+    },
+    "outcome_site_read": {
+     "eligible": 10,
+     "review_required": 1,
+     "insufficient_evidence": 2
+    }
+   }
+  },
+  "groups under 5 journals": {
+   "journals": 5,
+   "pqf1": {
+    "scored": 5,
+    "mean": 42.4,
+    "status": {
+     "not_eligible": 2,
+     "insufficient_evidence": 2,
+     "eligible": 1
+    }
+   },
+   "pqf2": {
+    "site_read": 5,
+    "outcome": {
+     "review_required": 4,
+     "insufficient_evidence": 1
+    },
+    "outcome_site_read": {
+     "review_required": 4,
+     "insufficient_evidence": 1
+    }
+   }
+  }
+ },
+ "by_doaj": {
+  "listed": {
+   "journals": 254,
+   "pqf1": {
+    "scored": 254,
+    "mean": 48.7,
+    "status": {
+     "insufficient_evidence": 63,
+     "review_required": 76,
+     "not_eligible": 83,
+     "eligible": 32
+    }
+   },
+   "pqf2": {
+    "site_read": 174,
+    "outcome": {
+     "review_required": 125,
+     "eligible": 101,
+     "insufficient_evidence": 28
+    },
+    "outcome_site_read": {
+     "review_required": 45,
+     "eligible": 101,
+     "insufficient_evidence": 28
+    }
+   }
+  },
+  "not_listed": {
+   "journals": 28,
+   "pqf1": {
+    "scored": 28,
+    "mean": 40.3,
+    "status": {
+     "not_eligible": 18,
+     "insufficient_evidence": 6,
+     "review_required": 2,
+     "eligible": 2
+    }
+   },
+   "pqf2": {
+    "site_read": 18,
+    "outcome": {
+     "review_required": 13,
+     "eligible": 12,
+     "insufficient_evidence": 3
+    },
+    "outcome_site_read": {
+     "eligible": 12,
+     "insufficient_evidence": 3,
+     "review_required": 3
+    }
+   }
+  }
+ },
+ "by_size": {
+  "100 to 999 articles": {
+   "journals": 160,
+   "pqf1": {
+    "scored": 160,
+    "mean": 44.1,
+    "status": {
+     "not_eligible": 64,
+     "insufficient_evidence": 43,
+     "review_required": 39,
+     "eligible": 14
+    }
+   },
+   "pqf2": {
+    "site_read": 109,
+    "outcome": {
+     "review_required": 66,
+     "eligible": 76,
+     "insufficient_evidence": 18
+    },
+    "outcome_site_read": {
+     "review_required": 15,
+     "eligible": 76,
+     "insufficient_evidence": 18
+    }
+   }
+  },
+  "1000 articles or more": {
+   "journals": 34,
+   "pqf1": {
+    "scored": 34,
+    "mean": 54,
+    "status": {
+     "insufficient_evidence": 9,
+     "review_required": 14,
+     "not_eligible": 5,
+     "eligible": 6
+    }
+   },
+   "pqf2": {
+    "site_read": 25,
+    "outcome": {
+     "review_required": 18,
+     "eligible": 12,
+     "insufficient_evidence": 4
+    },
+    "outcome_site_read": {
+     "review_required": 9,
+     "eligible": 12,
+     "insufficient_evidence": 4
+    }
+   }
+  },
+  "under 100 articles": {
+   "journals": 88,
+   "pqf1": {
+    "scored": 88,
+    "mean": 52.2,
+    "status": {
+     "insufficient_evidence": 17,
+     "review_required": 25,
+     "not_eligible": 32,
+     "eligible": 14
+    }
+   },
+   "pqf2": {
+    "site_read": 58,
+    "outcome": {
+     "eligible": 25,
+     "review_required": 54,
+     "insufficient_evidence": 9
+    },
+    "outcome_site_read": {
+     "eligible": 25,
+     "review_required": 24,
+     "insufficient_evidence": 9
+    }
+   }
+  }
+ }
+}
