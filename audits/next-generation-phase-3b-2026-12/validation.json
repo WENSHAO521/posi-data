@@ -513,73 +513,73 @@
   },
   "stage_by_language": {
     "en": {
-      "journals_60_months": 74683,
+      "journals_60_months": 74581,
       "mature": 0.52,
       "transition": 0.19,
       "unobserved": 0.28
     },
     "id": {
-      "journals_60_months": 7170,
+      "journals_60_months": 7200,
       "mature": 0.54,
       "transition": 0.24,
       "unobserved": 0.21
     },
     "es": {
-      "journals_60_months": 6473,
+      "journals_60_months": 6477,
       "mature": 0.45,
       "transition": 0.34,
       "unobserved": 0.21
     },
     "pt": {
-      "journals_60_months": 4561,
+      "journals_60_months": 4570,
       "mature": 0.44,
-      "transition": 0.36,
+      "transition": 0.35,
       "unobserved": 0.21
     },
     "ja": {
-      "journals_60_months": 3111,
+      "journals_60_months": 3122,
       "mature": 0,
       "transition": 0.01,
       "unobserved": 0.99
     },
     "zh": {
-      "journals_60_months": 2750,
+      "journals_60_months": 2756,
       "mature": 0.02,
       "transition": 0.02,
       "unobserved": 0.96
     },
     "fr": {
-      "journals_60_months": 2261,
+      "journals_60_months": 2275,
       "mature": 0.46,
       "transition": 0.21,
       "unobserved": 0.33
     },
     "de": {
-      "journals_60_months": 1678,
+      "journals_60_months": 1673,
       "mature": 0.53,
       "transition": 0.14,
-      "unobserved": 0.34
+      "unobserved": 0.33
     },
     "tr": {
-      "journals_60_months": 1490,
+      "journals_60_months": 1493,
       "mature": 0.58,
       "transition": 0.29,
       "unobserved": 0.14
     },
     "ru": {
-      "journals_60_months": 1411,
+      "journals_60_months": 1419,
       "mature": 0.4,
       "transition": 0.25,
       "unobserved": 0.35
     },
     "ar": {
-      "journals_60_months": 939,
+      "journals_60_months": 937,
       "mature": 0.52,
       "transition": 0.21,
       "unobserved": 0.27
     },
     "pl": {
-      "journals_60_months": 928,
+      "journals_60_months": 929,
       "mature": 0.47,
       "transition": 0.23,
       "unobserved": 0.3
@@ -591,34 +591,34 @@
       "unobserved": 0.02
     },
     "it": {
-      "journals_60_months": 563,
+      "journals_60_months": 568,
       "mature": 0.4,
       "transition": 0.21,
       "unobserved": 0.39
     },
     "uk": {
-      "journals_60_months": 536,
+      "journals_60_months": 537,
       "mature": 0.54,
       "transition": 0.27,
       "unobserved": 0.2
     },
     "fa": {
-      "journals_60_months": 481,
+      "journals_60_months": 482,
       "mature": 0.06,
       "transition": 0.1,
       "unobserved": 0.84
     },
     "ko": {
-      "journals_60_months": 316,
+      "journals_60_months": 320,
       "mature": 0.08,
-      "transition": 0.08,
+      "transition": 0.07,
       "unobserved": 0.84
     },
     "hu": {
-      "journals_60_months": 273,
-      "mature": 0.54,
+      "journals_60_months": 277,
+      "mature": 0.53,
       "transition": 0.32,
-      "unobserved": 0.14
+      "unobserved": 0.15
     },
     "nl": {
       "journals_60_months": 255,

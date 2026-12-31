@@ -41,7 +41,10 @@ rules read no publisher, country, title or database listing.
   [PSC-CROSSWALK-1.0](./PSC-CROSSWALK.md).
 - Stated frequency: the registry record.
 
-A rating has a cut-off, the last day of a month. Nothing later is read.
+A rating has two dates. The **cut-off**, the last day of a month, holds for
+publications, stage and schedule: nothing later is counted. The **site date** is the
+day the website was read, which can be later, because a site cannot be read back in
+time. Both are recorded.
 
 ## 4. Stages (LIFECYCLE-2.0)
 
@@ -49,7 +52,7 @@ The first rule that applies:
 
 | Stage | Rule | Model |
 |---|---|---|
-| `unknown` | No dated item in the inventory | none |
+| `unknown` | No dated eligible item in the inventory | none |
 | `unobserved` | The inventory holds nothing of the last 24 months | none |
 | `observation` | Under 12 months since the start | none |
 | `early_stage` | Under 60 months | AJR-E |
@@ -176,7 +179,7 @@ part. A confirmed integrity suppression still replaces the whole result
 
 ## 9. Verification
 
-First run: 163,774 journals placed in a stage, 711 with site records, 387 with a
+First run: 175,540 journals placed in a stage, 11,766 of them unknown, 711 with site records, 387 with a
 score. Cut-off 30 September 2026.
 
 | Question | Finding | Consequence here |

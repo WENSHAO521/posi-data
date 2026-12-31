@@ -1,6 +1,7 @@
 # Next Generation, phase 3B: AJR-E, AJR-M and the step between them (2026-12-31)
 
-First shadow run of [AJR-2.0](../../AJR-2.0-SPEC.md), cut-off 30 September 2026.
+First shadow run of [AJR-2.0](../../AJR-2.0-SPEC.md). Publications are counted to
+30 September 2026; the websites were read on 31 December 2026.
 **No published rating was changed**, and the monthly ratings go on with AJR-E-1.2,
 AJR-M-1.2 and LIFECYCLE-1.1. Not yet independently reviewed. Results of single
 journals are not published.
@@ -18,7 +19,7 @@ Files: `summary.json` (the run), `validation.json` (every comparison below).
 
 ## Stages
 
-163,774 journals of the corpus have a dated item.
+175,540 corpus journals are in the inventory.
 
 | Stage | Journals |
 |---|---:|
@@ -26,6 +27,7 @@ Files: `summary.json` (the run), `validation.json` (every comparison below).
 | Unobserved (nothing in the last 24 months in the index) | 51,511 |
 | Early stage | 29,811 |
 | Transition | 23,616 |
+| Unknown (no dated eligible item) | 11,766 |
 | Observation (under 12 months) | 5,177 |
 
 Reasons for transition, more than one possible: citations not measured 15,060; a year
@@ -162,6 +164,8 @@ this first. The partner's website answered with an error on both days it was rea
 
 ## Limits
 
+- The websites were read three months after the publication cut-off, so a statement
+  added in between counts. Earlier copies of the sites were not kept.
 - Site findings were wrong in about one of eight cases when checked in phase 3A, by
   Claude and not by a person.
 - The schedule could be checked for 7 of 198 AJR-E journals.

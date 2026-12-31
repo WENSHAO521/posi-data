@@ -1,16 +1,21 @@
 {
   "shadow": true,
   "as_of": "2026-09-30",
+  "site_assessed": {
+    "from": "2026-12-31",
+    "to": "2026-12-31"
+  },
   "versions": {
     "ajr_e": "AJR-E-2.0-shadow.1",
     "ajr_m": "AJR-M-2.0-shadow.1",
     "lifecycle": "LIFECYCLE-2.0-shadow.1"
   },
-  "journals": 163774,
+  "journals": 175540,
   "stages": {
     "mature": 53659,
     "unobserved": 51511,
     "transition": 23616,
+    "unknown": 11766,
     "observation": 5177,
     "early_stage": 29811
   },
@@ -40,6 +45,6 @@
       "AJR-M PROVISIONAL": 23
     }
   },
-  "journals_sha256": "31130b0917da225efbead5fb214a215f43fb56c1a3695fb5a657da6e9ddd1a2f",
-  "ratings_sha256": "b3d825d89341367680f365f0017cf033a6faa8da66ca24bb0572acfcae8ebeaa"
+  "journals_sha256": "6bb800565b896d28e0b98e0805b2ad1b110b06c83225345a50c24adddf7fafb5",
+  "ratings_sha256": "1c90e551511341237b5fdf1bb00ae75a8daa859e25d05a1e9be6df7980c66de3"
 }
