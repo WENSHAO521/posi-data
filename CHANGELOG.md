@@ -10,6 +10,17 @@ whether two PCI values across years were computed the same way." This file
 existing at all is itself new — no top-level CHANGELOG previously existed
 despite PJR-SPEC.md referencing one since v1.0.
 
+## 2026-12-31 — Publication inventory and citation graph (experimental)
+
+**No change to any published value.** PCI, PCS and PNCI are computed as before.
+
+### Added
+- `CITATION-GRAPH-0.1-SPEC.md`: publication inventory by journal and year, one
+  relation per pair of works from OpenAlex and OpenCitations, and nine states
+  that tell zero citations from citations that cannot be seen.
+- `audits/next-generation-phase-2-2026-12/`: the first full run and its checks.
+- `governance/methodologies.json`: registered as experimental.
+
 ## 2026-12-31 — Subject classification 1.0 run on publications
 
 **No change to any published value.** Shadow results for 168.6 million
