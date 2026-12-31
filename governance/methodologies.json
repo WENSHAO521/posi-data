@@ -356,7 +356,7 @@
       "known_limitations": [
         "No person has reviewed the topic decisions or the level 3 disciplines.",
         "Checked against DOAJ's editors, so on open access journals only.",
-        "Not yet run on publications."
+        "Subjects of single publications have no independent labels to be checked against."
       ],
       "spec": "PSC-CROSSWALK.md",
       "implementation": "src/subjects/classify.mjs",
