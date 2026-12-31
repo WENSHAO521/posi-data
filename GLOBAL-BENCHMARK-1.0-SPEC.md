@@ -80,7 +80,7 @@ category below 20 is not merged with another to reach it.
 | `criteria.json` | the rules and limits as data |
 | `populations.json`, `exclusions.json` | sizes; every reason with the journals that leave at it, those it applies to, and those with no other reason |
 | `categories.json` | the subject population: members, their items and citations, and active journals of that category left out |
-| `composition.json` | every population by region, country, language, size, age, DOI, access and publisher size |
+| `composition.json` | every population by region, country, language, size, age, DOI, access and publisher size. Countries and languages with under 100 active journals are added up in one entry |
 | `publications.json` | the publication population: comparison groups by category, year and type |
 
 The list of journals is kept but not published while the method is a shadow; the

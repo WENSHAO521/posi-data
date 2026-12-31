@@ -194,6 +194,14 @@
    "standard": 996,
    "rate": 0.583
   },
+  "groups under 100 active journals": {
+   "registry": 2701,
+   "active": 1957,
+   "evaluation_eligible": 1472,
+   "benchmark": 823,
+   "standard": 627,
+   "rate": 0.421
+  },
   "UA": {
    "registry": 2261,
    "active": 1940,
@@ -795,6 +803,14 @@
    "benchmark": 647,
    "standard": 549,
    "rate": 0.517
+  },
+  "groups under 100 active journals": {
+   "registry": 1104,
+   "active": 1099,
+   "evaluation_eligible": 814,
+   "benchmark": 550,
+   "standard": 416,
+   "rate": 0.5
   },
   "ar": {
    "registry": 1028,
