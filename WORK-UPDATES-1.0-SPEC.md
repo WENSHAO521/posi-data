@@ -62,7 +62,8 @@ says `several_sources` or `one_source` and not "verified".
   are `superseded`.
 - Nothing disappears between editions. Evidence keeps the day it was first and
   last seen; an update no source gives any more stays, with
-  `still_reported: false`, and no longer decides the status.
+  `still_reported: false`, and no longer decides the status. Date and certainty
+  come from the evidence that sources still give.
 
 ## 4. Dates
 
