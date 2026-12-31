@@ -4,9 +4,11 @@
 and no published value reads this method. Not yet independently reviewed. The
 target is the edition of December 2027.
 
-Versions: `PCI-2.0-shadow.1`, `PCS-2.0-shadow.1`, `PNCI-2.0-shadow.1`.
+Versions: `PCI-2.0-shadow.2`, `PCS-2.0-shadow.2`, `PNCI-2.0-shadow.2`.
 Implementation: posi-engine `src/indicators/`, `scripts/indicators/`. First run
 and checks: [audits/next-generation-phase-3c-2026-12](./audits/next-generation-phase-3c-2026-12/README.md).
+What shadow.2 changes, with its evidence:
+[audits/next-generation-doi-observability-2026-12](./audits/next-generation-doi-observability-2026-12/README.md).
 
 ## 1. Data
 
@@ -35,7 +37,7 @@ years of PNCI-1.0 but ends the citations on a fixed date.
 **Eligible items.** Articles, reviews, data papers and software papers, with or
 without a DOI. Data papers are in the citable table of PJR-SPEC.md § 5; data and
 software papers were typed as articles when that table was written. Conference
-papers, preprints and book chapters are not counted (§ 6). Suspected duplicates
+papers, preprints and book chapters are not counted (§ 7). Suspected duplicates
 are left out on both sides.
 
 **Citations counted.** From articles and reviews in journals that are not
@@ -49,8 +51,8 @@ leaves out only later ones.
 
 **Denominator.** All eligible items, those whose citations cannot be observed
 too. The value is therefore a floor: citations that were found, per item. Dividing
-by the observable items only would be wrong, because an item without a DOI becomes
-observable by being cited. Coverage is given beside the value and never multiplied
+by the observable items only would be wrong, because an item that sources seldom
+find becomes observable by being cited. Coverage is given beside the value and never multiplied
 into it or used to scale it up.
 
 ## 3. Expected citations (PNCI)
@@ -78,18 +80,49 @@ It describes the data, not the journal. Nothing is ever `Verified` automatically
 | `INSUFFICIENT_DATA` | under 10 items; coverage under 75%; inventory check under 50%; no usable comparison group | no |
 | `NOT_APPLICABLE` | no eligible item, or more conference papers, preprints and book chapters than eligible items | no |
 
-Coverage is observable items over eligible items. The inventory check compares
+Coverage is observable items over eligible items (§ 5). The inventory check compares
 with Crossref's DOI counts and is skipped, not failed, for a journal that is not
 at Crossref. The limits are candidates; the audit gives the evidence for each.
 
-## 5. Fields given with each value
+## 5. Observable items
+
+A citation count of zero is a statement: nobody cited this. It may only be made of
+an item that the sources would have found cited. An item is observable when
+
+1. at least one relation cites it, or
+2. works with its kind of identifier are found cited nearly as reliably as those
+   with a DOI at Crossref.
+
+The kinds are: DOI at Crossref, at DataCite, or at another agency (together, as
+each is small); a printed DOI that doi.org does not know (**unregistered**); one that
+could not be looked up; no DOI. Whether a DOI exists is asked at doi.org for every
+item that OpenAlex finds in neither Crossref nor DataCite.
+
+**How it is measured.** Items of each kind are drawn at random, those at Crossref in
+the same languages and fields as the others. Semantic Scholar, which also reads full
+texts, names the works that cite them. Recall is the share of these relations that
+the citation graph has, given that the citing article is in the inventory. It is
+taken over all citing articles, and over those whose reference list is known; the
+lower counts, as a share of the recall at Crossref.
+
+**The limit** is 75%, the lowest coverage at which a value is given (§ 4), and it is
+the same for every kind. A kind with under 300 citations or 30 journals measured is
+not observable. Recall is measured again with every new graph, so a kind can pass or
+fail as sources improve.
+
+**No bonus, no penalty.** The agency enters no formula. No value is raised for missing
+citations or lowered for a kind of DOI. An uncited item of a kind that fails lowers the
+coverage, as one without a DOI does, and if there are too many of them the journal gets
+no value instead of a low one.
+
+## 6. Fields given with each value
 
 | Field of the brief | Here |
 |---|---|
 | PCS-N, PCS-C | `items`, `citations` |
 | PCS-R | `status`, `reasons` |
 | PCS-DC | `coverage` |
-| PCS-CRC, PCS-NDC | `crossref_doi`, `non_doi`: share of items with a Crossref DOI, without any DOI |
+| PCS-CRC, PCS-NDC | `crossref_doi`, `non_doi`: share of items with a Crossref DOI, without any DOI; `zero_observable`: share whose kind of identifier passes § 5 |
 | PCS-SCR, PCS-NS | `self_rate`, `without_self` |
 | PCS-MV, PCS-DV | methodology version, and the graph and snapshot versions of the run |
 
@@ -102,16 +135,29 @@ of normalized items.
 nominally 95% but holds the true mean less often in small journals, so it must not
 be called a 95% confidence interval.
 
-## 6. To be decided before this comes into force
+## 7. To be decided before this comes into force
 
 - Whether conference papers in journals count, on both sides.
 - Whether citing works outside journals count.
 - Whether PNCI excludes a journal's own citations, together with the integrity
   rules of the next phase.
 - An interval that holds its stated share in small journals.
+- The register of retractions ([WORK-UPDATES-1.0](./WORK-UPDATES-1.0-SPEC.md)) in place
+  of the OpenAlex flag. It needs every relation to be counted again, and is kept apart
+  so that its effect can be told from that of § 5.
+- How a journal can be shown its kind of DOI, so that it can register DOIs that do not
+  exist.
 - Independent review.
 
-## 7. Not covered
+## 8. Not covered
 
 Quartiles, zones and any ranking by these values; author and publisher
 self-citation; citation anomalies.
+
+## 9. Changelog
+
+- **shadow.2** (2026-12-31): uncited items count as zeros only if their kind of
+  identifier is measured to be found (§ 5). Before, any DOI was enough. The check for
+  citations known from one source uses the same items. Windows, formulas and limits are
+  unchanged.
+- **shadow.1** (2026-12-31): initial version.
