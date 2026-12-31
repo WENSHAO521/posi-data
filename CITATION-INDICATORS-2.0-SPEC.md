@@ -4,17 +4,21 @@
 and no published value reads this method. Not yet independently reviewed. The
 target is the edition of December 2027.
 
-Versions: `PCI-2.0-shadow.2`, `PCS-2.0-shadow.2`, `PNCI-2.0-shadow.2`.
+Versions: `PCI-2.0-shadow.3`, `PCS-2.0-shadow.3`, `PNCI-2.0-shadow.3`.
 Implementation: posi-engine `src/indicators/`, `scripts/indicators/`. First run
 and checks: [audits/next-generation-phase-3c-2026-12](./audits/next-generation-phase-3c-2026-12/README.md).
 What shadow.2 changes, with its evidence:
-[audits/next-generation-doi-observability-2026-12](./audits/next-generation-doi-observability-2026-12/README.md).
+[audits/next-generation-doi-observability-2026-12](./audits/next-generation-doi-observability-2026-12/README.md);
+what shadow.3 changes:
+[audits/next-generation-retractions-2026-12](./audits/next-generation-retractions-2026-12/README.md).
 
 ## 1. Data
 
 The publication inventory and citation graph of
 [CITATION-GRAPH-0.1](./CITATION-GRAPH-0.1-SPEC.md), and the subjects of
-publications of [PSC-CROSSWALK-1.0](./PSC-CROSSWALK.md) § 6. Every relation
+publications of [PSC-CROSSWALK-1.0](./PSC-CROSSWALK.md) § 6. Retractions and
+notices are read from the register of [WORK-UPDATES-1.0](./WORK-UPDATES-1.0-SPEC.md),
+not from OpenAlex's flag. Every relation
 counts once, however many sources report it. No citation total of a database is
 used.
 
@@ -38,16 +42,24 @@ years of PNCI-1.0 but ends the citations on a fixed date.
 without a DOI. Data papers are in the citable table of PJR-SPEC.md § 5; data and
 software papers were typed as articles when that table was written. Conference
 papers, preprints and book chapters are not counted (§ 7). Suspected duplicates
-are left out on both sides.
+are not items.
 
-**Citations counted.** From articles and reviews in journals that are not
-retracted. Self-citations of the journal are included; PCI and PCS are also given
-without them.
+**Notices are not items.** A retraction, correction or expression of concern is about
+an article and is none, though OpenAlex types many as articles. A publication is left
+out, as an item and as a citing work, when the register names it as a notice *and* its
+registered title says so or repeats the title of the work it is about. It stays if it
+has ten references or more, came out before the work it is about, or was itself taken
+back: some sources register a pair the wrong way round. In doubt it stays, as about 6%
+of those named do. A new version that replaces an earlier one is an item.
 
-**Retraction.** A retracted item stays in the denominator. Citations to and from
-retracted works do not count. The retraction date is not in the data, so all
-citations to a retracted item are left out, also earlier ones; PJR-SPEC.md § 7
-leaves out only later ones.
+**Citations counted.** From articles and reviews in journals. Self-citations of the
+journal are included; PCI and PCS are also given without them.
+
+**Retraction.** The rule of WORK-UPDATES-1.0 § 6, for works retracted, withdrawn or
+removed. The item stays in the denominator. Citations from it do not count. Citations
+to it count when the citing work came out before the day it was taken back; if either
+date is unknown they do not. The register is matched by DOI, so a retracted work
+without a DOI is not seen.
 
 **Denominator.** All eligible items, those whose citations cannot be observed
 too. The value is therefore a floor: citations that were found, per item. Dividing
@@ -142,9 +154,6 @@ be called a 95% confidence interval.
 - Whether PNCI excludes a journal's own citations, together with the integrity
   rules of the next phase.
 - An interval that holds its stated share in small journals.
-- The register of retractions ([WORK-UPDATES-1.0](./WORK-UPDATES-1.0-SPEC.md)) in place
-  of the OpenAlex flag. It needs every relation to be counted again, and is kept apart
-  so that its effect can be told from that of § 5.
 - How a journal can be shown its kind of DOI, so that it can register DOIs that do not
   exist.
 - Independent review.
@@ -156,6 +165,9 @@ self-citation; citation anomalies.
 
 ## 9. Changelog
 
+- **shadow.3** (2026-12-31): the register of retractions replaces OpenAlex's flag, so
+  that citations made before a retraction count, and notices are no longer items or
+  citing works (§ 2). Windows, formulas, limits and § 5 are unchanged.
 - **shadow.2** (2026-12-31): uncited items count as zeros only if their kind of
   identifier is measured to be found (§ 5). Before, any DOI was enough. The check for
   citations known from one source uses the same items. Windows, formulas and limits are

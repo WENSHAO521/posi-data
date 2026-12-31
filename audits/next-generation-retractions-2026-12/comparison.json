@@ -1,0 +1,623 @@
+{
+  "indicators": {
+    "shadow.2 -> register": {
+      "pci": {
+        "items": [
+          11751190,
+          11751190
+        ],
+        "citations": [
+          26675430,
+          26690675
+        ],
+        "journals_with_fewer_items": 0,
+        "with_a_value": [
+          81922,
+          81922
+        ],
+        "value_lost": 0,
+        "value_gained": 0,
+        "journals_with_20_items": 69959,
+        "changed": 2089,
+        "by_1_percent": 210,
+        "by_5_percent": 41,
+        "by_20_percent": 8,
+        "rose_by_5_percent": 29,
+        "largest_rise": 0.86,
+        "largest_fall": -0.347
+      },
+      "pci_5yr": {
+        "items": [
+          27506754,
+          27506754
+        ],
+        "citations": [
+          64825596,
+          64850914
+        ],
+        "journals_with_fewer_items": 0,
+        "with_a_value": [
+          91805,
+          91805
+        ],
+        "value_lost": 0,
+        "value_gained": 0,
+        "journals_with_20_items": 83802,
+        "changed": 3544,
+        "by_1_percent": 213,
+        "by_5_percent": 29,
+        "by_20_percent": 1,
+        "rose_by_5_percent": 17,
+        "largest_rise": 0.642,
+        "largest_fall": -0.275
+      },
+      "pcs": {
+        "items": [
+          23948684,
+          23948684
+        ],
+        "citations": [
+          86467372,
+          86551174
+        ],
+        "journals_with_fewer_items": 0,
+        "with_a_value": [
+          92221,
+          92221
+        ],
+        "value_lost": 0,
+        "value_gained": 0,
+        "journals_with_20_items": 84001,
+        "changed": 4685,
+        "by_1_percent": 350,
+        "by_5_percent": 69,
+        "by_20_percent": 12,
+        "rose_by_5_percent": 55,
+        "largest_rise": 1.758,
+        "largest_fall": -0.344
+      },
+      "pnci": {
+        "items": [
+          22384626,
+          22384626
+        ],
+        "citations": [
+          135336486,
+          135467603
+        ],
+        "journals_with_fewer_items": 0,
+        "with_a_value": [
+          89581,
+          89581
+        ],
+        "value_lost": 0,
+        "value_gained": 0,
+        "journals_with_20_items": 81228,
+        "changed": 79211,
+        "by_1_percent": 362,
+        "by_5_percent": 81,
+        "by_20_percent": 11,
+        "rose_by_5_percent": 68,
+        "largest_rise": 0.494,
+        "largest_fall": -0.214
+      },
+      "pnci_place_in_category": {
+        "journals": 80504,
+        "median_shift": 0,
+        "p99_shift": 0.14,
+        "largest_shift": 38.9,
+        "over_1_point": 84,
+        "over_5_points": 7,
+        "other_quarter": 26
+      }
+    },
+    "register -> shadow.3": {
+      "pci": {
+        "items": [
+          11751190,
+          11734910
+        ],
+        "citations": [
+          26690675,
+          26687960
+        ],
+        "journals_with_fewer_items": 1196,
+        "with_a_value": [
+          81922,
+          81922
+        ],
+        "value_lost": 0,
+        "value_gained": 0,
+        "journals_with_20_items": 69959,
+        "changed": 1227,
+        "by_1_percent": 341,
+        "by_5_percent": 83,
+        "by_20_percent": 40,
+        "rose_by_5_percent": 82,
+        "largest_rise": 4.026,
+        "largest_fall": -0.05
+      },
+      "pci_5yr": {
+        "items": [
+          27506754,
+          27482764
+        ],
+        "citations": [
+          64850914,
+          64845154
+        ],
+        "journals_with_fewer_items": 2342,
+        "with_a_value": [
+          91805,
+          91805
+        ],
+        "value_lost": 0,
+        "value_gained": 0,
+        "journals_with_20_items": 83802,
+        "changed": 2399,
+        "by_1_percent": 285,
+        "by_5_percent": 58,
+        "by_20_percent": 16,
+        "rose_by_5_percent": 56,
+        "largest_rise": 1.61,
+        "largest_fall": -0.04
+      },
+      "pcs": {
+        "items": [
+          23948684,
+          23926918
+        ],
+        "citations": [
+          86551174,
+          86536943
+        ],
+        "journals_with_fewer_items": 1987,
+        "with_a_value": [
+          92221,
+          92221
+        ],
+        "value_lost": 0,
+        "value_gained": 0,
+        "journals_with_20_items": 84001,
+        "changed": 2035,
+        "by_1_percent": 300,
+        "by_5_percent": 63,
+        "by_20_percent": 23,
+        "rose_by_5_percent": 63,
+        "largest_rise": 3.355,
+        "largest_fall": -0.042
+      },
+      "pnci": {
+        "items": [
+          22384626,
+          22363064
+        ],
+        "citations": [
+          135467603,
+          135447322
+        ],
+        "journals_with_fewer_items": 1988,
+        "with_a_value": [
+          89581,
+          89581
+        ],
+        "value_lost": 0,
+        "value_gained": 0,
+        "journals_with_20_items": 81228,
+        "changed": 79093,
+        "by_1_percent": 250,
+        "by_5_percent": 52,
+        "by_20_percent": 15,
+        "rose_by_5_percent": 52,
+        "largest_rise": 0.323,
+        "largest_fall": -0.122
+      },
+      "pnci_place_in_category": {
+        "journals": 80504,
+        "median_shift": 0,
+        "p99_shift": 0.12,
+        "largest_shift": 9.8,
+        "over_1_point": 53,
+        "over_5_points": 10,
+        "other_quarter": 50
+      }
+    },
+    "shadow.2 -> shadow.3": {
+      "pci": {
+        "items": [
+          11751190,
+          11734910
+        ],
+        "citations": [
+          26675430,
+          26687960
+        ],
+        "journals_with_fewer_items": 1196,
+        "with_a_value": [
+          81922,
+          81922
+        ],
+        "value_lost": 0,
+        "value_gained": 0,
+        "journals_with_20_items": 69959,
+        "changed": 2922,
+        "by_1_percent": 514,
+        "by_5_percent": 114,
+        "by_20_percent": 47,
+        "rose_by_5_percent": 101,
+        "largest_rise": 4.095,
+        "largest_fall": -0.347
+      },
+      "pci_5yr": {
+        "items": [
+          27506754,
+          27482764
+        ],
+        "citations": [
+          64825596,
+          64845154
+        ],
+        "journals_with_fewer_items": 2342,
+        "with_a_value": [
+          91805,
+          91805
+        ],
+        "value_lost": 0,
+        "value_gained": 0,
+        "journals_with_20_items": 83802,
+        "changed": 5022,
+        "by_1_percent": 487,
+        "by_5_percent": 86,
+        "by_20_percent": 17,
+        "rose_by_5_percent": 72,
+        "largest_rise": 1.61,
+        "largest_fall": -0.275
+      },
+      "pcs": {
+        "items": [
+          23948684,
+          23926918
+        ],
+        "citations": [
+          86467372,
+          86536943
+        ],
+        "journals_with_fewer_items": 1987,
+        "with_a_value": [
+          92221,
+          92221
+        ],
+        "value_lost": 0,
+        "value_gained": 0,
+        "journals_with_20_items": 84001,
+        "changed": 5777,
+        "by_1_percent": 611,
+        "by_5_percent": 108,
+        "by_20_percent": 36,
+        "rose_by_5_percent": 94,
+        "largest_rise": 4.523,
+        "largest_fall": -0.344
+      },
+      "pnci": {
+        "items": [
+          22384626,
+          22363064
+        ],
+        "citations": [
+          135336486,
+          135447322
+        ],
+        "journals_with_fewer_items": 1988,
+        "with_a_value": [
+          89581,
+          89581
+        ],
+        "value_lost": 0,
+        "value_gained": 0,
+        "journals_with_20_items": 81228,
+        "changed": 79217,
+        "by_1_percent": 577,
+        "by_5_percent": 111,
+        "by_20_percent": 29,
+        "rose_by_5_percent": 98,
+        "largest_rise": 0.492,
+        "largest_fall": -0.255
+      },
+      "pnci_place_in_category": {
+        "journals": 80504,
+        "median_shift": 0,
+        "p99_shift": 0.21,
+        "largest_shift": 38.9,
+        "over_1_point": 119,
+        "over_5_points": 23,
+        "other_quarter": 70
+      }
+    }
+  },
+  "ajr": {
+    "PNCI shadow.1 -> PNCI shadow.2": {
+      "stages": {
+        "journals": 175540,
+        "changed": 1730,
+        "moves": {
+          "mature -> transition": 1730
+        }
+      },
+      "citation_percentile": {
+        "journals": 80504,
+        "median_shift": 1.05,
+        "p99_shift": 2.7,
+        "over_5_points": 5
+      },
+      "ratings": {
+        "journals": 711,
+        "other_model": 8,
+        "score_lost": 0,
+        "score_gained": 0,
+        "same_model": {
+          "AJR-E": {
+            "journals": 198,
+            "changed": 0,
+            "median_change": 0,
+            "largest_change": 0,
+            "other_letter": 0
+          },
+          "AJR-M": {
+            "journals": 183,
+            "changed": 183,
+            "median_change": 0.4,
+            "largest_change": 1.02,
+            "other_letter": 22
+          }
+        }
+      }
+    },
+    "PNCI shadow.2 -> PNCI shadow.3": {
+      "stages": {
+        "journals": 175540,
+        "changed": 3,
+        "moves": {
+          "transition -> unobserved": 1,
+          "mature -> transition": 1,
+          "early_stage -> unobserved": 1
+        }
+      },
+      "citation_percentile": {
+        "journals": 80504,
+        "median_shift": 0,
+        "p99_shift": 0.21,
+        "over_5_points": 23
+      },
+      "ratings": {
+        "journals": 711,
+        "other_model": 0,
+        "score_lost": 0,
+        "score_gained": 0,
+        "same_model": {
+          "AJR-E": {
+            "journals": 204,
+            "changed": 0,
+            "median_change": 0,
+            "largest_change": 0,
+            "other_letter": 0
+          },
+          "AJR-M": {
+            "journals": 183,
+            "changed": 70,
+            "median_change": 0,
+            "largest_change": 0.11,
+            "other_letter": 0
+          }
+        }
+      }
+    },
+    "PNCI shadow.1 -> PNCI shadow.3": {
+      "stages": {
+        "journals": 175540,
+        "changed": 1733,
+        "moves": {
+          "mature -> transition": 1731,
+          "transition -> unobserved": 1,
+          "early_stage -> unobserved": 1
+        }
+      },
+      "citation_percentile": {
+        "journals": 80504,
+        "median_shift": 1.05,
+        "p99_shift": 2.72,
+        "over_5_points": 26
+      },
+      "ratings": {
+        "journals": 711,
+        "other_model": 8,
+        "score_lost": 0,
+        "score_gained": 0,
+        "same_model": {
+          "AJR-E": {
+            "journals": 198,
+            "changed": 0,
+            "median_change": 0,
+            "largest_change": 0,
+            "other_letter": 0
+          },
+          "AJR-M": {
+            "journals": 183,
+            "changed": 183,
+            "median_change": 0.4,
+            "largest_change": 1.02,
+            "other_letter": 22
+          }
+        }
+      }
+    }
+  },
+  "signals": {
+    "shadow.1 -> register": {
+      "2023": {
+        "assessed": [
+          35581,
+          35582
+        ],
+        "flagged": [
+          1422,
+          1424
+        ],
+        "still_flagged": 1421,
+        "same_signals": 1420,
+        "no_longer_flagged": {
+          "NO_SIGNAL": 1
+        },
+        "newly_flagged": {
+          "concentrated_source": 2,
+          "self_citation": 1
+        },
+        "other_citations": 2307
+      },
+      "2024": {
+        "assessed": [
+          34055,
+          34056
+        ],
+        "flagged": [
+          1282,
+          1281
+        ],
+        "still_flagged": 1280,
+        "same_signals": 1280,
+        "no_longer_flagged": {
+          "NO_SIGNAL": 2
+        },
+        "newly_flagged": {
+          "self_citation": 1
+        },
+        "other_citations": 2412
+      },
+      "2025": {
+        "assessed": [
+          33888,
+          33888
+        ],
+        "flagged": [
+          1152,
+          1152
+        ],
+        "still_flagged": 1152,
+        "same_signals": 1152,
+        "no_longer_flagged": {},
+        "newly_flagged": {},
+        "other_citations": 2104
+      }
+    },
+    "register -> shadow.2": {
+      "2023": {
+        "assessed": [
+          35582,
+          35582
+        ],
+        "flagged": [
+          1424,
+          1423
+        ],
+        "still_flagged": 1423,
+        "same_signals": 1423,
+        "no_longer_flagged": {
+          "NO_SIGNAL": 1
+        },
+        "newly_flagged": {},
+        "other_citations": 401
+      },
+      "2024": {
+        "assessed": [
+          34056,
+          34056
+        ],
+        "flagged": [
+          1281,
+          1280
+        ],
+        "still_flagged": 1280,
+        "same_signals": 1280,
+        "no_longer_flagged": {
+          "NO_SIGNAL": 1
+        },
+        "newly_flagged": {},
+        "other_citations": 348
+      },
+      "2025": {
+        "assessed": [
+          33888,
+          33888
+        ],
+        "flagged": [
+          1152,
+          1151
+        ],
+        "still_flagged": 1151,
+        "same_signals": 1151,
+        "no_longer_flagged": {
+          "NO_SIGNAL": 1
+        },
+        "newly_flagged": {},
+        "other_citations": 351
+      }
+    },
+    "shadow.1 -> shadow.2": {
+      "2023": {
+        "assessed": [
+          35581,
+          35582
+        ],
+        "flagged": [
+          1422,
+          1423
+        ],
+        "still_flagged": 1420,
+        "same_signals": 1419,
+        "no_longer_flagged": {
+          "NO_SIGNAL": 2
+        },
+        "newly_flagged": {
+          "concentrated_source": 2,
+          "self_citation": 1
+        },
+        "other_citations": 2512
+      },
+      "2024": {
+        "assessed": [
+          34055,
+          34056
+        ],
+        "flagged": [
+          1282,
+          1280
+        ],
+        "still_flagged": 1279,
+        "same_signals": 1279,
+        "no_longer_flagged": {
+          "NO_SIGNAL": 3
+        },
+        "newly_flagged": {
+          "self_citation": 1
+        },
+        "other_citations": 2550
+      },
+      "2025": {
+        "assessed": [
+          33888,
+          33888
+        ],
+        "flagged": [
+          1152,
+          1151
+        ],
+        "still_flagged": 1151,
+        "same_signals": 1151,
+        "no_longer_flagged": {
+          "NO_SIGNAL": 1
+        },
+        "newly_flagged": {},
+        "other_citations": 2238
+      }
+    }
+  }
+}

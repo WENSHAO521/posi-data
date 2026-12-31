@@ -5,10 +5,12 @@ in force, the monthly ratings use them, and no published rating reads this
 method. Not yet independently reviewed. The target is the edition of December
 2027. Effective date: none.
 
-Versions: `AJR-E-2.0-shadow.1`, `AJR-M-2.0-shadow.1`, `LIFECYCLE-2.0-shadow.1`.
+Versions: `AJR-E-2.0-shadow.2`, `AJR-M-2.0-shadow.2`, `LIFECYCLE-2.0-shadow.2`.
 Implementation: posi-engine `src/ajr2/`, `scripts/ajr2/`. First run and every
 number behind the choices below:
 [audits/next-generation-phase-3b-2026-12](./audits/next-generation-phase-3b-2026-12/README.md).
+Run again on PNCI-2.0-shadow.3, with the same rules:
+[audits/next-generation-retractions-2026-12](./audits/next-generation-retractions-2026-12/README.md).
 
 ## 1. Purpose and scope
 
@@ -173,8 +175,9 @@ letters are finer than the data allow** (§ 9) and must not be used with this me
 ## 8. Self-citation and retraction
 
 As in CITATION-INDICATORS-2.0: a journal's own citations count in PNCI, and
-retracted items stay in the denominator without citations. Neither changes any other
-part. A confirmed integrity suppression still replaces the whole result
+retracted items stay in the denominator with the citations they had before they were
+taken back. Neither changes any other part. Notices of corrections and retractions are
+not items, in PNCI or in the output of a journal. A confirmed integrity suppression still replaces the whole result
 ([PJR-SPEC](./PJR-SPEC.md) § 9).
 
 ## 9. Verification
@@ -220,3 +223,4 @@ score. Cut-off 30 September 2026.
 | Version | Date | Change |
 |---|---|---|
 | shadow.1 | 2026-12-31 | First shadow version |
+| shadow.2 | 2026-12-31 | Items and PNCI from CITATION-INDICATORS-2.0-shadow.3. Rules, points and limits unchanged; the numbers of § 9 are those of shadow.1 |
