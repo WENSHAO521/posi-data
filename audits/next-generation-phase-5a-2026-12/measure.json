@@ -1,0 +1,191 @@
+{
+  "metric_year": 2025,
+  "flags": [
+    {
+      "who": "both",
+      "works": 71560,
+      "items": 60867,
+      "corpus_items": 60807,
+      "items_that_are_notices": 0,
+      "items_with_another_status": 0
+    },
+    {
+      "who": "openalex_only",
+      "works": 49333,
+      "items": 17477,
+      "corpus_items": 17433,
+      "items_that_are_notices": 16665,
+      "items_with_another_status": 106
+    },
+    {
+      "who": "register_only",
+      "works": 5050,
+      "items": 4870,
+      "corpus_items": 4862,
+      "items_that_are_notices": 0,
+      "items_with_another_status": 0
+    }
+  ],
+  "statuses": [
+    {
+      "status": "corrected",
+      "works": 397468,
+      "items": 389490,
+      "corpus_items": 389242,
+      "corpus_journals": 16282
+    },
+    {
+      "status": "retracted",
+      "works": 74737,
+      "items": 63956,
+      "corpus_items": 63888,
+      "corpus_journals": 7958
+    },
+    {
+      "status": "expression_of_concern",
+      "works": 5826,
+      "items": 5783,
+      "corpus_items": 5750,
+      "corpus_journals": 1161
+    },
+    {
+      "status": "withdrawn",
+      "works": 1873,
+      "items": 1781,
+      "corpus_items": 1781,
+      "corpus_journals": 697
+    },
+    {
+      "status": "superseded",
+      "works": 1275,
+      "items": 528,
+      "corpus_items": 528,
+      "corpus_journals": 2
+    },
+    {
+      "status": "published",
+      "works": 127,
+      "items": 118,
+      "corpus_items": 118,
+      "corpus_journals": 83
+    }
+  ],
+  "notices_counted_as_items": [
+    {
+      "notice_of": "correction",
+      "items": 30370,
+      "flagged_retracted": 15
+    },
+    {
+      "notice_of": "retraction",
+      "items": 16478,
+      "flagged_retracted": 15950
+    },
+    {
+      "notice_of": "expression_of_concern",
+      "items": 3774,
+      "flagged_retracted": 10
+    },
+    {
+      "notice_of": "superseded",
+      "items": 1168,
+      "flagged_retracted": 174
+    },
+    {
+      "notice_of": "correction+retraction",
+      "items": 527,
+      "flagged_retracted": 392
+    },
+    {
+      "notice_of": "correction+expression_of_concern",
+      "items": 281,
+      "flagged_retracted": 0
+    },
+    {
+      "notice_of": "retraction+superseded",
+      "items": 109,
+      "flagged_retracted": 104
+    },
+    {
+      "notice_of": "withdrawal",
+      "items": 91,
+      "flagged_retracted": 4
+    },
+    {
+      "notice_of": "expression_of_concern+retraction",
+      "items": 13,
+      "flagged_retracted": 11
+    },
+    {
+      "notice_of": "removal",
+      "items": 12,
+      "flagged_retracted": 0
+    },
+    {
+      "notice_of": "reinstatement",
+      "items": 12,
+      "flagged_retracted": 1
+    },
+    {
+      "notice_of": "reinstatement+retraction",
+      "items": 5,
+      "flagged_retracted": 0
+    }
+  ],
+  "effect": {
+    "pci": {
+      "journals": 106118,
+      "citations_now": 26675430,
+      "added": 20576,
+      "removed": 5331,
+      "under_the_rule": {
+        "not_counted_from_taken_back": 19758,
+        "not_counted_to_taken_back": 15374,
+        "counted_before_taken_back": 22883
+      },
+      "journals_changed": 2132,
+      "journals_with_20_items": 79074,
+      "changed_by_1_percent": 211,
+      "changed_by_5_percent": 41,
+      "changed_by_0_1": 37,
+      "largest_rise": 0.8597842835130971,
+      "largest_fall": -0.3472222222222222
+    },
+    "pci_5yr": {
+      "journals": 124308,
+      "citations_now": 64825596,
+      "added": 36107,
+      "removed": 10789,
+      "under_the_rule": {
+        "not_counted_from_taken_back": 44913,
+        "not_counted_to_taken_back": 41518,
+        "counted_before_taken_back": 40192
+      },
+      "journals_changed": 3611,
+      "journals_with_20_items": 99086,
+      "changed_by_1_percent": 219,
+      "changed_by_5_percent": 33,
+      "changed_by_0_1": 29,
+      "largest_rise": 0.6417910447761194,
+      "largest_fall": -0.275
+    },
+    "pcs": {
+      "journals": 119096,
+      "citations_now": 86467372,
+      "added": 102687,
+      "removed": 18885,
+      "under_the_rule": {
+        "not_counted_from_taken_back": 132851,
+        "not_counted_to_taken_back": 63475,
+        "counted_before_taken_back": 109740
+      },
+      "journals_changed": 4762,
+      "journals_with_20_items": 97653,
+      "changed_by_1_percent": 357,
+      "changed_by_5_percent": 72,
+      "changed_by_0_1": 124,
+      "largest_rise": 1.7575757575757576,
+      "largest_fall": -0.34375
+    }
+  }
+}

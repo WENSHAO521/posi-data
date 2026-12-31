@@ -521,6 +521,36 @@
       "implementation": "src/graph/",
       "engine_constant": null,
       "previous_versions": []
+    },
+    {
+      "id": "WORK-UPDATES",
+      "name": "Register of retractions, corrections and expressions of concern",
+      "status": "experimental",
+      "version": "WORK-UPDATES-1.0",
+      "stamps": [
+        "WORK-UPDATES-1.0"
+      ],
+      "first_applied": null,
+      "purpose": "Records which works were retracted, withdrawn, questioned, corrected or reinstated, when, and on whose evidence, so that PJR-SPEC.md § 7 can be applied.",
+      "formula": "No score. One record per work; status is the first that applies of taken back, expression of concern, superseded, corrected, published.",
+      "unit": "status per work, with evidence",
+      "statistical_window": "Every update the sources hold on the day they are read.",
+      "eligible_population": "Any work with a DOI or a PMID, in a journal or not, whatever the DOI registration agency.",
+      "data_requirements": "Crossref update records and titles, the Retraction Watch data file and PubMed notice links, all of one day.",
+      "missing_data_policy": "A source that cannot be read in full stops the run. An unknown date stays unknown. No entry is not proof that a work stands.",
+      "self_citation_policy": "Not applicable: uses no citation counts.",
+      "retraction_policy": "Carries out PJR-SPEC.md § 7: the work stays in the denominator, citations from it do not count, citations to it count only before it was taken back.",
+      "coverage_requirements": "None. Corrections are known to be incomplete.",
+      "publication_rules": "Experimental. No published metric reads it. Counts by journal are not published as a measure of the journal.",
+      "known_limitations": [
+        "The sources read one another, so agreement is not independent confirmation.",
+        "Marks that publishers put on the work's own record have no usable date.",
+        "Journals whose publishers register no updates are under-represented."
+      ],
+      "spec": "WORK-UPDATES-1.0-SPEC.md",
+      "implementation": "src/updates/",
+      "engine_constant": null,
+      "previous_versions": []
     }
   ]
 }

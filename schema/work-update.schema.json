@@ -1,0 +1,68 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "work-update.schema.json",
+  "title": "Work update record",
+  "description": "One line of the register of retractions, corrections and expressions of concern (WORK-UPDATES-1.0-SPEC.md).",
+  "type": "object",
+  "additionalProperties": false,
+  "required": ["posi_work_id", "ids", "status", "taken_back_on", "taken_back_precision", "certainty", "updates", "first_observed_at"],
+  "properties": {
+    "posi_work_id": { "type": "string", "pattern": "^POSI-W-[0-9a-f]{20}$" },
+    "ids": {
+      "type": "object",
+      "additionalProperties": false,
+      "minProperties": 1,
+      "properties": {
+        "doi": { "type": "array", "minItems": 1, "uniqueItems": true, "items": { "type": "string", "pattern": "^10\\.[0-9]{4,9}/\\S+$" } },
+        "pmid": { "type": "array", "minItems": 1, "uniqueItems": true, "items": { "type": "string", "pattern": "^[1-9][0-9]*$" } }
+      }
+    },
+    "status": { "enum": ["published", "corrected", "superseded", "expression_of_concern", "retracted", "withdrawn"] },
+    "taken_back_on": { "$ref": "#/$defs/partial_date", "description": "Only for retracted and withdrawn; null there means the date is unknown." },
+    "taken_back_precision": { "$ref": "#/$defs/precision" },
+    "certainty": { "enum": ["several_sources", "one_source", null] },
+    "updates": { "type": "array", "minItems": 1, "items": { "$ref": "#/$defs/update" } },
+    "first_observed_at": { "$ref": "#/$defs/day" }
+  },
+  "if": { "properties": { "status": { "enum": ["retracted", "withdrawn"] } } },
+  "then": { "properties": { "certainty": { "type": "string" } } },
+  "else": { "properties": { "certainty": { "type": "null" }, "taken_back_on": { "type": "null" } } },
+  "$defs": {
+    "day": { "type": "string", "pattern": "^[0-9]{4}-[0-9]{2}-[0-9]{2}$" },
+    "partial_date": { "type": ["string", "null"], "pattern": "^[0-9]{4}(-[0-9]{2}(-[0-9]{2})?)?$" },
+    "precision": { "enum": ["day", "month", "year", null] },
+    "kind": { "enum": ["retraction", "withdrawal", "removal", "partial_retraction", "expression_of_concern", "superseded", "correction", "reinstatement"] },
+    "source": { "enum": ["crossref", "retraction_watch", "pubmed"] },
+    "update": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["kind", "date", "date_precision", "notices", "sources", "evidence", "still_reported"],
+      "properties": {
+        "kind": { "$ref": "#/$defs/kind" },
+        "date": { "$ref": "#/$defs/partial_date" },
+        "date_precision": { "$ref": "#/$defs/precision" },
+        "notices": { "type": "array", "uniqueItems": true, "items": { "type": "string", "pattern": "^(doi|pmid):" }, "description": "Empty when the mark is on the work itself or the source names no notice." },
+        "sources": { "type": "array", "minItems": 1, "uniqueItems": true, "items": { "$ref": "#/$defs/source" } },
+        "still_reported": { "type": "boolean" },
+        "evidence": {
+          "type": "array",
+          "minItems": 1,
+          "items": {
+            "type": "object",
+            "additionalProperties": false,
+            "required": ["source", "record", "kind", "date", "date_precision", "first_observed_at", "last_observed_at"],
+            "properties": {
+              "source": { "$ref": "#/$defs/source" },
+              "record": { "type": "string", "description": "The source's own record: the DOI of the notice, the Retraction Watch record number or the PMID of the notice." },
+              "kind": { "$ref": "#/$defs/kind" },
+              "date": { "$ref": "#/$defs/partial_date" },
+              "date_precision": { "$ref": "#/$defs/precision" },
+              "first_observed_at": { "$ref": "#/$defs/day" },
+              "last_observed_at": { "$ref": "#/$defs/day" }
+            }
+          }
+        }
+      }
+    }
+  }
+}

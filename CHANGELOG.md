@@ -10,6 +10,19 @@ whether two PCI values across years were computed the same way." This file
 existing at all is itself new — no top-level CHANGELOG previously existed
 despite PJR-SPEC.md referencing one since v1.0.
 
+## 2026-12-31 — Register of retractions, corrections and expressions of concern (experimental)
+
+**No change to any published value.** PJR-SPEC.md § 7 is unchanged; the register
+supplies the retractions and dates it needs.
+
+### Added
+- `WORK-UPDATES-1.0-SPEC.md` and `schema/work-update.schema.json`: one record per
+  updated work from Crossref, Retraction Watch and PubMed, with evidence, date
+  rules and the effect on citation counts.
+- `audits/next-generation-phase-5a-2026-12/`: the first run, its checks and what
+  it would change in the shadow indicators.
+- `governance/methodologies.json`: registered as experimental.
+
 ## 2026-12-31 — PCI, PCS and PNCI from citation relations as shadow
 
 **No change to any published value.** PCI-1.0, PCS-1.0 and PNCI-1.0 stay in
