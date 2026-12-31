@@ -34,7 +34,8 @@ and kept only as archive.
 | `rankings/citation/` | Citation Ranking editions (PNCI-1.0, CITATION-RANK-1.0), imported from posi-engine |
 | `rankings/pcs-q/` | PCS editions (PCS values; their PCS-Q quartiles are retired) |
 | `evidence/` | Evidence Coverage snapshots used by AJR |
-| `schema/` | JSON Schemas: journal, metric, rating, citation-ranking, evaluation, ranking (deprecated) |
+| `governance/` | Method, related-party, decision and independent-review registers ([GOVERNANCE-1.0](./GOVERNANCE-1.0.md)) |
+| `schema/` | JSON Schemas: journal, metric, rating, citation-ranking, evaluation, governance, ranking (deprecated) |
 | `releases/` | POSI-R release manifests |
 | `audits/` | One directory per migration, ingestion or rating run, with its data and reasoning |
 | `source-lists/` | Unmodified publisher title lists used for ingestion |
@@ -45,6 +46,7 @@ and kept only as archive.
 | Spec | Scope |
 |---|---|
 | [POSI-EVAL-1.0](./POSI-EVAL-1.0-SPEC.md) | Evaluation architecture: ranking method, percentiles, quartiles, zones, minimum data, ties, snapshots, versioning, limitations |
+| [GOVERNANCE-1.0](./GOVERNANCE-1.0.md) | Related parties, equal treatment, changes to published evaluations, independent review, appeals |
 | [PNCI-1.0](./PNCI-1.0-SPEC.md) | PNCI formula, items, baselines |
 | [AJR](./AJR-SPEC.md), [AJR-E](./AJR-E-1.1-SPEC.md) (current AJR-E-1.2), [AJR-M](./AJR-M-1.0-SPEC.md) (current AJR-M-1.2) | Lifecycle rating models |
 | [PJR](./PJR-SPEC.md) | PCI / PCI-5 and PJR releases |
@@ -83,7 +85,8 @@ this repo ──publish-data-snapshot.mjs──▶ posi-data-delivery ──▶ 
   `pqf-review/<YYYY-MM>`, merged once the checks pass; the others are listed in
   a posi-engine issue for an editorial decision and keep their score.
 - `.github/workflows/validate.yml` validates records against `schema/` on
-  every push and pull request.
+  every push and pull request, and refuses a pull request that changes a
+  published evaluation without a routine run or a recorded decision.
 
 ## Releases
 

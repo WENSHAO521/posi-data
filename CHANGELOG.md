@@ -10,6 +10,21 @@ whether two PCI values across years were computed the same way." This file
 existing at all is itself new — no top-level CHANGELOG previously existed
 despite PJR-SPEC.md referencing one since v1.0.
 
+## 2026-12-31 — Evaluation governance
+
+**No version change.** No formula, weight, threshold or published value
+changes.
+
+### Added
+- `GOVERNANCE-1.0.md`, `governance/` and `schema/governance.schema.json`:
+  registers of methods, related parties, decisions and independent reviews.
+  Every method and result is `not_yet_independently_reviewed`.
+- Pull requests that change a published evaluation without a routine run or a
+  recorded decision fail.
+- `collections/governance.json` in data snapshots.
+- `audits/governance/review-package-2026-12/`: materials for the first
+  independent review.
+
 ## 2026-12-31 — Journal lineage registry
 
 **No version change.** No formula, weight, threshold, id or published value

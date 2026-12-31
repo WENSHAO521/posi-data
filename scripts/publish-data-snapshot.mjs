@@ -31,6 +31,8 @@
  *                                         (POSI-EVAL-1.0-SPEC.md: PNCI-1.0, CITATION-RANK-1.0, POSI-ZONES-2.0)
  *   snapshots/<snapshot-id>/collections/pcs-q.json.gz    -- PCS edition (PCS values; its PCS-Q
  *                                         quartiles are retired as a ranking, POSI-EVAL-1.0)
+ *   snapshots/<snapshot-id>/collections/governance.json  -- method registry, related parties and
+ *                                         independent-review status (GOVERNANCE-1.0.md)
  *   releases/<release>/manifest.json    -- copy of each committed release manifest
  *
  * collections/pcs.json is an aggregation of the PCS (POSI Citation Score,
@@ -260,6 +262,14 @@ function main() {
     const discovered = composeDiscovered('.').filter(j => !withdrawnIds.has(j.posi_id))
     files['collections/discovered-journals.json.gz'] = gzipSync(JSON.stringify(discovered) + '\n', { level: 9 })
   }
+  // The governance registers (GOVERNANCE-1.0.md): review status, related parties and methods, for the pages that must
+  // name a relationship or say that a result has not been independently reviewed.
+  const governance = f => JSON.parse(readFileSync(resolve('governance', f), 'utf-8'))
+  files['collections/governance.json'] = JSON.stringify({
+    ...governance('review-status.json'),
+    related_parties: governance('related-parties.json').parties,
+    method_registry: governance('methodologies.json').methods,
+  }, null, 2) + '\n'
   if (pcsQEdition) files['collections/pcs-q.json.gz'] = gzipSync(JSON.stringify(pcsQEdition) + '\n', { level: 9 })
   // The two editions are generated and checksummed as wholes (posi-engine; posi-data-delivery archives each by its
   // SHA-256), and their ranks are computed across all journals, so removing a record here would change the
