@@ -11,7 +11,7 @@ earlier samples (272 journals) were used to write the wording and are excluded.
 Groups are equal in size, so the totals do not estimate the whole index.
 
 PQF 1.0 here is the automated pre-screen on the journal pages (`PQF v1.0-auto`,
-scored between June and November 2026), not a certification score.
+scored between June and December 2026), not a certification score.
 
 ## Results (`sample-summary.json`)
 
