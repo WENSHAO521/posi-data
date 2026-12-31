@@ -1,0 +1,423 @@
+{
+ "shadow": true,
+ "metric_year": 2025,
+ "versions": {
+  "ranking": "CITATION-RANK-2.0-shadow.1",
+  "zones": "POSI-ZONES-2.0",
+  "indicator": "PNCI-2.0-shadow.1",
+  "benchmark": "GLOBAL-BENCHMARK-1.0-shadow.1",
+  "graph": "GRAPH-0.1",
+  "inventory": "INVENTORY-0.1",
+  "subjects": "PSC-CROSSWALK-1.0-shadow",
+  "taxonomy": "PSC 1.0.0"
+ },
+ "snapshot": {
+  "id": "GB-2025-shadow.1",
+  "manifest_sha256": "126a6d5cf1bd12d66b09e1ee29eabff10eae31fb48ac1544a5e6b52df074a829",
+  "journal_list_sha256": "4babc1c18bb300a2e1bf803848dec48c1a640b080abcbdab472ff63c99b96dc0"
+ },
+ "indicators_sha256": "11cff3242721c59576f2647703f9ed486d6e0fc27079bbd0032a1236207b82c7",
+ "parameters": {
+  "category_minimum": 20,
+  "zone_provisional": 30,
+  "zone_standard": 50,
+  "max_tied_share": 0.25,
+  "position_agreement": 0.9,
+  "draws": 200
+ },
+ "status": {
+  "not_ranked": 99147,
+  "position_only": 34595,
+  "provisional": 10146,
+  "standard": 48442
+ },
+ "not_ranked_benchmark": {
+  "category_under_20": 40
+ },
+ "quartiles": {
+  "Q1": 14652,
+  "Q2": 14649,
+  "Q3": 14641,
+  "Q4": 14646
+ },
+ "zones": {
+  "1": 2647,
+  "2": 7933,
+  "3": 15271,
+  "4": 22591,
+  "none": 10146
+ },
+ "positions": {
+  "journals": 34595,
+  "quartiles": {
+   "Q1": 4405,
+   "Q2": 2801,
+   "Q3": 2704,
+   "Q4": 7617,
+   "none": 17068
+  }
+ },
+ "categories": [
+  {
+   "category": "P1.01",
+   "journals": 1230,
+   "tied": 11,
+   "largest_tied_group": 9,
+   "quartiles": {
+    "Q1": 308,
+    "Q2": 307,
+    "Q3": 308,
+    "Q4": 307
+   }
+  },
+  {
+   "category": "P1.02",
+   "journals": 1507,
+   "tied": 59,
+   "largest_tied_group": 57,
+   "quartiles": {
+    "Q1": 377,
+    "Q2": 377,
+    "Q3": 376,
+    "Q4": 377
+   }
+  },
+  {
+   "category": "P1.03",
+   "journals": 468,
+   "tied": 7,
+   "largest_tied_group": 7,
+   "quartiles": {
+    "Q1": 117,
+    "Q2": 117,
+    "Q3": 117,
+    "Q4": 117
+   }
+  },
+  {
+   "category": "P1.04",
+   "journals": 563,
+   "tied": 7,
+   "largest_tied_group": 7,
+   "quartiles": {
+    "Q1": 141,
+    "Q2": 141,
+    "Q3": 140,
+    "Q4": 141
+   }
+  },
+  {
+   "category": "P1.05",
+   "journals": 1037,
+   "tied": 20,
+   "largest_tied_group": 18,
+   "quartiles": {
+    "Q1": 259,
+    "Q2": 260,
+    "Q3": 259,
+    "Q4": 259
+   }
+  },
+  {
+   "category": "P1.06",
+   "journals": 1508,
+   "tied": 14,
+   "largest_tied_group": 12,
+   "quartiles": {
+    "Q1": 377,
+    "Q2": 377,
+    "Q3": 377,
+    "Q4": 377
+   }
+  },
+  {
+   "category": "P2.01",
+   "journals": 547,
+   "tied": 21,
+   "largest_tied_group": 21,
+   "quartiles": {
+    "Q1": 137,
+    "Q2": 137,
+    "Q3": 136,
+    "Q4": 137
+   }
+  },
+  {
+   "category": "P2.02",
+   "journals": 787,
+   "tied": 28,
+   "largest_tied_group": 28,
+   "quartiles": {
+    "Q1": 197,
+    "Q2": 197,
+    "Q3": 196,
+    "Q4": 197
+   }
+  },
+  {
+   "category": "P2.03",
+   "journals": 572,
+   "tied": 11,
+   "largest_tied_group": 11,
+   "quartiles": {
+    "Q1": 143,
+    "Q2": 143,
+    "Q3": 143,
+    "Q4": 143
+   }
+  },
+  {
+   "category": "P2.05",
+   "journals": 540,
+   "tied": 7,
+   "largest_tied_group": 7,
+   "quartiles": {
+    "Q1": 135,
+    "Q2": 135,
+    "Q3": 135,
+    "Q4": 135
+   }
+  },
+  {
+   "category": "P2.07",
+   "journals": 628,
+   "tied": 11,
+   "largest_tied_group": 11,
+   "quartiles": {
+    "Q1": 157,
+    "Q2": 157,
+    "Q3": 157,
+    "Q4": 157
+   }
+  },
+  {
+   "category": "P2.11",
+   "journals": 465,
+   "tied": 9,
+   "largest_tied_group": 9,
+   "quartiles": {
+    "Q1": 116,
+    "Q2": 117,
+    "Q3": 116,
+    "Q4": 116
+   }
+  },
+  {
+   "category": "P3.01",
+   "journals": 726,
+   "tied": 11,
+   "largest_tied_group": 11,
+   "quartiles": {
+    "Q1": 182,
+    "Q2": 181,
+    "Q3": 182,
+    "Q4": 181
+   }
+  },
+  {
+   "category": "P3.02",
+   "journals": 8167,
+   "tied": 438,
+   "largest_tied_group": 256,
+   "quartiles": {
+    "Q1": 2042,
+    "Q2": 2042,
+    "Q3": 2041,
+    "Q4": 2042
+   }
+  },
+  {
+   "category": "P3.03",
+   "journals": 3583,
+   "tied": 122,
+   "largest_tied_group": 112,
+   "quartiles": {
+    "Q1": 896,
+    "Q2": 896,
+    "Q3": 895,
+    "Q4": 896
+   }
+  },
+  {
+   "category": "P4.01",
+   "journals": 1703,
+   "tied": 52,
+   "largest_tied_group": 48,
+   "quartiles": {
+    "Q1": 426,
+    "Q2": 426,
+    "Q3": 425,
+    "Q4": 426
+   }
+  },
+  {
+   "category": "P4.02",
+   "journals": 240,
+   "tied": 6,
+   "largest_tied_group": 4,
+   "quartiles": {
+    "Q1": 60,
+    "Q2": 60,
+    "Q3": 60,
+    "Q4": 60
+   }
+  },
+  {
+   "category": "P4.03",
+   "journals": 105,
+   "tied": 2,
+   "largest_tied_group": 2,
+   "quartiles": {
+    "Q1": 26,
+    "Q2": 27,
+    "Q3": 26,
+    "Q4": 26
+   }
+  },
+  {
+   "category": "P5.01",
+   "journals": 1332,
+   "tied": 38,
+   "largest_tied_group": 38,
+   "quartiles": {
+    "Q1": 333,
+    "Q2": 333,
+    "Q3": 333,
+    "Q4": 333
+   }
+  },
+  {
+   "category": "P5.02",
+   "journals": 8326,
+   "tied": 485,
+   "largest_tied_group": 289,
+   "quartiles": {
+    "Q1": 2082,
+    "Q2": 2081,
+    "Q3": 2082,
+    "Q4": 2081
+   }
+  },
+  {
+   "category": "P5.03",
+   "journals": 6756,
+   "tied": 442,
+   "largest_tied_group": 286,
+   "quartiles": {
+    "Q1": 1689,
+    "Q2": 1689,
+    "Q3": 1689,
+    "Q4": 1689
+   }
+  },
+  {
+   "category": "P5.04",
+   "journals": 819,
+   "tied": 17,
+   "largest_tied_group": 17,
+   "quartiles": {
+    "Q1": 205,
+    "Q2": 205,
+    "Q3": 204,
+    "Q4": 205
+   }
+  },
+  {
+   "category": "P5.05",
+   "journals": 3303,
+   "tied": 319,
+   "largest_tied_group": 254,
+   "quartiles": {
+    "Q1": 826,
+    "Q2": 826,
+    "Q3": 825,
+    "Q4": 826
+   }
+  },
+  {
+   "category": "P5.06",
+   "journals": 1631,
+   "tied": 70,
+   "largest_tied_group": 66,
+   "quartiles": {
+    "Q1": 408,
+    "Q2": 408,
+    "Q3": 407,
+    "Q4": 408
+   }
+  },
+  {
+   "category": "P5.07",
+   "journals": 846,
+   "tied": 16,
+   "largest_tied_group": 16,
+   "quartiles": {
+    "Q1": 212,
+    "Q2": 211,
+    "Q3": 212,
+    "Q4": 211
+   }
+  },
+  {
+   "category": "P5.08",
+   "journals": 1127,
+   "tied": 44,
+   "largest_tied_group": 44,
+   "quartiles": {
+    "Q1": 282,
+    "Q2": 282,
+    "Q3": 281,
+    "Q4": 282
+   }
+  },
+  {
+   "category": "P6.01",
+   "journals": 1826,
+   "tied": 179,
+   "largest_tied_group": 157,
+   "quartiles": {
+    "Q1": 457,
+    "Q2": 456,
+    "Q3": 457,
+    "Q4": 456
+   }
+  },
+  {
+   "category": "P6.02",
+   "journals": 4296,
+   "tied": 408,
+   "largest_tied_group": 322,
+   "quartiles": {
+    "Q1": 1074,
+    "Q2": 1074,
+    "Q3": 1074,
+    "Q4": 1074
+   }
+  },
+  {
+   "category": "P6.03",
+   "journals": 2588,
+   "tied": 263,
+   "largest_tied_group": 220,
+   "quartiles": {
+    "Q1": 647,
+    "Q2": 647,
+    "Q3": 647,
+    "Q4": 647
+   }
+  },
+  {
+   "category": "P6.04",
+   "journals": 1362,
+   "tied": 127,
+   "largest_tied_group": 118,
+   "quartiles": {
+    "Q1": 341,
+    "Q2": 340,
+    "Q3": 341,
+    "Q4": 340
+   }
+  }
+ ],
+ "ranking_sha256": "109610417708a3572d7ba9c4902bbe96755434479de57f149945f7ac7bc90dea"
+}
