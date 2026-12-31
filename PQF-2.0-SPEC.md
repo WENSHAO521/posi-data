@@ -145,7 +145,7 @@ them used to write the wording
   an independent check. The errors seen were corrected afterwards, and the
   accuracy after correction has not been measured on new journals.
 - With every unconditional "must" of the Principles as mandatory (13 instead of
-  8), 45 journals instead of 113 would be eligible, of 192 read.
+  8), 45 journals instead of 114 would be eligible, of 193 read.
 
 ## 10. Limitations
 

@@ -15,26 +15,26 @@ scored between June and December 2026), not a certification score.
 
 ## Results (`sample-summary.json`)
 
-90 of 282 sites could not be read: 43 unreachable, 29 refused, 11 closed to
+89 of 282 sites could not be read: 43 unreachable, 26 refused, 13 closed to
 robots, 4 with a dead address, 3 that need a browser.
 
-The 192 that could be read:
+The 193 that could be read:
 
 | PQF 1.0 pre-screen | Eligible in 2.0 | Insufficient evidence | Review required |
 |---|---|---|---|
 | Eligible (70 or more) | 20 | 5 | 3 |
-| Review required (50 to 69.99) | 29 | 5 | 15 |
-| Insufficient evidence (40 to 49.99) | 26 | 8 | 7 |
-| Not eligible (below 40) | 38 | 13 | 23 |
-| **All** | **113** | **31** | **48** |
+| Review required (50 to 69.99) | 29 | 5 | 12 |
+| Insufficient evidence (40 to 49.99) | 27 | 7 | 8 |
+| Not eligible (below 40) | 38 | 12 | 27 |
+| **All** | **114** | **29** | **50** |
 
 - **The pre-screen score says nothing about what these journals publish.** Its
-  rank correlation with the number of verified criteria is -0.003.
-- 38 of the 74 journals the pre-screen puts below 40 state all eight mandatory
+  rank correlation with the number of verified criteria is 0.035.
+- 38 of the 77 journals the pre-screen puts below 40 state all eight mandatory
   items on their websites.
-- Not listed in DOAJ: 12 of 18 read are eligible. Listed: 101 of 174.
+- Not listed in DOAJ: 12 of 18 read are eligible. Listed: 102 of 175.
 - Low results by language need care: French 2 of 13 eligible, Chinese 0 of 12
-  (10 of them open, not absent). Groups are small.
+  (11 of them open, not absent). Groups are small.
 
 ## Core Collection (`core-totals.json`)
 
@@ -71,16 +71,17 @@ The AI system that wrote the method read a random 160 findings and all
 | Nothing found, mandatory, first pass | 41 of 52 |
 | Nothing found, mandatory, after corrections | 34 of 39 |
 
-The patterns behind the errors were corrected and the sample run again; the
-results above are from that last run. Accuracy after the last corrections has
+The patterns behind the errors, and seven faults found in code review, were
+corrected and the sample run again; the results above are from that last run.
+Between the last two runs 3 of 282 outcomes changed. Accuracy after the last corrections has
 not been measured on new journals.
 
 ## Choice of the mandatory set
 
 | Set | Eligible | Insufficient evidence | Review required |
 |---|---|---|---|
-| Eight criteria (chosen) | 113 | 31 | 48 |
-| Every unconditional "must" of the Principles (13) | 45 | 103 | 44 |
+| Eight criteria (chosen) | 114 | 29 | 50 |
+| Every unconditional "must" of the Principles (13) | 45 | 90 | 58 |
 
 The outcome depends strongly on this choice, so it needs a person's decision.
 
