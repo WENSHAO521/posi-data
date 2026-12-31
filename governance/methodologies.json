@@ -553,6 +553,37 @@
       "previous_versions": []
     },
     {
+      "id": "CITATION-RANK",
+      "name": "Citation Ranking",
+      "status": "experimental",
+      "version": "CITATION-RANK-2.0-shadow.1",
+      "stamps": [
+        "CITATION-RANK-2.0-shadow.1"
+      ],
+      "first_applied": null,
+      "purpose": "Places a journal among the benchmark journals of its subject category by PNCI-2.0, and says how far the place depends on chance.",
+      "formula": "Percentile = 100 x (journals below + 0.5 x journals equal, itself included) / N. Quartiles at 75, 50 and 25; zones at 95, 80 and 50 as POSI-ZONES-2.0. A journal without a certain subject has no rank; it gets a quartile when categories with 90% of its publications agree on it.",
+      "unit": "rank, percentile, quartile and zone",
+      "statistical_window": "As PNCI-2.0: items of Y-4 to Y-1.",
+      "eligible_population": "The benchmark journals of one snapshot of GLOBAL-BENCHMARK-1.0.",
+      "data_requirements": "A benchmark snapshot with its journal list, the PNCI-2.0 run it was made from, and PSC-CROSSWALK-1.0 subjects of publications.",
+      "missing_data_policy": "A journal without a value is not ranked. A member without a value stops the run.",
+      "self_citation_policy": "As PNCI-2.0: included.",
+      "retraction_policy": "As PNCI-2.0.",
+      "coverage_requirements": "As GLOBAL-BENCHMARK-1.0. At least 20 journals in the category for ranks, 30 for provisional zones, 50 for zones, and no tied group above 25% of it.",
+      "publication_rules": "Shadow only. Totals are published; results by journal are not.",
+      "known_limitations": [
+        "Not independently reviewed.",
+        "Journals whose DOIs are mostly registered outside Crossref stand 28 percentile points lower than comparable journals, probably in part because their citations are missed.",
+        "For 45% of ranked journals the quartile does not hold in nine of ten redraws of their publications.",
+        "Zones cut the same percentile as quartiles and add no information."
+      ],
+      "spec": "CITATION-RANK-2.0-SPEC.md",
+      "implementation": "src/ranking2/",
+      "engine_constant": null,
+      "previous_versions": []
+    },
+    {
       "id": "GLOBAL-INDEX",
       "name": "Global index population",
       "status": "in_force",

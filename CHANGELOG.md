@@ -10,6 +10,19 @@ whether two PCI values across years were computed the same way." This file
 existing at all is itself new — no top-level CHANGELOG previously existed
 despite PJR-SPEC.md referencing one since v1.0.
 
+## 2026-12-31 — Citation Ranking 2.0 as shadow
+
+**No change to any published value.** CITATION-RANK-1.0 and POSI-ZONES-2.0 stay
+in force.
+
+### Added
+- `CITATION-RANK-2.0-SPEC.md`: ranks over a benchmark snapshot, categories that
+  cannot be ranked, positions for journals without a certain subject, and
+  percentile ranges.
+- `audits/next-generation-phase-4c-2026-12/`: the first run against the published
+  edition, and its stability.
+- `governance/methodologies.json`: registered as experimental.
+
 ## 2026-12-31 — Global benchmark population as shadow
 
 **No change to any published value.** The Citation Ranking keeps the cohort rule
