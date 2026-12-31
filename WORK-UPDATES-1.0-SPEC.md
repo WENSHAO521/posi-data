@@ -1,7 +1,7 @@
 # WORK-UPDATES-1.0: retractions, corrections and expressions of concern
 
 **Status: experimental.** No published POSI metric, rating or ranking reads
-this register. It supplies what [PJR-SPEC.md](./PJR-SPEC.md) § 7 needs and had
+this register; the shadow indicators do. It supplies what [PJR-SPEC.md](./PJR-SPEC.md) § 7 needs and had
 not: which works were taken back, and when. Not yet independently reviewed.
 
 Implementation: posi-engine `src/updates/` and `scripts/updates/`. Schema:
@@ -103,9 +103,9 @@ the work is taken back, its reference list counts for nothing.
 The rule is code (`src/updates/policy.mjs`) and is tested. PCI-1.0, PCS-1.0 and
 PNCI-1.0 cannot apply it, since they use totals that cannot be split by citing
 work. The shadow indicators of
-[CITATION-INDICATORS-2.0](./CITATION-INDICATORS-2.0-SPEC.md) use the OpenAlex flag
-and leave out all citations to a retracted work; taking up this register needs
-their next shadow version.
+[CITATION-INDICATORS-2.0](./CITATION-INDICATORS-2.0-SPEC.md) apply it from shadow.3
+on, and with them AJR-2.0 and CITATION-INTEGRITY-1.0. They also leave out the notices
+themselves (`src/updates/notices.mjs`).
 
 ## 7. Limits
 

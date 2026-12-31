@@ -4,9 +4,11 @@
 these signals, and results by journal are not published. Not yet independently
 reviewed.
 
-Version: `CITATION-INTEGRITY-1.0-shadow.1`. Implementation: posi-engine
+Version: `CITATION-INTEGRITY-1.0-shadow.2`. Implementation: posi-engine
 `src/integrity/`, `scripts/integrity/`. First run and checks:
 [audits/next-generation-phase-5b-2026-12](./audits/next-generation-phase-5b-2026-12/README.md).
+Run again with the register of retractions, limits unchanged:
+[audits/next-generation-retractions-2026-12](./audits/next-generation-retractions-2026-12/README.md).
 
 ## 1. What a signal is
 
@@ -26,8 +28,8 @@ articles are missing, the result says `self_citation_not_observable`.
 
 The citations that PCI-2.0 counts for the metric year *Y*
 ([CITATION-INDICATORS-2.0](./CITATION-INDICATORS-2.0-SPEC.md)): given in Y by
-articles and reviews in journals to items of Y−2 and Y−1, without retracted works
-and suspected duplicates. A journal is assessed from 20 such citations and 10
+articles and reviews in journals to items of Y−2 and Y−1. Retracted works, notices and
+suspected duplicates are treated as there. A journal is assessed from 20 such citations and 10
 items.
 
 ## 3. Signals

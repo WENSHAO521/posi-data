@@ -1,0 +1,50 @@
+{
+  "shadow": true,
+  "as_of": "2026-09-30",
+  "site_assessed": {
+    "from": "2026-12-31",
+    "to": "2026-12-31"
+  },
+  "versions": {
+    "ajr_e": "AJR-E-2.0-shadow.2",
+    "ajr_m": "AJR-M-2.0-shadow.2",
+    "lifecycle": "LIFECYCLE-2.0-shadow.2"
+  },
+  "journals": 175540,
+  "stages": {
+    "mature": 51928,
+    "unobserved": 51513,
+    "transition": 25346,
+    "unknown": 11766,
+    "observation": 5177,
+    "early_stage": 29810
+  },
+  "transition_reasons": {
+    "citations_not_measured": 17220,
+    "years_without_items": 11066,
+    "few_items": 8519
+  },
+  "mature_by_age_alone": 125810,
+  "start_after_first_record": 16600,
+  "ratings": {
+    "journals": 711,
+    "by_stage": {
+      "early_stage": 244,
+      "observation": 17,
+      "unknown": 15,
+      "mature": 296,
+      "transition": 99,
+      "unobserved": 40
+    },
+    "by_model_and_status": {
+      "AJR-E INSUFFICIENT_DATA": 139,
+      "AJR-E STANDARD": 164,
+      "AJR-E PROVISIONAL": 40,
+      "AJR-M INSUFFICIENT_DATA": 113,
+      "AJR-M STANDARD": 161,
+      "AJR-M PROVISIONAL": 22
+    }
+  },
+  "journals_sha256": "d80c337aec67a435d73f7be4fbfc9b0ee92772937153e7f5147d8110dab387e4",
+  "ratings_sha256": "43d822954efa30ac65b222a95ebeb572563f8b73be0de8633b3b4051da39b0b8"
+}

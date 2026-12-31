@@ -104,16 +104,16 @@
       "id": "AJR-E",
       "name": "Early-stage Journal Rating",
       "status": "experimental",
-      "version": "AJR-E-2.0-shadow.1",
+      "version": "AJR-E-2.0-shadow.2",
       "stamps": [
-        "AJR-E-2.0-shadow.1"
+        "AJR-E-2.0-shadow.2"
       ],
       "first_applied": null,
       "purpose": "Rates how a journal that cannot yet be measured by citations is run.",
       "formula": "Points obtained over points settled, times 100. Site statements 41 points (governance 13, integrity 15, transparency 9, records 4) and stability 10, each item with its points of AJR-E-1.2.",
       "unit": "points, 0 to 100, with a range",
       "statistical_window": "The cut-off date; output of up to 60 months before it.",
-      "eligible_population": "Journals at the early_stage or transition stage of LIFECYCLE-2.0-shadow.1.",
+      "eligible_population": "Journals at the early_stage or transition stage of LIFECYCLE-2.0-shadow.2.",
       "data_requirements": "PQF 2.0 records, the publication inventory of the citation graph, and the stated frequency.",
       "missing_data_policy": "What could not be settled is left out and lowers the coverage. A gap in the output counts only where Crossref confirms the inventory.",
       "self_citation_policy": "Not applicable: citations are shown beside the rating and never scored.",
@@ -129,7 +129,9 @@
       "spec": "AJR-2.0-SPEC.md",
       "implementation": "src/ajr2/",
       "engine_constant": null,
-      "previous_versions": []
+      "previous_versions": [
+        "AJR-E-2.0-shadow.1"
+      ]
     },
     {
       "id": "AJR-M",
@@ -170,20 +172,20 @@
       "id": "AJR-M",
       "name": "Mature Journal Rating",
       "status": "experimental",
-      "version": "AJR-M-2.0-shadow.1",
+      "version": "AJR-M-2.0-shadow.2",
       "stamps": [
-        "AJR-M-2.0-shadow.1"
+        "AJR-M-2.0-shadow.2"
       ],
       "first_applied": null,
       "purpose": "Rates how a journal of 60 months or more is run and how its articles are cited in their fields.",
       "formula": "0.35 x PNCI percentile in the subject category + 0.65 x points obtained over points settled, times 100, for site statements and stability, each item with its points of AJR-M-1.2.",
       "unit": "points, 0 to 100, with a range",
       "statistical_window": "The cut-off date; output of the last five complete years; PNCI-2.0 of the last complete year.",
-      "eligible_population": "Journals at the mature stage of LIFECYCLE-2.0-shadow.1: 60 months, five years with items, 30 items in the PNCI window, and a PNCI.",
+      "eligible_population": "Journals at the mature stage of LIFECYCLE-2.0-shadow.2: 60 months, five years with items, 30 items in the PNCI window, and a PNCI.",
       "data_requirements": "As AJR-E-2.0, with PNCI-2.0 and the subject classification of publications.",
       "missing_data_policy": "As AJR-E-2.0. Without a PNCI no score is given.",
       "self_citation_policy": "Included in PNCI; their share is shown.",
-      "retraction_policy": "As in PNCI-2.0: retracted items stay in the denominator without citations.",
+      "retraction_policy": "As in PNCI-2.0.",
       "coverage_requirements": "Coverage of 80% or more standard, 60% to under 80% provisional, below 60% no score.",
       "publication_rules": "Shadow only. Totals are published; results of journals are not. The monthly ratings use the versions in force.",
       "known_limitations": [
@@ -195,7 +197,9 @@
       "spec": "AJR-2.0-SPEC.md",
       "implementation": "src/ajr2/",
       "engine_constant": null,
-      "previous_versions": []
+      "previous_versions": [
+        "AJR-M-2.0-shadow.1"
+      ]
     },
     {
       "id": "PCI",
@@ -233,9 +237,9 @@
       "id": "PCI",
       "name": "POSI Citation Impact",
       "status": "experimental",
-      "version": "PCI-2.0-shadow.2",
+      "version": "PCI-2.0-shadow.3",
       "stamps": [
-        "PCI-2.0-shadow.2"
+        "PCI-2.0-shadow.3"
       ],
       "first_applied": null,
       "purpose": "Average citations in one year to a journal's items of the two preceding years, from citation relations.",
@@ -243,10 +247,10 @@
       "unit": "citations per item",
       "statistical_window": "Citations in year Y; items of the two preceding years.",
       "eligible_population": "Every corpus journal; articles, reviews, data papers and software papers, with or without a DOI.",
-      "data_requirements": "CITATION-GRAPH GRAPH-0.1 with its publication inventory, doi.org for the DOIs in no registry, and a recall measurement against Semantic Scholar.",
+      "data_requirements": "CITATION-GRAPH GRAPH-0.1 with its publication inventory, the register of WORK-UPDATES-1.0, doi.org for the DOIs in no registry, and a recall measurement against Semantic Scholar.",
       "missing_data_policy": "All eligible items stay in the denominator, so the value is a floor. An uncited item is a zero only if works with its kind of identifier are measured to be found cited at least 75% as reliably as those at Crossref; otherwise it lowers the coverage, and under 75% no value is given.",
       "self_citation_policy": "Included; also given without them.",
-      "retraction_policy": "Retracted works stay in the denominator. Citations to and from them are not counted.",
+      "retraction_policy": "Works taken back by WORK-UPDATES-1.0 stay in the denominator. Citations from them are not counted; citations to them only when made before they were taken back. Notices are neither items nor citing works.",
       "coverage_requirements": "No value under 75% observable items or under 10 items; provisional under 90% or under 20 items.",
       "publication_rules": "Shadow only. Totals are published; values of journals are not.",
       "known_limitations": [
@@ -260,7 +264,8 @@
       "implementation": "src/indicators/",
       "engine_constant": null,
       "previous_versions": [
-        "PCI-2.0-shadow.1"
+        "PCI-2.0-shadow.1",
+        "PCI-2.0-shadow.2"
       ]
     },
     {
@@ -301,9 +306,9 @@
       "id": "PNCI",
       "name": "POSI Normalized Citation Indicator",
       "status": "experimental",
-      "version": "PNCI-2.0-shadow.2",
+      "version": "PNCI-2.0-shadow.3",
       "stamps": [
-        "PNCI-2.0-shadow.2"
+        "PNCI-2.0-shadow.3"
       ],
       "first_applied": null,
       "purpose": "Citation impact normalized by the publication's own subject, year and type.",
@@ -311,10 +316,10 @@
       "unit": "ratio; 1.00 is the average of the comparison population",
       "statistical_window": "Items of Y-4 to Y-1; citations of Y-4 to Y.",
       "eligible_population": "Every corpus journal; articles, reviews, data papers and software papers, with or without a DOI.",
-      "data_requirements": "CITATION-GRAPH GRAPH-0.1 with its publication inventory, doi.org for the DOIs in no registry, and a recall measurement against Semantic Scholar. Publication subjects of PSC-CROSSWALK-1.0-shadow.",
+      "data_requirements": "CITATION-GRAPH GRAPH-0.1 with its publication inventory, the register of WORK-UPDATES-1.0, doi.org for the DOIs in no registry, and a recall measurement against Semantic Scholar. Publication subjects of PSC-CROSSWALK-1.0-shadow.",
       "missing_data_policy": "All eligible items stay in the denominator, so the value is a floor. An uncited item is a zero only if works with its kind of identifier are measured to be found cited at least 75% as reliably as those at Crossref; otherwise it lowers the coverage, and under 75% no value is given. Items without a subject are left out.",
       "self_citation_policy": "Included; the share due to them is given.",
-      "retraction_policy": "Retracted works stay in the denominator. Citations to and from them are not counted.",
+      "retraction_policy": "Works taken back by WORK-UPDATES-1.0 stay in the denominator. Citations from them are not counted; citations to them only when made before they were taken back. Notices are neither items nor citing works.",
       "coverage_requirements": "No value under 75% observable items or under 10 items; provisional under 90% or under 20 items.",
       "publication_rules": "Shadow only. Totals are published; values of journals are not.",
       "known_limitations": [
@@ -330,7 +335,8 @@
       "implementation": "src/indicators/",
       "engine_constant": null,
       "previous_versions": [
-        "PNCI-2.0-shadow.1"
+        "PNCI-2.0-shadow.1",
+        "PNCI-2.0-shadow.2"
       ]
     },
     {
@@ -369,9 +375,9 @@
       "id": "PCS",
       "name": "POSI Citation Score",
       "status": "experimental",
-      "version": "PCS-2.0-shadow.2",
+      "version": "PCS-2.0-shadow.3",
       "stamps": [
-        "PCS-2.0-shadow.2"
+        "PCS-2.0-shadow.3"
       ],
       "first_applied": null,
       "purpose": "Four-year average of citations per item, with citing and cited works in the same four years. Runs beside PCS-1.0 and does not replace it.",
@@ -379,10 +385,10 @@
       "unit": "citations per item",
       "statistical_window": "Items and citations of Y-3 to Y.",
       "eligible_population": "Every corpus journal; articles, reviews, data papers and software papers, with or without a DOI.",
-      "data_requirements": "CITATION-GRAPH GRAPH-0.1 with its publication inventory, doi.org for the DOIs in no registry, and a recall measurement against Semantic Scholar.",
+      "data_requirements": "CITATION-GRAPH GRAPH-0.1 with its publication inventory, the register of WORK-UPDATES-1.0, doi.org for the DOIs in no registry, and a recall measurement against Semantic Scholar.",
       "missing_data_policy": "All eligible items stay in the denominator, so the value is a floor. An uncited item is a zero only if works with its kind of identifier are measured to be found cited at least 75% as reliably as those at Crossref; otherwise it lowers the coverage, and under 75% no value is given.",
       "self_citation_policy": "Included; also given without them.",
-      "retraction_policy": "Retracted works stay in the denominator. Citations to and from them are not counted.",
+      "retraction_policy": "Works taken back by WORK-UPDATES-1.0 stay in the denominator. Citations from them are not counted; citations to them only when made before they were taken back. Notices are neither items nor citing works.",
       "coverage_requirements": "No value under 75% observable items or under 10 items; provisional under 90% or under 20 items.",
       "publication_rules": "Shadow only. Totals are published; values of journals are not.",
       "known_limitations": [
@@ -397,7 +403,8 @@
       "implementation": "src/indicators/",
       "engine_constant": null,
       "previous_versions": [
-        "PCS-2.0-shadow.1"
+        "PCS-2.0-shadow.1",
+        "PCS-2.0-shadow.2"
       ]
     },
     {
@@ -689,9 +696,9 @@
       "id": "CITATION-INTEGRITY",
       "name": "Citation anomaly signals",
       "status": "experimental",
-      "version": "CITATION-INTEGRITY-1.0-shadow.1",
+      "version": "CITATION-INTEGRITY-1.0-shadow.2",
       "stamps": [
-        "CITATION-INTEGRITY-1.0-shadow.1"
+        "CITATION-INTEGRITY-1.0-shadow.2"
       ],
       "first_applied": null,
       "purpose": "Points a reviewer to journals with unusual citation. A signal is not a finding of misconduct and enters no metric, rating or ranking.",
@@ -699,10 +706,10 @@
       "unit": "signals, and a reading priority",
       "statistical_window": "Citations in year Y to items of the two preceding years, as PCI-2.0 counts them.",
       "eligible_population": "Corpus journals with at least 20 such citations and 10 items.",
-      "data_requirements": "CITATION-GRAPH GRAPH-0.1 with its publication inventory, and journal subjects.",
+      "data_requirements": "CITATION-GRAPH GRAPH-0.1 with its publication inventory, the register of WORK-UPDATES-1.0, and journal subjects.",
       "missing_data_policy": "Too few citations: not assessed. Under half of the journal's own articles with a visible reference: self-citation is reported as not observable, never as absent.",
       "self_citation_policy": "This is what is measured. No self-citation is removed or penalised.",
-      "retraction_policy": "Citations to and from retracted works are not counted.",
+      "retraction_policy": "As PCI-2.0.",
       "coverage_requirements": "At least half of the journal's own articles with a reference in the graph before silence about self-citation means anything.",
       "publication_rules": "Shadow only. Totals are published; flagged journals are not named. Only a person can put a journal under review or decide on it.",
       "known_limitations": [
@@ -714,7 +721,9 @@
       "spec": "CITATION-INTEGRITY-1.0-SPEC.md",
       "implementation": "src/integrity/",
       "engine_constant": null,
-      "previous_versions": []
+      "previous_versions": [
+        "CITATION-INTEGRITY-1.0-shadow.1"
+      ]
     }
   ]
 }

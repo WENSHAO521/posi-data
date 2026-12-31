@@ -10,6 +10,23 @@ whether two PCI values across years were computed the same way." This file
 existing at all is itself new — no top-level CHANGELOG previously existed
 despite PJR-SPEC.md referencing one since v1.0.
 
+## 2026-12-31 — Register of retractions in the shadow methods
+
+**No change to any published value.** Affects experimental methods only.
+
+### Changed
+- `CITATION-INDICATORS-2.0-SPEC.md`: PCI, PCS and PNCI 2.0 go to `shadow.3`. The register
+  of WORK-UPDATES-1.0 replaces OpenAlex's flag: citations made before a work was taken
+  back count. Notices of retractions and corrections are no longer items or citing
+  works (§ 2). The text now says, as the code always did, that suspected duplicates are
+  not items but do count as citing works.
+- `AJR-2.0-SPEC.md` (AJR-E, AJR-M and LIFECYCLE 2.0) and `CITATION-INTEGRITY-1.0-SPEC.md`
+  go to `shadow.2`: run again on these indicators, with the same rules and limits.
+- `governance/methodologies.json`: the new versions.
+
+### Added
+- `audits/next-generation-retractions-2026-12/`: the effect of each step and the checks.
+
 ## 2026-12-31 — Observed zeros in the shadow citation indicators
 
 **No change to any published value.** Affects experimental methods only.
