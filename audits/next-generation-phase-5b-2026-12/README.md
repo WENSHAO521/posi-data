@@ -13,17 +13,17 @@ Of 175,540 corpus journals in the graph:
 
 | Metric year | Assessed | Flagged | Self-citation | One source | Reciprocal | Sudden rise |
 |---|---:|---:|---:|---:|---:|---:|
-| 2023 | 35,581 | 1,425 (4.0%) | 671 | 691 | 39 | 145 |
-| 2024 | 34,055 | 1,288 (3.8%) | 605 | 627 | 25 | 89 |
-| 2025 | 33,888 | 1,147 (3.4%) | 571 | 542 | 41 | 53 |
+| 2023 | 35,581 | 1,422 (4.0%) | 673 | 691 | 39 | 141 |
+| 2024 | 34,055 | 1,282 (3.8%) | 605 | 627 | 25 | 80 |
+| 2025 | 33,888 | 1,152 (3.4%) | 576 | 542 | 41 | 53 |
 
-- In 2025, 466 of the flags have high priority. 230 journals are flagged in all
+- In 2025, 469 of the flags have high priority. 231 journals are flagged in all
   three years. About 40% of the journals flagged in one year are flagged again in
   the next, among those assessed in both.
 - **Most sudden rises are not signals.** 772 journals more than doubled in 2025
-  beyond their category and chance; 666 rises were broad and 53 had a narrow origin.
-- **For 9,993 assessed journals in 2025 self-citation cannot be seen**, because
-  under half of their own articles have a reference in the data (5,052 in 2023).
+  beyond their category and chance; 663 rises were broad and 53 had a narrow origin.
+- **For 9,583 assessed journals in 2025 self-citation cannot be seen**, because
+  under half of their own articles have a reference in the data (4,999 in 2023).
   Recent reference lists are still being filled in.
 
 ## Compared with impact factors withheld elsewhere
@@ -35,7 +35,7 @@ citation stacking. The names were not an input. Of 45 for data years 2023 to 202
 | Data year | Listed | Assessed here | Flagged | Other journals flagged | Same size, flagged |
 |---|---:|---:|---:|---:|---:|
 | 2023 | 16 | 16 | 8 | 4.0% | 2.7% |
-| 2024 | 20 | 18 | 12 | 3.8% | 3.3% |
+| 2024 | 20 | 18 | 12 | 3.7% | 3.3% |
 | 2025 | 8 | 5 | 5 | 3.4% | 4.3% |
 
 25 of 39 are flagged where about one would be by chance. Of the other 14:
@@ -67,13 +67,13 @@ comparison is therefore not a blind test. The next list, in mid-2027, can be one
 
 | Change | Flagged | Listed journals flagged, of 39 |
 |---|---:|---:|
-| As specified | 1,147 | 25 |
-| Self-citation limit 25% / 40% | 1,213 / 945 | 26 / 21 |
+| As specified | 1,152 | 25 |
+| Self-citation limit 25% / 40% | 1,219 / 947 | 26 / 21 |
 | No category limit (30% for all) | 1,337 | 26 |
-| Source share 10% / 25% | 1,532 / 821 | 28 / 25 |
-| Fivefold condition off / twentyfold | 1,150 / 1,095 | 25 / 25 |
-| Rise 1.5 / 3 times | 1,164 / 1,135 | 26 / 25 |
-| Shares instead of interval ends, any rise over the limit | 1,965 | 30 |
+| Source share 10% / 25% | 1,537 / 826 | 28 / 25 |
+| Fivefold condition off / twentyfold | 1,155 / 1,100 | 25 / 25 |
+| Rise 1.5 / 3 times | 1,171 / 1,139 | 26 / 25 |
+| Shares instead of interval ends, any rise over the limit | 1,969 | 30 |
 
 The fivefold condition does almost nothing. It is kept for journals that dominate
 a category, and should be dropped or replaced before the method comes into force.
@@ -90,16 +90,16 @@ high. **No misconduct was looked for or found.** The other 30 need a person.
 
 | Group (2025) | Flagged | Self-citation not observable |
 |---|---:|---:|
-| 20 to 49 citations | 3.5% | 49% |
-| 50 to 99 | 4.6% | 34% |
-| 100 to 499 | 3.4% | 17% |
+| 20 to 49 citations | 3.6% | 47% |
+| 50 to 99 | 4.6% | 32% |
+| 100 to 499 | 3.4% | 16% |
 | 500 to 1,999 | 1.9% | 8% |
 | 2,000 and more | 1.8% | 4% |
-| English | 3.0% | 27% |
-| Indonesian | 3.2% | 73% |
-| Russian | 19% | 52% |
-| Ukrainian | 13% | 59% |
-| German | 7.6% | 22% |
+| English | 3.0% | 26% |
+| Indonesian | 3.1% | 70% |
+| Russian | 20% | 49% |
+| Ukrainian | 13% | 57% |
+| German | 8.1% | 22% |
 | Physics (P1.03) | 16% | 10% |
 
 - Languages with few journals cite within a small circle, so a flag says less there.
@@ -111,7 +111,7 @@ high. **No misconduct was looked for or found.** The other 30 need a person.
 
 Phase 3C found book citations placed on book reviews. Such a rise comes from many
 journals, so it is broad and raises no flag. Among journals whose citations are
-mostly from one database, 104 had a sudden rise in 2023: 78 broad, 5 from one
+mostly from one database, 104 had a sudden rise in 2023: 79 broad, 4 from one
 article, 5 with newly visible references, 16 with a narrow origin. Those 16 were flagged with the note to
 check the data first. In 2025 there was none.
 
