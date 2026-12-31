@@ -1,0 +1,388 @@
+{
+  "version": "CITATION-INTEGRITY-1.0-shadow.1",
+  "signals_sha256": "789d125920c1227160e87a5480577b6af7226d3fca27401eec604f1e7ee57c8e",
+  "same_as_pci": {
+    "journals": 106118,
+    "equal": 106118
+  },
+  "withheld_elsewhere": {
+    "2023": {
+      "listed": 16,
+      "results": {
+        "not_stated": {
+          "flagged": 8,
+          "not_flagged": 8
+        }
+      },
+      "high_priority": 7,
+      "flagged_share_of_assessed": 0.5,
+      "flagged_share_of_other_journals": 0.0398,
+      "same_size_other_journals": 0.0266
+    },
+    "2024": {
+      "listed": 20,
+      "results": {
+        "self": {
+          "not_assessed": 1,
+          "flagged": 11,
+          "not_flagged": 2,
+          "self_citation_not_observable": 2
+        },
+        "stacking": {
+          "not_flagged": 2,
+          "flagged": 1,
+          "not_assessed": 1
+        }
+      },
+      "high_priority": 8,
+      "flagged_share_of_assessed": 0.6667,
+      "flagged_share_of_other_journals": 0.0373,
+      "same_size_other_journals": 0.0327
+    },
+    "2025": {
+      "listed": 8,
+      "results": {
+        "self": {
+          "flagged": 2,
+          "not_assessed": 2
+        },
+        "stacking": {
+          "flagged": 3,
+          "not_assessed": 1
+        }
+      },
+      "high_priority": 3,
+      "flagged_share_of_assessed": 1,
+      "flagged_share_of_other_journals": 0.0339,
+      "same_size_other_journals": 0.0431
+    }
+  },
+  "repeated": {
+    "2024": {
+      "assessed_in_both": 29784,
+      "flagged_before": 1122,
+      "flagged_again": 457,
+      "newly_flagged": 489
+    },
+    "2025": {
+      "assessed_in_both": 29303,
+      "flagged_before": 1061,
+      "flagged_again": 427,
+      "newly_flagged": 435
+    }
+  },
+  "flagged_in_all_years": 231,
+  "by_citations": {
+    "100-499": {
+      "assessed": 9536,
+      "flagged": 0.0341,
+      "self_citation": 0.0123,
+      "self_not_observable": 0.1647
+    },
+    "20-49": {
+      "assessed": 11837,
+      "flagged": 0.0355,
+      "self_citation": 0.0253,
+      "self_not_observable": 0.4744
+    },
+    "2000+": {
+      "assessed": 2100,
+      "flagged": 0.0181,
+      "self_citation": 0.0043,
+      "self_not_observable": 0.0405
+    },
+    "50-99": {
+      "assessed": 6209,
+      "flagged": 0.0464,
+      "self_citation": 0.0188,
+      "self_not_observable": 0.3197
+    },
+    "500-1999": {
+      "assessed": 4206,
+      "flagged": 0.0193,
+      "self_citation": 0.0078,
+      "self_not_observable": 0.0775
+    }
+  },
+  "by_language": {
+    "de": {
+      "assessed": 172,
+      "flagged": 0.0814,
+      "self_citation": 0.0814,
+      "self_not_observable": 0.2151
+    },
+    "en": {
+      "assessed": 29730,
+      "flagged": 0.0303,
+      "self_citation": 0.0146,
+      "self_not_observable": 0.2554
+    },
+    "es": {
+      "assessed": 878,
+      "flagged": 0.0308,
+      "self_citation": 0.0137,
+      "self_not_observable": 0.3838
+    },
+    "fr": {
+      "assessed": 185,
+      "flagged": 0.0757,
+      "self_citation": 0.0595,
+      "self_not_observable": 0.3405
+    },
+    "id": {
+      "assessed": 1260,
+      "flagged": 0.031,
+      "self_citation": 0.0183,
+      "self_not_observable": 0.7048
+    },
+    "pt": {
+      "assessed": 435,
+      "flagged": 0.023,
+      "self_citation": 0.0138,
+      "self_not_observable": 0.5103
+    },
+    "ru": {
+      "assessed": 199,
+      "flagged": 0.201,
+      "self_citation": 0.1608,
+      "self_not_observable": 0.4925
+    },
+    "tr": {
+      "assessed": 554,
+      "flagged": 0.0108,
+      "self_citation": 0.0054,
+      "self_not_observable": 0.1408
+    },
+    "uk": {
+      "assessed": 189,
+      "flagged": 0.1323,
+      "self_citation": 0.037,
+      "self_not_observable": 0.5714
+    }
+  },
+  "by_category": {
+    "P1.01": {
+      "assessed": 874,
+      "flagged": 0.0332,
+      "self_citation": 0.0195,
+      "self_not_observable": 0.2037
+    },
+    "P1.02": {
+      "assessed": 1262,
+      "flagged": 0.0396,
+      "self_citation": 0.0166,
+      "self_not_observable": 0.3558
+    },
+    "P1.03": {
+      "assessed": 442,
+      "flagged": 0.1561,
+      "self_citation": 0.0294,
+      "self_not_observable": 0.0973
+    },
+    "P1.04": {
+      "assessed": 666,
+      "flagged": 0.0345,
+      "self_citation": 0.024,
+      "self_not_observable": 0.0901
+    },
+    "P1.05": {
+      "assessed": 883,
+      "flagged": 0.0442,
+      "self_citation": 0.0249,
+      "self_not_observable": 0.1619
+    },
+    "P1.06": {
+      "assessed": 1398,
+      "flagged": 0.0236,
+      "self_citation": 0.015,
+      "self_not_observable": 0.1195
+    },
+    "P2.01": {
+      "assessed": 417,
+      "flagged": 0.048,
+      "self_citation": 0.0192,
+      "self_not_observable": 0.2422
+    },
+    "P2.02": {
+      "assessed": 608,
+      "flagged": 0.0362,
+      "self_citation": 0.0181,
+      "self_not_observable": 0.2171
+    },
+    "P2.03": {
+      "assessed": 531,
+      "flagged": 0.049,
+      "self_citation": 0.0207,
+      "self_not_observable": 0.1525
+    },
+    "P2.05": {
+      "assessed": 617,
+      "flagged": 0.0454,
+      "self_citation": 0.0243,
+      "self_not_observable": 0.1264
+    },
+    "P2.07": {
+      "assessed": 547,
+      "flagged": 0.0512,
+      "self_citation": 0.0201,
+      "self_not_observable": 0.2413
+    },
+    "P2.11": {
+      "assessed": 329,
+      "flagged": 0.0213,
+      "self_citation": 0.0152,
+      "self_not_observable": 0.2128
+    },
+    "P3.01": {
+      "assessed": 878,
+      "flagged": 0.0319,
+      "self_citation": 0.0103,
+      "self_not_observable": 0.2164
+    },
+    "P3.02": {
+      "assessed": 5167,
+      "flagged": 0.0269,
+      "self_citation": 0.0155,
+      "self_not_observable": 0.185
+    },
+    "P3.03": {
+      "assessed": 2429,
+      "flagged": 0.0239,
+      "self_citation": 0.0124,
+      "self_not_observable": 0.2697
+    },
+    "P4.01": {
+      "assessed": 1048,
+      "flagged": 0.0286,
+      "self_citation": 0.0191,
+      "self_not_observable": 0.3531
+    },
+    "P4.02": {
+      "assessed": 149,
+      "flagged": 0.0268,
+      "self_citation": 0.0134,
+      "self_not_observable": 0.255
+    },
+    "P4.03": {
+      "assessed": 133,
+      "flagged": 0.015,
+      "self_citation": 0.0075,
+      "self_not_observable": 0.203
+    },
+    "P5.01": {
+      "assessed": 1002,
+      "flagged": 0.024,
+      "self_citation": 0.015,
+      "self_not_observable": 0.1896
+    },
+    "P5.02": {
+      "assessed": 3912,
+      "flagged": 0.0353,
+      "self_citation": 0.0181,
+      "self_not_observable": 0.3924
+    },
+    "P5.03": {
+      "assessed": 2826,
+      "flagged": 0.0361,
+      "self_citation": 0.012,
+      "self_not_observable": 0.4558
+    },
+    "P5.04": {
+      "assessed": 631,
+      "flagged": 0.0127,
+      "self_citation": 0.0095,
+      "self_not_observable": 0.1791
+    },
+    "P5.05": {
+      "assessed": 792,
+      "flagged": 0.0341,
+      "self_citation": 0.0139,
+      "self_not_observable": 0.5303
+    },
+    "P5.06": {
+      "assessed": 768,
+      "flagged": 0.0208,
+      "self_citation": 0.0143,
+      "self_not_observable": 0.3424
+    },
+    "P5.07": {
+      "assessed": 513,
+      "flagged": 0.0331,
+      "self_citation": 0.0234,
+      "self_not_observable": 0.232
+    },
+    "P5.08": {
+      "assessed": 453,
+      "flagged": 0.0265,
+      "self_citation": 0.0132,
+      "self_not_observable": 0.2781
+    },
+    "P6.01": {
+      "assessed": 299,
+      "flagged": 0.0435,
+      "self_citation": 0.0234,
+      "self_not_observable": 0.3545
+    },
+    "P6.02": {
+      "assessed": 775,
+      "flagged": 0.0413,
+      "self_citation": 0.0168,
+      "self_not_observable": 0.3587
+    },
+    "P6.03": {
+      "assessed": 537,
+      "flagged": 0.0335,
+      "self_citation": 0.013,
+      "self_not_observable": 0.3706
+    },
+    "P6.04": {
+      "assessed": 182,
+      "flagged": 0.022,
+      "self_citation": 0.0055,
+      "self_not_observable": 0.3352
+    },
+    "none": {
+      "assessed": 2590,
+      "flagged": 0.0382,
+      "self_citation": 0.0251,
+      "self_not_observable": 0.3849
+    }
+  },
+  "rises_from_one_database": {
+    "2023": {
+      "broad": 79,
+      "self_citation": 11,
+      "one_item": 4,
+      "references_became_visible": 5,
+      "one_source": 5
+    },
+    "2024": {
+      "references_became_visible": 1,
+      "broad": 1
+    },
+    "2025": {}
+  },
+  "core_collection": {
+    "operator": {
+      "journals": 14,
+      "in_the_graph": 13,
+      "2023_not_assessed": 14,
+      "2024_not_assessed": 14,
+      "2025_not_assessed": 14
+    },
+    "partner": {
+      "journals": 3,
+      "in_the_graph": 3,
+      "2023_not_assessed": 3,
+      "2024_not_assessed": 3,
+      "2025_not_assessed": 3
+    },
+    "others": {
+      "journals": 15,
+      "in_the_graph": 15,
+      "2023_not_assessed": 15,
+      "2024_not_assessed": 15,
+      "2025_not_assessed": 15
+    }
+  }
+}
