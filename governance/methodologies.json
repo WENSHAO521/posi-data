@@ -168,6 +168,37 @@
       "previous_versions": []
     },
     {
+      "id": "PCI",
+      "name": "POSI Citation Impact",
+      "status": "experimental",
+      "version": "PCI-2.0-shadow.1",
+      "stamps": [
+        "PCI-2.0-shadow.1"
+      ],
+      "first_applied": null,
+      "purpose": "Average citations in one year to a journal's items of the two preceding years, from citation relations.",
+      "formula": "PCI(Y) = citations in Y to items of Y-2 and Y-1 / those items. PCI-5 uses Y-5 to Y-1.",
+      "unit": "citations per item",
+      "statistical_window": "Citations in year Y; items of the two preceding years.",
+      "eligible_population": "Every corpus journal; articles, reviews, data papers and software papers, with or without a DOI.",
+      "data_requirements": "CITATION-GRAPH GRAPH-0.1 with its publication inventory.",
+      "missing_data_policy": "All eligible items stay in the denominator, so the value is a floor. Items whose citations cannot be observed lower the coverage, and under 75% no value is given.",
+      "self_citation_policy": "Included; also given without them.",
+      "retraction_policy": "Retracted works stay in the denominator. Citations to and from them are not counted.",
+      "coverage_requirements": "No value under 75% observable items or under 10 items; provisional under 90% or under 20 items.",
+      "publication_rules": "Shadow only. Totals are published; values of journals are not.",
+      "known_limitations": [
+        "Not independently reviewed.",
+        "Works without a DOI are rarely seen as cited, so few journals in Thai, Japanese or Korean get a value.",
+        "Some citations of books are attributed to their reviews; journals with most citations from one source are marked provisional.",
+        "Conference papers are not counted, which is still to be decided."
+      ],
+      "spec": "CITATION-INDICATORS-2.0-SPEC.md",
+      "implementation": "src/indicators/",
+      "engine_constant": null,
+      "previous_versions": []
+    },
+    {
       "id": "PNCI",
       "name": "POSI Normalized Citation Indicator",
       "status": "in_force",
@@ -202,6 +233,39 @@
       "previous_versions": []
     },
     {
+      "id": "PNCI",
+      "name": "POSI Normalized Citation Indicator",
+      "status": "experimental",
+      "version": "PNCI-2.0-shadow.1",
+      "stamps": [
+        "PNCI-2.0-shadow.1"
+      ],
+      "first_applied": null,
+      "purpose": "Citation impact normalized by the publication's own subject, year and type.",
+      "formula": "PNCI(J) = mean over items of the sum over subjects of weight x C(i) / E(subject, year, type).",
+      "unit": "ratio; 1.00 is the average of the comparison population",
+      "statistical_window": "Items of Y-4 to Y-1; citations of Y-4 to Y.",
+      "eligible_population": "Every corpus journal; articles, reviews, data papers and software papers, with or without a DOI.",
+      "data_requirements": "CITATION-GRAPH GRAPH-0.1 with its publication inventory. Publication subjects of PSC-CROSSWALK-1.0-shadow.",
+      "missing_data_policy": "All eligible items stay in the denominator, so the value is a floor. Items whose citations cannot be observed lower the coverage, and under 75% no value is given. Items without a subject are left out.",
+      "self_citation_policy": "Included; the share due to them is given.",
+      "retraction_policy": "Retracted works stay in the denominator. Citations to and from them are not counted.",
+      "coverage_requirements": "No value under 75% observable items or under 10 items; provisional under 90% or under 20 items.",
+      "publication_rules": "Shadow only. Totals are published; values of journals are not.",
+      "known_limitations": [
+        "Not independently reviewed.",
+        "Works without a DOI are rarely seen as cited, so few journals in Thai, Japanese or Korean get a value.",
+        "Some citations of books are attributed to their reviews; journals with most citations from one source are marked provisional.",
+        "Conference papers are not counted, which is still to be decided.",
+        "The interval given holds the true mean less often than 95% in small journals.",
+        "Publication subjects have not been checked by a person."
+      ],
+      "spec": "CITATION-INDICATORS-2.0-SPEC.md",
+      "implementation": "src/indicators/",
+      "engine_constant": null,
+      "previous_versions": []
+    },
+    {
       "id": "PCS",
       "name": "POSI Citation Score",
       "status": "in_force",
@@ -231,6 +295,38 @@
         "module": "src/pcs.mjs",
         "export": "PCS_METHODOLOGY_VERSION"
       },
+      "previous_versions": []
+    },
+    {
+      "id": "PCS",
+      "name": "POSI Citation Score",
+      "status": "experimental",
+      "version": "PCS-2.0-shadow.1",
+      "stamps": [
+        "PCS-2.0-shadow.1"
+      ],
+      "first_applied": null,
+      "purpose": "Four-year average of citations per item, with citing and cited works in the same four years. Runs beside PCS-1.0 and does not replace it.",
+      "formula": "PCS(Y) = citations in Y-3 to Y to items of Y-3 to Y / those items.",
+      "unit": "citations per item",
+      "statistical_window": "Items and citations of Y-3 to Y.",
+      "eligible_population": "Every corpus journal; articles, reviews, data papers and software papers, with or without a DOI.",
+      "data_requirements": "CITATION-GRAPH GRAPH-0.1 with its publication inventory.",
+      "missing_data_policy": "All eligible items stay in the denominator, so the value is a floor. Items whose citations cannot be observed lower the coverage, and under 75% no value is given.",
+      "self_citation_policy": "Included; also given without them.",
+      "retraction_policy": "Retracted works stay in the denominator. Citations to and from them are not counted.",
+      "coverage_requirements": "No value under 75% observable items or under 10 items; provisional under 90% or under 20 items.",
+      "publication_rules": "Shadow only. Totals are published; values of journals are not.",
+      "known_limitations": [
+        "Not independently reviewed.",
+        "Works without a DOI are rarely seen as cited, so few journals in Thai, Japanese or Korean get a value.",
+        "Some citations of books are attributed to their reviews; journals with most citations from one source are marked provisional.",
+        "Conference papers are not counted, which is still to be decided.",
+        "Its window differs from PCS-1.0; the two are not comparable."
+      ],
+      "spec": "CITATION-INDICATORS-2.0-SPEC.md",
+      "implementation": "src/indicators/",
+      "engine_constant": null,
       "previous_versions": []
     },
     {

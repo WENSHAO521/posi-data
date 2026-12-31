@@ -10,6 +10,19 @@ whether two PCI values across years were computed the same way." This file
 existing at all is itself new — no top-level CHANGELOG previously existed
 despite PJR-SPEC.md referencing one since v1.0.
 
+## 2026-12-31 — PCI, PCS and PNCI from citation relations as shadow
+
+**No change to any published value.** PCI-1.0, PCS-1.0 and PNCI-1.0 stay in
+force.
+
+### Added
+- `CITATION-INDICATORS-2.0-SPEC.md`: PCI-2.0, PCS-2.0 (another window, beside
+  PCS-1.0) and PNCI-2.0 (subject of the publication), all shadow.1, with
+  reliability states and limits.
+- `audits/next-generation-phase-3c-2026-12/`: the first run, compared with the
+  published values.
+- `governance/methodologies.json`: the three registered as experimental.
+
 ## 2026-12-31 — Publication inventory and citation graph (experimental)
 
 **No change to any published value.** PCI, PCS and PNCI are computed as before.

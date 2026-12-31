@@ -1,0 +1,650 @@
+{
+  "run_sha256": "11cff3242721c59576f2647703f9ed486d6e0fc27079bbd0032a1236207b82c7",
+  "metric_year": 2025,
+  "published_journals": {
+    "total": 158242,
+    "found": 155965,
+    "not_found": 2262
+  },
+  "pci_against_published": {
+    "journals_with_published_pci": 991,
+    "pci": {
+      "journals": 980,
+      "rank_correlation": 0.9916,
+      "median_a": 3.747,
+      "median_b": 3.404,
+      "median_ratio": 0.937,
+      "in_categories": 0,
+      "median_percentile_shift": null,
+      "p90_percentile_shift": null,
+      "same_quarter": null
+    },
+    "pci_items": {
+      "journals": 992,
+      "rank_correlation": 0.9961,
+      "median_a": 793.5,
+      "median_b": 771.5,
+      "median_ratio": 1,
+      "in_categories": 0,
+      "median_percentile_shift": null,
+      "p90_percentile_shift": null,
+      "same_quarter": null
+    },
+    "pci_every_scholarly_citation": {
+      "journals": 991,
+      "rank_correlation": 0.998,
+      "median_a": 3.747,
+      "median_b": 3.784,
+      "median_ratio": 1.013,
+      "in_categories": 0,
+      "median_percentile_shift": null,
+      "p90_percentile_shift": null,
+      "same_quarter": null
+    },
+    "pci_5yr_not_capped": {
+      "journals": 638,
+      "rank_correlation": 0.9884,
+      "median_a": 3.589,
+      "median_b": 3.344,
+      "median_ratio": 0.9269,
+      "in_categories": 0,
+      "median_percentile_shift": null,
+      "p90_percentile_shift": null,
+      "same_quarter": null
+    }
+  },
+  "pcs_against_published": {
+    "items": {
+      "journals": 47690,
+      "rank_correlation": 0.9664,
+      "median_a": 109,
+      "median_b": 109,
+      "median_ratio": 0.9941,
+      "in_categories": 47690,
+      "median_percentile_shift": 1.033,
+      "p90_percentile_shift": 7.229,
+      "same_quarter": 0.8946
+    },
+    "published_window_every_scholarly_citation": {
+      "journals": 47690,
+      "rank_correlation": 0.956,
+      "median_a": 0.6552,
+      "median_b": 1.077,
+      "median_ratio": 1.284,
+      "in_categories": 47690,
+      "median_percentile_shift": 2.857,
+      "p90_percentile_shift": 14.54,
+      "same_quarter": 0.8029
+    },
+    "published_window_every_scholarly_citation_median_ratio_by_language": {
+      "id": 3.176,
+      "pt": 1.402,
+      "es": 1.392,
+      "ru": 1.244,
+      "en": 1.239,
+      "pl": 1.23,
+      "de": 1.225,
+      "fr": 1.163,
+      "tr": 1.152
+    },
+    "published_window": {
+      "journals": 47690,
+      "rank_correlation": 0.9475,
+      "median_a": 0.6552,
+      "median_b": 0.9315,
+      "median_ratio": 1.1,
+      "in_categories": 47690,
+      "median_percentile_shift": 3.016,
+      "p90_percentile_shift": 16.45,
+      "same_quarter": 0.7861
+    },
+    "pcs_2": {
+      "journals": 44790,
+      "rank_correlation": 0.9301,
+      "median_a": 0.6873,
+      "median_b": 0.7538,
+      "median_ratio": 0.7889,
+      "in_categories": 44790,
+      "median_percentile_shift": 4.057,
+      "p90_percentile_shift": 19.45,
+      "same_quarter": 0.7442
+    }
+  },
+  "pnci_against_published": {
+    "step_1_published_method_on_the_graph": {
+      "journals": 47690,
+      "rank_correlation": 0.9574,
+      "median_a": 0.2365,
+      "median_b": 0.294,
+      "median_ratio": 1.119,
+      "in_categories": 47690,
+      "median_percentile_shift": 2.822,
+      "p90_percentile_shift": 14.71,
+      "same_quarter": 0.807
+    },
+    "step_2_and_new_window": {
+      "journals": 47680,
+      "rank_correlation": 0.9102,
+      "median_a": 0.2365,
+      "median_b": 0.3256,
+      "median_ratio": 1.161,
+      "in_categories": 47680,
+      "median_percentile_shift": 4.827,
+      "p90_percentile_shift": 22.27,
+      "same_quarter": 0.7144
+    },
+    "step_3_and_subjects_of_publications": {
+      "journals": 42540,
+      "rank_correlation": 0.8867,
+      "median_a": 0.251,
+      "median_b": 0.3675,
+      "median_ratio": 1.292,
+      "in_categories": 42540,
+      "median_percentile_shift": 5.959,
+      "p90_percentile_shift": 24.02,
+      "same_quarter": 0.6815
+    }
+  },
+  "groups": {
+    "groups": {
+      "n": 583,
+      "not_usable": 235,
+      "smallest_usable": 50.29,
+      "largest_relative_error": 0.632,
+      "relative_error_over_10_percent": 97
+    },
+    "items_in_groups_over_10_percent": 19488,
+    "expected_articles_by_year": [
+      {
+        "y": 2021,
+        "lowest": 1.183,
+        "median": 10.976,
+        "highest": 26.03
+      },
+      {
+        "y": 2022,
+        "lowest": 0.85,
+        "median": 7.659,
+        "highest": 19.532
+      },
+      {
+        "y": 2023,
+        "lowest": 0.581,
+        "median": 5.09,
+        "highest": 14.203
+      },
+      {
+        "y": 2024,
+        "lowest": 0.309,
+        "median": 2.601,
+        "highest": 7.803
+      }
+    ],
+    "mean_of_all_items_in_population": 1
+  },
+  "hidden_citations": {
+    "0.1": {
+      "journals": 48660,
+      "median_percentile_fall": 2.382,
+      "p90_percentile_fall": 3.65
+    },
+    "0.25": {
+      "journals": 48660,
+      "median_percentile_fall": 6.452,
+      "p90_percentile_fall": 9.562
+    },
+    "0.5": {
+      "journals": 48660,
+      "median_percentile_fall": 15.12,
+      "p90_percentile_fall": 22.33
+    }
+  },
+  "interval_check": {
+    "journals": 300,
+    "share_of_intervals_holding_the_mean": {
+      "20": {
+        "draws": 3000,
+        "log": 0.7967,
+        "plain": 0.7707,
+        "bootstrap": 0.7733
+      },
+      "50": {
+        "draws": 3000,
+        "log": 0.8563,
+        "plain": 0.83,
+        "bootstrap": 0.8343
+      },
+      "200": {
+        "draws": 3000,
+        "log": 0.8923,
+        "plain": 0.8847,
+        "bootstrap": 0.8803
+      }
+    }
+  },
+  "pnci_self_citations": [
+    {
+      "place_in_category": "top 5%",
+      "journals": 2520,
+      "median_self_share": 0.054,
+      "over_half": 23,
+      "over_half_in_social_sciences_and_humanities": 21
+    },
+    {
+      "place_in_category": "next 20%",
+      "journals": 10009,
+      "median_self_share": 0.052,
+      "over_half": 126,
+      "over_half_in_social_sciences_and_humanities": 115
+    },
+    {
+      "place_in_category": "others",
+      "journals": 37537,
+      "median_self_share": 0.02,
+      "over_half": 906,
+      "over_half_in_social_sciences_and_humanities": 496
+    }
+  ],
+  "items_far_from_published": {
+    "journals": 47820,
+    "under_half": 353,
+    "under_half_with_a_value": 140,
+    "over_twice": 893,
+    "over_twice_standard": 494
+  },
+  "who_gets_a_value": {
+    "by_language": [
+      {
+        "lang": "en",
+        "journals": 81679,
+        "pci": 0.737,
+        "pcs": 0.83,
+        "pnci": 0.794,
+        "median_pnci": 0.31
+      },
+      {
+        "lang": "id",
+        "journals": 9724,
+        "pci": 0.806,
+        "pcs": 0.881,
+        "pnci": 0.864,
+        "median_pnci": 0.217
+      },
+      {
+        "lang": "es",
+        "journals": 6535,
+        "pci": 0.678,
+        "pcs": 0.746,
+        "pnci": 0.713,
+        "median_pnci": 0.174
+      },
+      {
+        "lang": "pt",
+        "journals": 4714,
+        "pci": 0.653,
+        "pcs": 0.724,
+        "pnci": 0.696,
+        "median_pnci": 0.095
+      },
+      {
+        "lang": "unknown",
+        "journals": 3765,
+        "pci": 0.193,
+        "pcs": 0.525,
+        "pnci": 0.224,
+        "median_pnci": 0
+      },
+      {
+        "lang": "fr",
+        "journals": 1964,
+        "pci": 0.809,
+        "pcs": 0.888,
+        "pnci": 0.856,
+        "median_pnci": 0.1
+      },
+      {
+        "lang": "tr",
+        "journals": 1618,
+        "pci": 0.827,
+        "pcs": 0.92,
+        "pnci": 0.845,
+        "median_pnci": 0.443
+      },
+      {
+        "lang": "de",
+        "journals": 1419,
+        "pci": 0.815,
+        "pcs": 0.901,
+        "pnci": 0.872,
+        "median_pnci": 0.054
+      },
+      {
+        "lang": "ru",
+        "journals": 1179,
+        "pci": 0.722,
+        "pcs": 0.86,
+        "pnci": 0.825,
+        "median_pnci": 0.064
+      },
+      {
+        "lang": "ar",
+        "journals": 1069,
+        "pci": 0.72,
+        "pcs": 0.831,
+        "pnci": 0.773,
+        "median_pnci": 0.012
+      },
+      {
+        "lang": "th",
+        "journals": 912,
+        "pci": 0.069,
+        "pcs": 0.067,
+        "pnci": 0.056,
+        "median_pnci": 0.005
+      },
+      {
+        "lang": "pl",
+        "journals": 666,
+        "pci": 0.863,
+        "pcs": 0.908,
+        "pnci": 0.878,
+        "median_pnci": 0.168
+      },
+      {
+        "lang": "uk",
+        "journals": 664,
+        "pci": 0.837,
+        "pcs": 0.881,
+        "pnci": 0.845,
+        "median_pnci": 0.145
+      },
+      {
+        "lang": "it",
+        "journals": 422,
+        "pci": 0.709,
+        "pcs": 0.796,
+        "pnci": 0.744,
+        "median_pnci": 0.045
+      },
+      {
+        "lang": "zh",
+        "journals": 345,
+        "pci": 0.545,
+        "pcs": 0.797,
+        "pnci": 0.588,
+        "median_pnci": 0.035
+      },
+      {
+        "lang": "hu",
+        "journals": 320,
+        "pci": 0.775,
+        "pcs": 0.838,
+        "pnci": 0.816,
+        "median_pnci": 0.092
+      },
+      {
+        "lang": "fa",
+        "journals": 238,
+        "pci": 0.445,
+        "pcs": 0.824,
+        "pnci": 0.466,
+        "median_pnci": 0
+      }
+    ],
+    "core_collection_with_a_value": {
+      "operator": {
+        "journals": 14,
+        "in_the_graph": 13,
+        "with_items": 9,
+        "pci": 0,
+        "pcs": 5,
+        "pnci": 0
+      },
+      "partner": {
+        "journals": 3,
+        "in_the_graph": 3,
+        "with_items": 3,
+        "pci": 2,
+        "pcs": 3,
+        "pnci": 2
+      },
+      "other": {
+        "journals": 15,
+        "in_the_graph": 15,
+        "with_items": 15,
+        "pci": 0,
+        "pcs": 10,
+        "pnci": 0
+      }
+    },
+    "ranked_in_the_published_edition": 50957,
+    "both": 48549,
+    "published_only": 2408,
+    "new_only": 19177
+  },
+  "pnci_subject_assignment": {
+    "journal": {
+      "journals": 50100,
+      "rank_correlation": 0.9664,
+      "median_a": 0.2885,
+      "median_b": 0.2984,
+      "median_ratio": 1.068,
+      "in_categories": 50070,
+      "median_percentile_shift": 1.665,
+      "p90_percentile_shift": 6.09,
+      "same_quarter": 0.9031
+    },
+    "primary": {
+      "journals": 50100,
+      "rank_correlation": 0.9997,
+      "median_a": 0.2885,
+      "median_b": 0.2884,
+      "median_ratio": 1,
+      "in_categories": 50070,
+      "median_percentile_shift": 0.1359,
+      "p90_percentile_shift": 0.8377,
+      "same_quarter": 0.9881
+    },
+    "discipline": {
+      "journals": 50100,
+      "rank_correlation": 0.9855,
+      "median_a": 0.2885,
+      "median_b": 0.3181,
+      "median_ratio": 1.046,
+      "in_categories": 50070,
+      "median_percentile_shift": 1.421,
+      "p90_percentile_shift": 6.746,
+      "same_quarter": 0.8966
+    },
+    "subfield": {
+      "journals": 50100,
+      "rank_correlation": 0.9788,
+      "median_a": 0.2885,
+      "median_b": 0.3301,
+      "median_ratio": 1.085,
+      "in_categories": 50070,
+      "median_percentile_shift": 2.332,
+      "p90_percentile_shift": 9.163,
+      "same_quarter": 0.8603
+    }
+  },
+  "counting_rules": {
+    "every_scholarly_citation": {
+      "journals": 53720,
+      "rank_correlation": 0.9936,
+      "median_a": 0.5015,
+      "median_b": 0.58,
+      "median_ratio": 1.096,
+      "in_categories": 53680,
+      "median_percentile_shift": 1.211,
+      "p90_percentile_shift": 4.106,
+      "same_quarter": 0.9294
+    },
+    "every_scholarly_citation_ratio_by_field": {
+      "P1.02": 1.444,
+      "P2.02": 1.333,
+      "P6.04": 1.292,
+      "P6.03": 1.287,
+      "P5.06": 1.256,
+      "P6.01": 1.244,
+      "P5.08": 1.218,
+      "P6.02": 1.213,
+      "P5.04": 1.211,
+      "P5.05": 1.208,
+      "P5.02": 1.201,
+      "P5.03": 1.173,
+      "P5.01": 1.166,
+      "P1.06": 1.159,
+      "P5.07": 1.156,
+      "P2.07": 1.127,
+      "P1.01": 1.126,
+      "P3.03": 1.123,
+      "P3.01": 1.121,
+      "P4.01": 1.119,
+      "P2.01": 1.107,
+      "P2.03": 1.101,
+      "P1.05": 1.096,
+      "P3.02": 1.095,
+      "P4.02": 1.085,
+      "P4.03": 1.083,
+      "P2.11": 1.083,
+      "P1.03": 1.079,
+      "P2.05": 1.052,
+      "P1.04": 1.05
+    },
+    "without_self_citations": {
+      "journals": 53720,
+      "rank_correlation": 0.9925,
+      "median_a": 0.5015,
+      "median_b": 0.4545,
+      "median_ratio": 0.9687,
+      "in_categories": 53680,
+      "median_percentile_shift": 1.33,
+      "p90_percentile_shift": 3.708,
+      "same_quarter": 0.9246
+    },
+    "self_citation_rate": {
+      "median": 0.05286,
+      "p90": 0.2222,
+      "over_half": 627,
+      "journals": 38110
+    },
+    "conference_papers": {
+      "journals_with_any": 1378,
+      "value_only_with_them": 648,
+      "standard_journals": {
+        "journals": 427,
+        "rank_correlation": 0.9965,
+        "median_a": 1.364,
+        "median_b": 1.262,
+        "median_ratio": 0.9965,
+        "in_categories": 0,
+        "median_percentile_shift": null,
+        "p90_percentile_shift": null,
+        "same_quarter": null
+      }
+    },
+    "retracted": {
+      "items": 36930,
+      "citations_not_counted": 178700,
+      "journals": 3215
+    },
+    "duplicates_left_out": {
+      "items": 157700,
+      "citations": 48580
+    }
+  },
+  "stability": {
+    "pci_year_before": {
+      "journals": 40810,
+      "rank_correlation": 0.9186,
+      "median_a": 0.3839,
+      "median_b": 0.3391,
+      "median_ratio": 0.9857,
+      "in_categories": 40780,
+      "median_percentile_shift": 5.538,
+      "p90_percentile_shift": 22.37,
+      "same_quarter": 0.6996
+    },
+    "pcs_year_before": {
+      "journals": 50270,
+      "rank_correlation": 0.9518,
+      "median_a": 0.5706,
+      "median_b": 0.5567,
+      "median_ratio": 1.003,
+      "in_categories": 50230,
+      "median_percentile_shift": 4.109,
+      "p90_percentile_shift": 15.65,
+      "same_quarter": 0.7706
+    },
+    "pnci_without_most_cited_item": [
+      {
+        "items": "10-19",
+        "journals": 3383,
+        "median_fall": 0.429,
+        "p90_fall": 1,
+        "median_percentile_shift": 4.3,
+        "p90_percentile_shift": 18.6
+      },
+      {
+        "items": "20-49",
+        "journals": 12496,
+        "median_fall": 0.258,
+        "p90_fall": 0.654,
+        "median_percentile_shift": 1.9,
+        "p90_percentile_shift": 8.2
+      },
+      {
+        "items": "50-199",
+        "journals": 27268,
+        "median_fall": 0.126,
+        "p90_fall": 0.357,
+        "median_percentile_shift": 1.9,
+        "p90_percentile_shift": 4.5
+      },
+      {
+        "items": "200-999",
+        "journals": 11027,
+        "median_fall": 0.048,
+        "p90_fall": 0.164,
+        "median_percentile_shift": 1.5,
+        "p90_percentile_shift": 5
+      },
+      {
+        "items": "1000+",
+        "journals": 2039,
+        "median_fall": 0.014,
+        "p90_fall": 0.06,
+        "median_percentile_shift": 1.1,
+        "p90_percentile_shift": 4.6
+      }
+    ],
+    "pnci_interval_width": [
+      {
+        "items": "10-19",
+        "journals": 7020,
+        "median_upper_over_lower": 8.67
+      },
+      {
+        "items": "20-49",
+        "journals": 20885,
+        "median_upper_over_lower": 4.49
+      },
+      {
+        "items": "50-199",
+        "journals": 41745,
+        "median_upper_over_lower": 2.41
+      },
+      {
+        "items": "200-999",
+        "journals": 16171,
+        "median_upper_over_lower": 1.5
+      },
+      {
+        "items": "1000+",
+        "journals": 3017,
+        "median_upper_over_lower": 1.17
+      }
+    ]
+  }
+}

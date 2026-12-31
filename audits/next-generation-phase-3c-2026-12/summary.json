@@ -1,0 +1,158 @@
+{
+  "shadow": true,
+  "metric_year": 2025,
+  "versions": {
+    "pci": "PCI-2.0-shadow.1",
+    "pci_5yr": "PCI-2.0-shadow.1",
+    "pcs": "PCS-2.0-shadow.1",
+    "pnci": "PNCI-2.0-shadow.1"
+  },
+  "windows": {
+    "pci": {
+      "items": [
+        2023,
+        2024
+      ],
+      "citing": [
+        2025,
+        2025
+      ]
+    },
+    "pci_5yr": {
+      "items": [
+        2020,
+        2024
+      ],
+      "citing": [
+        2025,
+        2025
+      ]
+    },
+    "pcs": {
+      "items": [
+        2022,
+        2025
+      ],
+      "citing": [
+        2022,
+        2025
+      ]
+    },
+    "pnci": {
+      "items": [
+        2021,
+        2024
+      ],
+      "citing": [
+        2021,
+        2025
+      ]
+    }
+  },
+  "graph": {
+    "graph_version": "GRAPH-0.1",
+    "openalex_snapshot": "2026-10-14",
+    "opencitations": "10.6084/m9.figshare.24356626.v8"
+  },
+  "journals": 175540,
+  "states": {
+    "pci": {
+      "STANDARD": 70190,
+      "NOT_APPLICABLE": 69614,
+      "INSUFFICIENT_DATA": 20647,
+      "PROVISIONAL": 15089
+    },
+    "pci_5yr": {
+      "STANDARD": 82158,
+      "NOT_APPLICABLE": 51507,
+      "INSUFFICIENT_DATA": 28212,
+      "PROVISIONAL": 13663
+    },
+    "pcs": {
+      "STANDARD": 84085,
+      "NOT_APPLICABLE": 56717,
+      "INSUFFICIENT_DATA": 21981,
+      "PROVISIONAL": 12757
+    },
+    "pnci": {
+      "STANDARD": 77707,
+      "NOT_APPLICABLE": 56825,
+      "PROVISIONAL": 15701,
+      "INSUFFICIENT_DATA": 25307
+    }
+  },
+  "reasons": {
+    "pci": {
+      "no_eligible_items": 69422,
+      "citations_not_observable": 9088,
+      "few_items": 25166,
+      "inventory_incomplete": 1964,
+      "citations_from_one_source": 105,
+      "mostly_other_paper_types": 192,
+      "citations_partly_observable": 998,
+      "unresolved_items": 965
+    },
+    "pci_5yr": {
+      "no_eligible_items": 51232,
+      "citations_not_observable": 18147,
+      "few_items": 22819,
+      "inventory_incomplete": 2295,
+      "citations_partly_observable": 3350,
+      "citations_from_one_source": 225,
+      "mostly_other_paper_types": 275,
+      "unresolved_items": 1697
+    },
+    "pcs": {
+      "no_eligible_items": 56444,
+      "citations_not_observable": 11433,
+      "citations_from_one_source": 861,
+      "few_items": 19911,
+      "inventory_incomplete": 2217,
+      "mostly_other_paper_types": 273,
+      "citations_partly_observable": 1556,
+      "unresolved_items": 1516
+    },
+    "pnci": {
+      "no_eligible_items": 56575,
+      "items_without_subject": 2003,
+      "citations_not_observable": 14584,
+      "few_items": 22853,
+      "citations_from_one_source": 1499,
+      "citations_partly_observable": 2260,
+      "no_comparison_group": 65,
+      "inventory_incomplete": 2190,
+      "mostly_other_paper_types": 250,
+      "unresolved_items": 1331
+    }
+  },
+  "items": {
+    "pci": {
+      "journals": 106637,
+      "items": 11797845,
+      "citations": 26680517,
+      "self": 1927266,
+      "retracted": 20934
+    },
+    "pci_5yr": {
+      "journals": 136833,
+      "items": 28183453,
+      "citations": 64850642,
+      "self": 3733600,
+      "retracted": 47927
+    },
+    "pcs": {
+      "journals": 119886,
+      "items": 24053588,
+      "citations": 86488064,
+      "self": 7078337,
+      "retracted": 36925
+    },
+    "pnci": {
+      "journals": 127291,
+      "items": 22703699,
+      "citations": 135411790,
+      "normalized": 22509328
+    }
+  },
+  "indicators_sha256": "11cff3242721c59576f2647703f9ed486d6e0fc27079bbd0032a1236207b82c7"
+}

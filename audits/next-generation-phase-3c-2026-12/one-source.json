@@ -1,0 +1,47 @@
+{
+  "share_of_citations_only_in_openalex": {
+    "0-0.3": {
+      "doi_in_list": 56,
+      "no_list": 8,
+      "article_title_in_list": 4,
+      "text_in_list": 2,
+      "confirmed": 62,
+      "not_confirmed": 0
+    },
+    "0.3-0.5": {
+      "article_title_in_list": 12,
+      "doi_in_list": 30,
+      "no_list": 23,
+      "text_in_list": 3,
+      "not_in_list": 2,
+      "confirmed": 45,
+      "not_confirmed": 2
+    },
+    "0.5-0.7": {
+      "doi_in_list": 30,
+      "no_list": 34,
+      "article_title_in_list": 6,
+      "confirmed": 36,
+      "not_confirmed": 0
+    },
+    "0.7-0.8": {
+      "article_title_in_list": 7,
+      "no_list": 46,
+      "doi_in_list": 16,
+      "text_in_list": 1,
+      "confirmed": 24,
+      "not_confirmed": 0
+    },
+    "0.8-1": {
+      "no_list": 34,
+      "not_in_list": 2,
+      "article_title_in_list": 13,
+      "this_title_by_another_author": 2,
+      "doi_in_list": 12,
+      "a_book_of_this_title": 5,
+      "text_in_list": 2,
+      "confirmed": 27,
+      "not_confirmed": 9
+    }
+  }
+}
