@@ -58,6 +58,7 @@ and kept only as archive.
 | [CITATION-INDICATORS-2.0](./CITATION-INDICATORS-2.0-SPEC.md) | PCI, PCS and PNCI from citation relations: experimental, read by no published metric |
 | [CITATION-INTEGRITY-1.0](./CITATION-INTEGRITY-1.0-SPEC.md) | Signals of unusual citation, for review by a person: experimental, read by no published metric |
 | [GLOBAL-BENCHMARK-1.0](./GLOBAL-BENCHMARK-1.0-SPEC.md) | The population a journal is compared with, reasons for exclusion, annual snapshots: experimental, read by no published ranking |
+| [CITATION-RANK-2.0](./CITATION-RANK-2.0-SPEC.md) | Rank, quartile and zone on the global benchmark, with positions and percentile ranges: experimental, not published |
 | [GLOBAL-INDEX-1.0](./GLOBAL-INDEX-1.0-SPEC.md) | The global journal index cycle |
 | [POSI-R-1.0](./POSI-R-1.0-SPEC.md) | Platform releases |
 | [PCS-Q-1.0](./PCS-Q-1.0-SPEC.md), [POSI-ZONES-1.0](./POSI-ZONES-1.0-SPEC.md), [EARLY-STAGE-RATING](./EARLY-STAGE-RATING-SPEC.md) | Superseded, kept for the record |
