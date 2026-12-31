@@ -1,0 +1,367 @@
+{
+  "registry_version": "GOVERNANCE-1.0",
+  "methods": [
+    {
+      "id": "PQF",
+      "name": "POSI Quality Framework",
+      "status": "in_force",
+      "version": "PQF-1.0",
+      "stamps": [
+        "PQF v1.0"
+      ],
+      "first_applied": "2026-08-11",
+      "purpose": "Decides whether a journal can enter, or remain in, the Core Collection. Not a ranking and not a measure of impact.",
+      "formula": "JTF (25) + MQF (25) + EGF (20) + TDF (15) + CVF (10) + RIF (5); each factor adds fixed points for the criteria met. Status: 70 or more Eligible, 50 to 69.99 Review Required, 40 to 49.99 Insufficient Evidence, below 40 Not Eligible.",
+      "unit": "points, 0 to 100",
+      "statistical_window": "The journal's website and registry records on the evaluation date.",
+      "eligible_population": "Journals that applied for the Core Collection.",
+      "data_requirements": "Journal website, one Crossref work, sitemap, robots.txt, DOI resolution, OpenAlex and OpenCitations.",
+      "missing_data_policy": "No score is issued until every source has answered. A page or record that does not exist counts as not met.",
+      "self_citation_policy": "Not applicable: uses no citation counts.",
+      "retraction_policy": "Not applicable: scores whether a corrections policy is published, not retracted works.",
+      "coverage_requirements": "Every source must answer.",
+      "publication_rules": "At the yearly review a score of 70 or more that has not fallen by over 10 points is published automatically; any other needs an editorial decision.",
+      "known_limitations": [
+        "The page evidence behind a score is not stored, so a published score cannot be recomputed from this repository.",
+        "Criteria are matched by English and Chinese keywords only.",
+        "One Crossref sample decides up to 22 points and OpenAlex listing 8, so the score is not independent of the DOI registry."
+      ],
+      "spec": "POSI-EVAL-1.0-SPEC.md § 2",
+      "implementation": "src/core-pqf.mjs",
+      "engine_constant": {
+        "module": "src/pqf.mjs",
+        "export": "PQF_METHODOLOGY_VERSION"
+      },
+      "previous_versions": []
+    },
+    {
+      "id": "AJR-E",
+      "name": "Early-stage Journal Rating",
+      "status": "in_force",
+      "version": "AJR-E-1.2",
+      "stamps": [
+        "AJR-E-1.2"
+      ],
+      "first_applied": "2026-10-07",
+      "purpose": "Rates the publishing development of a journal 12 to 59 months after its first publication.",
+      "formula": "Sum of seven dimensions: editorial governance 15, research integrity 15, infrastructure 15, publishing stability 15, output quality signals 20, reach and concentration 10, transparency 10. The rating (A+ to D) follows AJR-RATING-1.0.",
+      "unit": "points, 0 to 100, and a rating",
+      "statistical_window": "The rating date; the article sample aims at 30 recent articles.",
+      "eligible_population": "Core Collection journals at the early stage (LIFECYCLE-1.1).",
+      "data_requirements": "Site crawl (evidence/journals) and article sample (evidence/works).",
+      "missing_data_policy": "Unresolved evidence is left out of the score and lowers evidence coverage; it is never counted as not met.",
+      "self_citation_policy": "Not applicable: uses no citation counts.",
+      "retraction_policy": "Not applicable: uses no citation counts.",
+      "coverage_requirements": "Evidence coverage (EC-1.1) of 80% or more for an official rating, 60 to 79.99% provisional, below 60% none; at least 10 sampled articles.",
+      "publication_rules": "Re-rated and published monthly; held back if the number of rated journals falls by over a quarter.",
+      "known_limitations": [
+        "The stage depends on months since first publication only.",
+        "No citation-integrity check exists for early-stage journals."
+      ],
+      "spec": "AJR-E-1.1-SPEC.md",
+      "implementation": "src/ajr-early-stage.mjs",
+      "engine_constant": {
+        "module": "src/ajr-early-stage.mjs",
+        "export": "AJR_E_METHODOLOGY_VERSION"
+      },
+      "previous_versions": [
+        "AJR-E-1.0",
+        "AJR-E-1.1"
+      ]
+    },
+    {
+      "id": "AJR-M",
+      "name": "Mature Journal Rating",
+      "status": "in_force",
+      "version": "AJR-M-1.2",
+      "stamps": [
+        "AJR-M-1.2"
+      ],
+      "first_applied": null,
+      "purpose": "Rates the publishing performance of a journal 60 months or more after its first publication.",
+      "formula": "Sum of six dimensions: citation performance 35 (PCI 15, PCI-5 10, PNCI 10, each as a percentile within the subject category), output and stability 20, governance and integrity 15, infrastructure 10, reach and concentration 10, transparency 10.",
+      "unit": "points, 0 to 100, and a rating",
+      "statistical_window": "The rating date; output over the last five complete years.",
+      "eligible_population": "Core Collection journals at the mature stage; none before December 2029.",
+      "data_requirements": "AJR-E's evidence, yearly output (evidence/output), the Citation Ranking edition and the PCI records.",
+      "missing_data_policy": "A citation indicator that cannot be computed is left out and the maximum shrinks; it does not score 0.",
+      "self_citation_policy": "Included in the citation indicators. A citation-integrity finding confirmed by review withholds the rating; it never deducts points.",
+      "retraction_policy": "Follows the citation indicators it reads.",
+      "coverage_requirements": "Evidence coverage as for AJR-E; at least 20 peers for a citation percentile.",
+      "publication_rules": "Rated monthly with AJR-E. No rating has been published yet.",
+      "known_limitations": [
+        "PCI, PCI-5 and PNCI carry nearly the same signal, so citation impact is counted three times.",
+        "Never applied to a Core Collection journal."
+      ],
+      "spec": "AJR-M-1.0-SPEC.md",
+      "implementation": "src/ajr-mature.mjs",
+      "engine_constant": {
+        "module": "src/ajr-mature.mjs",
+        "export": "AJR_M_METHODOLOGY_VERSION"
+      },
+      "previous_versions": [
+        "AJR-M-1.0",
+        "AJR-M-1.1"
+      ]
+    },
+    {
+      "id": "PCI",
+      "name": "POSI Citation Impact",
+      "status": "in_force",
+      "version": "PCI-1.0",
+      "stamps": [
+        "PCI-1.0"
+      ],
+      "first_applied": "2026-08",
+      "purpose": "Average citations in one year to a journal's items of the two preceding years.",
+      "formula": "PCI(Y) = citations received in Y by citable items published in Y-1 and Y-2 / citable items published in Y-1 and Y-2. PCI-5 uses Y-1 to Y-5.",
+      "unit": "citations per item",
+      "statistical_window": "Citations in year Y; items of the two preceding years.",
+      "eligible_population": "Core Collection and curated benchmark journals.",
+      "data_requirements": "OpenAlex works and yearly citation counts.",
+      "missing_data_policy": "A journal without citable items in the window has no PCI. A missing value is not shown as 0.",
+      "self_citation_policy": "Included. No version without self-citations is computed yet.",
+      "retraction_policy": "The specification excludes citations to and from retracted works; the implementation does not apply this yet.",
+      "coverage_requirements": "None stated.",
+      "publication_rules": "Published as a descriptive indicator; never compared across fields.",
+      "known_limitations": [
+        "Based on OpenAlex alone.",
+        "The 2026 records carry metric year 2026 for a 2023 to 2024 window; by the formula it is 2025."
+      ],
+      "spec": "PJR-SPEC.md § 5-7",
+      "implementation": "src/pci.mjs",
+      "engine_constant": {
+        "module": "src/pci.mjs",
+        "export": "PCI_METHODOLOGY_VERSION"
+      },
+      "previous_versions": []
+    },
+    {
+      "id": "PNCI",
+      "name": "POSI Normalized Citation Indicator",
+      "status": "in_force",
+      "version": "PNCI-1.0",
+      "stamps": [
+        "PNCI-1.0"
+      ],
+      "first_applied": "2026-09-28",
+      "purpose": "Citation impact normalized by field, publication year and document type. The only ranking metric.",
+      "formula": "PNCI(j) = (1/n) x sum of C(i) / E(field, year, type), E being the mean citation count of the comparison group.",
+      "unit": "ratio; 1.00 is the average of the comparison group",
+      "statistical_window": "Items of the four complete years before the metric year; citations up to the harvest date.",
+      "eligible_population": "Indexed journals with a rank-eligible subject category.",
+      "data_requirements": "Crossref citation totals per item; DataCite where a journal registers there.",
+      "missing_data_policy": "Items that could not be fetched are left out. An absent count is read as 0, as in PCS-1.0; no item in the 2026 edition lacked one.",
+      "self_citation_policy": "Included: Crossref totals do not say who cites.",
+      "retraction_policy": "No retraction filter is applied: retracted works stay in the denominator, and citations to and from them are counted, because Crossref gives citation totals only.",
+      "coverage_requirements": "90% of the journal's items fetched.",
+      "publication_rules": "Computed once a year with the Citation Ranking.",
+      "known_limitations": [
+        "The per-item citation counts of the 2026 edition were not kept, so it cannot be reproduced exactly.",
+        "The field is the journal's, not the article's.",
+        "Journals registered mainly outside Crossref are under-covered.",
+        "No confidence interval is published."
+      ],
+      "spec": "PNCI-1.0-SPEC.md",
+      "implementation": "src/pnci.mjs",
+      "engine_constant": {
+        "module": "src/pnci.mjs",
+        "export": "PNCI_MODEL_VERSION"
+      },
+      "previous_versions": []
+    },
+    {
+      "id": "PCS",
+      "name": "POSI Citation Score",
+      "status": "in_force",
+      "version": "PCS-1.0",
+      "stamps": [
+        "PCS-1.0"
+      ],
+      "first_applied": "2026-08",
+      "purpose": "Supplementary four-year average of citations per item. Decides no rank, quartile or zone.",
+      "formula": "PCS = sum of citation counts of eligible items / eligible items.",
+      "unit": "citations per item",
+      "statistical_window": "Items of the four complete years before the metric year; citations up to the harvest date.",
+      "eligible_population": "Every indexed journal with eligible items.",
+      "data_requirements": "Crossref citation totals per item; DataCite where a journal registers there.",
+      "missing_data_policy": "Items that could not be fetched are left out of both sides. An absent count is read as 0.",
+      "self_citation_policy": "Included: Crossref totals do not say who cites.",
+      "retraction_policy": "No retraction filter is applied: retracted works stay in the denominator, and citations to and from them are counted, because Crossref gives citation totals only.",
+      "coverage_requirements": "The share of items fetched is published with the value.",
+      "publication_rules": "Computed once a year; shown with its supplementary-indicator notice.",
+      "known_limitations": [
+        "Counts only citations Crossref knows.",
+        "Values read from DataCite are not directly comparable with values read from Crossref."
+      ],
+      "spec": "PCS-1.0-SPEC.md",
+      "implementation": "src/pcs.mjs",
+      "engine_constant": {
+        "module": "src/pcs.mjs",
+        "export": "PCS_METHODOLOGY_VERSION"
+      },
+      "previous_versions": []
+    },
+    {
+      "id": "CITATION-RANK",
+      "name": "Citation Ranking and Citation Quartile",
+      "status": "in_force",
+      "version": "CITATION-RANK-1.0",
+      "stamps": [
+        "CITATION-RANK-1.0"
+      ],
+      "first_applied": "2026-09-28",
+      "purpose": "Places a journal among the journals of its subject category.",
+      "formula": "Percentile = 100 x (N - mid-rank + 0.5) / N on PNCI, descending. Q1 75 or more, Q2 50 or more, Q3 25 or more, Q4 below 25.",
+      "unit": "rank, percentile 0 to 100, quartile",
+      "statistical_window": "As PNCI.",
+      "eligible_population": "Journals with PNCI in one primary subject category.",
+      "data_requirements": "PNCI and a subject category of high or verified confidence.",
+      "missing_data_policy": "A journal without PNCI or a rank-eligible category is not ranked, and the reason is published.",
+      "self_citation_policy": "As PNCI.",
+      "retraction_policy": "As PNCI.",
+      "coverage_requirements": "90% of items fetched; 20 items over 2 years official, 10 to 19 provisional; at least 20 journals in the category.",
+      "publication_rules": "One edition a year. A published edition is never recomputed in place.",
+      "known_limitations": [
+        "Inherits the coverage limits of PNCI.",
+        "Depends on the subject classification, whose categories are not yet stable."
+      ],
+      "spec": "POSI-EVAL-1.0-SPEC.md § 5-10",
+      "implementation": "src/citation-ranking.mjs",
+      "engine_constant": {
+        "module": "src/evaluation.mjs",
+        "export": "CITATION_RANK_VERSION"
+      },
+      "previous_versions": []
+    },
+    {
+      "id": "POSI-ZONES",
+      "name": "POSI Zones",
+      "status": "in_force",
+      "version": "POSI-ZONES-2.0",
+      "stamps": [
+        "POSI-ZONES-2.0"
+      ],
+      "first_applied": "2026-09-28",
+      "purpose": "A selective grouping of the Citation Ranking.",
+      "formula": "Zone 1 at the 95th percentile or above, Zone 2 at 80, Zone 3 at 50, Zone 4 below 50.",
+      "unit": "zone 1 to 4",
+      "statistical_window": "As the Citation Ranking.",
+      "eligible_population": "Officially ranked journals.",
+      "data_requirements": "The Citation Ranking percentile.",
+      "missing_data_policy": "No percentile, no zone.",
+      "self_citation_policy": "As PNCI.",
+      "retraction_policy": "As PNCI.",
+      "coverage_requirements": "At least 50 journals in the category for an official zone, 30 to 49 provisional.",
+      "publication_rules": "Published with the Citation Ranking edition.",
+      "known_limitations": [
+        "Uses the same percentile as the Citation Quartile, so it is not independent evidence."
+      ],
+      "spec": "POSI-EVAL-1.0-SPEC.md § 8",
+      "implementation": "src/evaluation.mjs",
+      "engine_constant": {
+        "module": "src/evaluation.mjs",
+        "export": "ZONES_VERSION"
+      },
+      "previous_versions": [
+        "POSI-ZONES-1.0"
+      ]
+    },
+    {
+      "id": "PSC",
+      "name": "Subject classification",
+      "status": "in_force",
+      "version": "PSC-CROSSWALK-0.3",
+      "stamps": [
+        "PSC-CROSSWALK-0.3"
+      ],
+      "first_applied": "2026-09-27",
+      "purpose": "Assigns each journal a primary subject category for browsing and ranking.",
+      "formula": "The category with the largest share of the journal's OpenAlex topics. High confidence needs a 35% share, a 1.5x lead and 50 works.",
+      "unit": "category and confidence",
+      "statistical_window": "All of the journal's works in OpenAlex.",
+      "eligible_population": "Every indexed journal.",
+      "data_requirements": "OpenAlex topic counts, or an editor's verification.",
+      "missing_data_policy": "A journal without topics is unclassified and not ranked.",
+      "self_citation_policy": "Not applicable: uses no citation counts.",
+      "retraction_policy": "Not applicable.",
+      "coverage_requirements": "50 works for high confidence.",
+      "publication_rules": "Only high or verified confidence is used for ranking.",
+      "known_limitations": [
+        "9,655 of 62,802 high-confidence journals changed category between September and December 2026.",
+        "Eleven categories, veterinary science among them, hold no journals."
+      ],
+      "spec": "PSC-CROSSWALK.md",
+      "implementation": "src/psc-classify.mjs",
+      "engine_constant": {
+        "module": "src/psc-classify.mjs",
+        "export": "PSC_CROSSWALK_VERSION"
+      },
+      "previous_versions": [
+        "PSC-CROSSWALK-0.1",
+        "PSC-CROSSWALK-0.2"
+      ]
+    },
+    {
+      "id": "PSC",
+      "name": "Subject classification",
+      "status": "experimental",
+      "version": "PSC-CROSSWALK-1.0-shadow",
+      "stamps": [
+        "PSC-CROSSWALK-1.0-shadow"
+      ],
+      "first_applied": null,
+      "purpose": "Assigns subjects to journals and publications, with a discipline and more than one subject where they apply.",
+      "formula": "The category with the largest share of OpenAlex topics, each mapped by its id. High confidence needs a 50% share, a 2x lead and 20 publications.",
+      "unit": "category, discipline, weights and confidence",
+      "statistical_window": "All of the journal's works in OpenAlex.",
+      "eligible_population": "Every indexed journal; publications with OpenAlex topics.",
+      "data_requirements": "OpenAlex topic counts from a dated snapshot, or a person's decision with evidence.",
+      "missing_data_policy": "No topics, or more than 10% of topics missing from the crosswalk: unclassified, with the reason.",
+      "self_citation_policy": "Not applicable: uses no citation counts.",
+      "retraction_policy": "Not applicable.",
+      "coverage_requirements": "20 publications for high confidence.",
+      "publication_rules": "Shadow only. Not published and not used for ranking.",
+      "known_limitations": [
+        "No person has reviewed the topic decisions or the level 3 disciplines.",
+        "Checked against DOAJ's editors, so on open access journals only.",
+        "Not yet run on publications."
+      ],
+      "spec": "PSC-CROSSWALK.md",
+      "implementation": "src/subjects/classify.mjs",
+      "engine_constant": null,
+      "previous_versions": []
+    },
+    {
+      "id": "GLOBAL-INDEX",
+      "name": "Global index population",
+      "status": "in_force",
+      "version": "GLOBAL-INDEX-1.0",
+      "stamps": [
+        "GLOBAL-INDEX-1.0"
+      ],
+      "first_applied": "2026-09-26",
+      "purpose": "Defines the journals POSI indexes, which are the comparison population of the Citation Ranking.",
+      "formula": "Every journal with DOIs registered at Crossref or a source record of type journal in OpenAlex, matched on ISSN.",
+      "unit": "journals",
+      "statistical_window": "The harvest date.",
+      "eligible_population": "All journals with an ISSN in either source.",
+      "data_requirements": "Crossref journal list and OpenAlex sources snapshot.",
+      "missing_data_policy": "A journal in neither source is not indexed.",
+      "self_citation_policy": "Not applicable: uses no citation counts.",
+      "retraction_policy": "Not applicable.",
+      "coverage_requirements": "None stated.",
+      "publication_rules": "Refreshed monthly; the ranking population is fixed with each yearly edition.",
+      "known_limitations": [
+        "Journals known only to other registries are missing."
+      ],
+      "spec": "GLOBAL-INDEX-1.0-SPEC.md",
+      "implementation": "src/global-index.mjs",
+      "engine_constant": {
+        "module": "src/global-index.mjs",
+        "export": "GLOBAL_INDEX_METHODOLOGY_VERSION"
+      },
+      "previous_versions": []
+    }
+  ]
+}

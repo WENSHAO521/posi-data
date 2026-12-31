@@ -1,0 +1,127 @@
+{
+  "registry_version": "GOVERNANCE-1.0",
+  "methods": [
+    {
+      "id": "PQF",
+      "versions": [
+        "PQF-1.0"
+      ],
+      "status": "not_yet_independently_reviewed",
+      "review_id": null,
+      "valid_until": null
+    },
+    {
+      "id": "AJR-E",
+      "versions": [
+        "AJR-E-1.2"
+      ],
+      "status": "not_yet_independently_reviewed",
+      "review_id": null,
+      "valid_until": null
+    },
+    {
+      "id": "AJR-M",
+      "versions": [
+        "AJR-M-1.2"
+      ],
+      "status": "not_yet_independently_reviewed",
+      "review_id": null,
+      "valid_until": null
+    },
+    {
+      "id": "PCI",
+      "versions": [
+        "PCI-1.0"
+      ],
+      "status": "not_yet_independently_reviewed",
+      "review_id": null,
+      "valid_until": null
+    },
+    {
+      "id": "PNCI",
+      "versions": [
+        "PNCI-1.0"
+      ],
+      "status": "not_yet_independently_reviewed",
+      "review_id": null,
+      "valid_until": null
+    },
+    {
+      "id": "PCS",
+      "versions": [
+        "PCS-1.0"
+      ],
+      "status": "not_yet_independently_reviewed",
+      "review_id": null,
+      "valid_until": null
+    },
+    {
+      "id": "CITATION-RANK",
+      "versions": [
+        "CITATION-RANK-1.0"
+      ],
+      "status": "not_yet_independently_reviewed",
+      "review_id": null,
+      "valid_until": null
+    },
+    {
+      "id": "POSI-ZONES",
+      "versions": [
+        "POSI-ZONES-2.0"
+      ],
+      "status": "not_yet_independently_reviewed",
+      "review_id": null,
+      "valid_until": null
+    },
+    {
+      "id": "PSC",
+      "versions": [
+        "PSC-CROSSWALK-0.3"
+      ],
+      "status": "not_yet_independently_reviewed",
+      "review_id": null,
+      "valid_until": null
+    },
+    {
+      "id": "GLOBAL-INDEX",
+      "versions": [
+        "GLOBAL-INDEX-1.0"
+      ],
+      "status": "not_yet_independently_reviewed",
+      "review_id": null,
+      "valid_until": null
+    }
+  ],
+  "related_party_results": [
+    {
+      "id": "pqf",
+      "versions": [
+        "PQF-1.0"
+      ],
+      "status": "not_yet_independently_reviewed",
+      "review_id": null,
+      "valid_until": null
+    },
+    {
+      "id": "ajr",
+      "versions": [
+        "AJR-E-1.2",
+        "AJR-M-1.2"
+      ],
+      "status": "not_yet_independently_reviewed",
+      "review_id": null,
+      "valid_until": null
+    },
+    {
+      "id": "citation_ranking",
+      "versions": [
+        "PNCI-1.0",
+        "CITATION-RANK-1.0",
+        "POSI-ZONES-2.0"
+      ],
+      "status": "not_yet_independently_reviewed",
+      "review_id": null,
+      "valid_until": null
+    }
+  ]
+}

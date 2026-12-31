@@ -1,0 +1,78 @@
+{
+  "core_journals": 32,
+  "ajr_reproduced": 32,
+  "groups": [
+    {
+      "relation": "operator",
+      "journals": 14,
+      "pqf": {
+        "mean": 84.7,
+        "median": 86,
+        "min": 76,
+        "max": 90,
+        "below_70": 0,
+        "factor_means": {
+          "jtf": 24,
+          "mqf": 20.9,
+          "egf": 19.7,
+          "tdf": 7.7,
+          "cvf": 9.4,
+          "rif": 2.9
+        }
+      },
+      "ajr": {
+        "rated": 7,
+        "median": 87.8,
+        "reproduced": 14
+      }
+    },
+    {
+      "relation": "partner",
+      "journals": 3,
+      "pqf": {
+        "mean": 78,
+        "median": 82,
+        "min": 69,
+        "max": 83,
+        "below_70": 1,
+        "factor_means": {
+          "jtf": 18,
+          "mqf": 23,
+          "egf": 18.7,
+          "tdf": 8,
+          "cvf": 8.7,
+          "rif": 1.7
+        }
+      },
+      "ajr": {
+        "rated": 3,
+        "median": 73.31,
+        "reproduced": 3
+      }
+    },
+    {
+      "relation": "none",
+      "journals": 15,
+      "pqf": {
+        "mean": 65.5,
+        "median": 68,
+        "min": 52,
+        "max": 78,
+        "below_70": 8,
+        "factor_means": {
+          "jtf": 14.2,
+          "mqf": 18.1,
+          "egf": 14,
+          "tdf": 7.5,
+          "cvf": 9.7,
+          "rif": 2
+        }
+      },
+      "ajr": {
+        "rated": 9,
+        "median": 61.33,
+        "reproduced": 15
+      }
+    }
+  ]
+}

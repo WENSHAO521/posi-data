@@ -20,6 +20,7 @@ jobs:
       - uses: actions/checkout@v5
         with:
           path: posi-data
+          fetch-depth: 2   # a pull request's merge commit and its base
 
       - name: Check out posi-engine
         uses: actions/checkout@v5
@@ -38,3 +39,13 @@ jobs:
 
       - name: Validate
         run: node posi-engine/scripts/validate-against-schema.mjs posi-data
+
+      # GOVERNANCE-1.0.md § 4. A branch counts as a routine run only when it is in this repository, not in a fork.
+      - name: Changes to published evaluations are on record
+        if: github.event_name == 'pull_request'
+        env:
+          BRANCH: ${{ github.event.pull_request.head.repo.full_name == github.repository && github.head_ref || '' }}
+        run: |
+          CHECK=posi-engine/scripts/governance/check-evaluation-changes.mjs
+          if [ ! -f "$CHECK" ]; then echo "::warning::posi-engine has no check-evaluation-changes.mjs yet; not checked"; exit 0; fi
+          node "$CHECK" posi-data --base HEAD^1 --branch "$BRANCH"
