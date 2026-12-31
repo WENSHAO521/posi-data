@@ -46,8 +46,11 @@ One change at a time, always the 35,598 journals ranked in both:
 | Only the journals in both | 0.9 | 5.3 | 93% | 0% | 95% |
 | **PNCI-2.0 for PNCI-1.0** | 5.9 | 23.5 | 69% | 3.1% | 78% |
 | New subject categories | 1.1 | 7.7 | 90% | 0.1% | 92% |
-| The whole benchmark | 5.4 | 10.2 | 79% | 0% | 86% |
-| **All together** | 7.3 | 26.3 | 64% | 4.2% | 72% |
+| The whole benchmark | 5.4 | 10.2 | 79% | 0% | 85% |
+| **All together** | 7.3 | 26.3 | 64% | 4.2% | 71% |
+
+"Same zone", here and below, counts only journals that have a zone (30,731 of the
+35,598 have one in both editions); provisional journals have none.
 
 The new indicator, that is new citation data and a new window (phase 3C), does most
 of it. The last step mostly raises journals (median +5.4), because the journals
@@ -108,7 +111,7 @@ journals are far down.
 | Without journals of Indonesia | 1.1 | 6.4 | 91% | 93% |
 | A random half of the members | 0.4 | 1.3 | 98% | 98% |
 | Unseen citations estimated from the seen | 0.1 | 0.3 | 99% | 100% |
-| the 1,397 journals under 90% coverage alone | 2.9 | 6.1 | 88% | 94% |
+| the 1,397 journals under 90% coverage alone | 2.9 | 6.1 | 88% | none has a zone |
 | Without a journal's own citations | 1.3 | 3.7 | 92% | 95% |
 
 100% is rounded. More on the population is in
@@ -125,10 +128,10 @@ journals are far down.
 
 | N | Median shift | 90% less than | Same quartile | Same zone |
 |---:|---:|---:|---:|---:|
-| 20 | 5.3 | 15.2 | 76% | 82% |
-| 30 | 4.3 | 12.0 | 82% | 84% |
+| 20 | 5.3 | 15.2 | 76% | 81% |
+| 30 | 4.3 | 12.0 | 82% | 83% |
 | 50 | 3.4 | 9.6 | 85% | 87% |
-| 100 | 2.4 | 6.8 | 89% | 91% |
+| 100 | 2.4 | 6.8 | 89% | 90% |
 | 200 | 1.8 | 4.9 | 93% | 94% |
 
 At 20, one quartile in four depends on who happens to be in the category. The limit

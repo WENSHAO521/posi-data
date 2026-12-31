@@ -18,7 +18,8 @@
    "p90_shift": 26.3,
    "same_quartile": 0.642,
    "two_or_more_quartiles": 0.042,
-   "same_zone": 0.716,
+   "with_zone": 30731,
+   "same_zone": 0.714,
    "quartiles": {
     "Q1": {
      "Q1": 8123,
@@ -47,28 +48,28 @@
    },
    "zones": {
     "1": {
-     "1": 1399,
-     "2": 471,
-     "3": 22,
-     "4": 3
+     "1": 1305,
+     "2": 433,
+     "3": 18,
+     "4": 0
     },
     "2": {
-     "1": 779,
-     "2": 3763,
-     "3": 1084,
-     "4": 53
+     "1": 710,
+     "2": 3470,
+     "3": 954,
+     "4": 39
     },
     "3": {
-     "1": 120,
-     "2": 2032,
-     "3": 7160,
-     "4": 1779
+     "1": 99,
+     "2": 1847,
+     "3": 6455,
+     "4": 1487
     },
     "4": {
-     "1": 19,
-     "2": 297,
-     "3": 3458,
-     "4": 13159
+     "1": 12,
+     "2": 235,
+     "3": 2961,
+     "4": 10706
     }
    }
   },
@@ -80,7 +81,8 @@
    "p90_shift": 25.3,
    "same_quartile": 0.656,
    "two_or_more_quartiles": 0.038,
-   "same_zone": 0.73
+   "with_zone": 23973,
+   "same_zone": 0.729
   },
   "step_1_only_journals_in_both": {
    "journals": 35598,
@@ -90,7 +92,8 @@
    "p90_shift": 5.3,
    "same_quartile": 0.931,
    "two_or_more_quartiles": 0,
-   "same_zone": 0.948
+   "with_zone": 30731,
+   "same_zone": 0.947
   },
   "step_2_new_indicator": {
    "journals": 35598,
@@ -100,7 +103,8 @@
    "p90_shift": 23.5,
    "same_quartile": 0.686,
    "two_or_more_quartiles": 0.031,
-   "same_zone": 0.776,
+   "with_zone": 30731,
+   "same_zone": 0.775,
    "quartiles": {
     "Q1": {
      "Q1": 7368,
@@ -129,28 +133,28 @@
    },
    "zones": {
     "1": {
-     "1": 1264,
-     "2": 481,
-     "3": 28,
-     "4": 6
+     "1": 1180,
+     "2": 445,
+     "3": 27,
+     "4": 2
     },
     "2": {
-     "1": 420,
-     "2": 3652,
-     "3": 1204,
-     "4": 65
+     "1": 375,
+     "2": 3376,
+     "3": 1066,
+     "4": 46
     },
     "3": {
-     "1": 82,
-     "2": 1065,
-     "3": 7259,
-     "4": 2280
+     "1": 71,
+     "2": 960,
+     "3": 6570,
+     "4": 1953
     },
     "4": {
-     "1": 13,
-     "2": 143,
-     "3": 2195,
-     "4": 15441
+     "1": 11,
+     "2": 109,
+     "3": 1860,
+     "4": 12680
     }
    }
   },
@@ -162,7 +166,8 @@
    "p90_shift": 7.7,
    "same_quartile": 0.9,
    "two_or_more_quartiles": 0.001,
-   "same_zone": 0.923,
+   "with_zone": 30731,
+   "same_zone": 0.922,
    "quartiles": {
     "Q1": {
      "Q1": 8368,
@@ -191,28 +196,28 @@
    },
    "zones": {
     "1": {
-     "1": 1583,
-     "2": 195,
+     "1": 1454,
+     "2": 182,
      "3": 1,
      "4": 0
     },
     "2": {
-     "1": 197,
-     "2": 4679,
-     "3": 464,
+     "1": 177,
+     "2": 4291,
+     "3": 421,
      "4": 1
     },
     "3": {
      "1": 0,
-     "2": 461,
-     "3": 9522,
-     "4": 703
+     "2": 414,
+     "3": 8511,
+     "4": 598
     },
     "4": {
      "1": 0,
      "2": 5,
-     "3": 700,
-     "4": 17087
+     "3": 602,
+     "4": 14074
     }
    }
   },
@@ -224,7 +229,8 @@
    "p90_shift": 10.2,
    "same_quartile": 0.793,
    "two_or_more_quartiles": 0,
-   "same_zone": 0.857
+   "with_zone": 30731,
+   "same_zone": 0.853
   }
  },
  "time": {
@@ -278,7 +284,8 @@
    "p90_shift": 15.7,
    "same_quartile": 0.772,
    "two_or_more_quartiles": 0.011,
-   "same_zone": 0.842,
+   "with_zone": 47420,
+   "same_zone": 0.843,
    "quartiles": {
     "Q1": {
      "Q1": 11483,
@@ -307,28 +314,28 @@
    },
    "zones": {
     "1": {
-     "1": 2162,
-     "2": 444,
-     "3": 19,
-     "4": 3
+     "1": 2029,
+     "2": 409,
+     "3": 15,
+     "4": 2
     },
     "2": {
-     "1": 442,
-     "2": 6091,
-     "3": 1306,
-     "4": 39
+     "1": 414,
+     "2": 5726,
+     "3": 1208,
+     "4": 25
     },
     "3": {
-     "1": 17,
-     "2": 1279,
-     "3": 12126,
-     "4": 2350
+     "1": 16,
+     "2": 1182,
+     "3": 11227,
+     "4": 2053
     },
     "4": {
-     "1": 7,
-     "2": 64,
-     "3": 2321,
-     "4": 23868
+     "1": 5,
+     "2": 54,
+     "3": 2082,
+     "4": 20973
     }
    }
   },
@@ -340,7 +347,8 @@
    "p90_shift": 29.4,
    "same_quartile": 0.619,
    "two_or_more_quartiles": 0.057,
-   "same_zone": 0.719,
+   "with_zone": 41938,
+   "same_zone": 0.72,
    "quartiles": {
     "Q1": {
      "Q1": 8767,
@@ -369,28 +377,28 @@
    },
    "zones": {
     "1": {
-     "1": 1490,
-     "2": 614,
-     "3": 140,
-     "4": 37
+     "1": 1413,
+     "2": 579,
+     "3": 123,
+     "4": 23
     },
     "2": {
-     "1": 675,
-     "2": 4097,
-     "3": 1695,
-     "4": 366
+     "1": 640,
+     "2": 3889,
+     "3": 1579,
+     "4": 310
     },
     "3": {
-     "1": 91,
-     "2": 1878,
-     "3": 8258,
-     "4": 3450
+     "1": 83,
+     "2": 1751,
+     "3": 7785,
+     "4": 3131
     },
     "4": {
-     "1": 25,
-     "2": 244,
-     "3": 3584,
-     "4": 18925
+     "1": 21,
+     "2": 221,
+     "3": 3287,
+     "4": 17103
     }
    }
   },
@@ -402,7 +410,8 @@
    "p90_shift": 23.3,
    "same_quartile": 0.686,
    "two_or_more_quartiles": 0.029,
-   "same_zone": 0.782,
+   "with_zone": 39170,
+   "same_zone": 0.781,
    "quartiles": {
     "Q1": {
      "Q1": 8923,
@@ -431,28 +440,28 @@
    },
    "zones": {
     "1": {
-     "1": 1589,
-     "2": 519,
-     "3": 44,
-     "4": 13
+     "1": 1512,
+     "2": 478,
+     "3": 35,
+     "4": 9
     },
     "2": {
-     "1": 522,
-     "2": 4422,
-     "3": 1427,
-     "4": 120
+     "1": 487,
+     "2": 4180,
+     "3": 1331,
+     "4": 106
     },
     "3": {
-     "1": 49,
-     "2": 1424,
-     "3": 8920,
-     "4": 2594
+     "1": 44,
+     "2": 1304,
+     "3": 8292,
+     "4": 2340
     },
     "4": {
      "1": 5,
-     "2": 126,
-     "3": 2596,
-     "4": 18902
+     "2": 105,
+     "3": 2348,
+     "4": 16594
     }
    }
   },
@@ -465,7 +474,8 @@
     "p90_shift": 8.6,
     "same_quartile": 0.868,
     "two_or_more_quartiles": 0.003,
-    "same_zone": 0.902
+    "with_zone": 12219,
+    "same_zone": 0.903
    },
    "two_years_apart": {
     "journals": 12947,
@@ -475,7 +485,8 @@
     "p90_shift": 17,
     "same_quartile": 0.758,
     "two_or_more_quartiles": 0.016,
-    "same_zone": 0.811
+    "with_zone": 12036,
+    "same_zone": 0.812
    },
    "cut_in_half": {
     "journals": 13131,
@@ -485,7 +496,8 @@
     "p90_shift": 12.5,
     "same_quartile": 0.818,
     "two_or_more_quartiles": 0.004,
-    "same_zone": 0.863
+    "with_zone": 12166,
+    "same_zone": 0.862
    }
   }
  },
@@ -607,6 +619,7 @@
    "p90_shift": 0,
    "same_quartile": 1,
    "two_or_more_quartiles": 0,
+   "with_zone": 48442,
    "same_zone": 1
   },
   "worst_rank_of_the_group": {
@@ -617,6 +630,7 @@
    "p90_shift": 0,
    "same_quartile": 1,
    "two_or_more_quartiles": 0,
+   "with_zone": 48442,
    "same_zone": 1
   },
   "largest_share_without_citations": {
@@ -635,6 +649,7 @@
    "p90_shift": 3.9,
    "same_quartile": 0.91,
    "two_or_more_quartiles": 0,
+   "with_zone": 48442,
    "same_zone": 0.943
   },
   "medium_subjects_too": {
@@ -645,7 +660,8 @@
    "p90_shift": 2.2,
    "same_quartile": 0.963,
    "two_or_more_quartiles": 0,
-   "same_zone": 0.972
+   "with_zone": 48442,
+   "same_zone": 0.971
   },
   "every_leading_category_too": {
    "journals": 58588,
@@ -655,7 +671,8 @@
    "p90_shift": 3,
    "same_quartile": 0.95,
    "two_or_more_quartiles": 0,
-   "same_zone": 0.963
+   "with_zone": 48442,
+   "same_zone": 0.961
   },
   "without_United States": {
    "journals": 51661,
@@ -665,7 +682,8 @@
    "p90_shift": 3.5,
    "same_quartile": 0.941,
    "two_or_more_quartiles": 0,
-   "same_zone": 0.951
+   "with_zone": 42629,
+   "same_zone": 0.947
   },
   "without_United Kingdom": {
    "journals": 53618,
@@ -675,7 +693,8 @@
    "p90_shift": 4.7,
    "same_quartile": 0.917,
    "two_or_more_quartiles": 0,
-   "same_zone": 0.922
+   "with_zone": 44008,
+   "same_zone": 0.917
   },
   "without_Indonesia": {
    "journals": 46930,
@@ -685,7 +704,8 @@
    "p90_shift": 6.4,
    "same_quartile": 0.912,
    "two_or_more_quartiles": 0,
-   "same_zone": 0.929
+   "with_zone": 38909,
+   "same_zone": 0.925
   },
   "random_half": {
    "journals": 29452,
@@ -695,7 +715,8 @@
    "p90_shift": 1.3,
    "same_quartile": 0.98,
    "two_or_more_quartiles": 0,
-   "same_zone": 0.983
+   "with_zone": 24353,
+   "same_zone": 0.982
   },
   "category_size": {
    "20": {
@@ -703,35 +724,35 @@
     "median_shift": 5.322,
     "p90_shift": 15.203,
     "same_quartile": 0.759,
-    "same_zone": 0.818
+    "same_zone": 0.809
    },
    "30": {
     "draws": 5100,
     "median_shift": 4.346,
     "p90_shift": 12.011,
     "same_quartile": 0.815,
-    "same_zone": 0.841
+    "same_zone": 0.831
    },
    "50": {
     "draws": 5100,
     "median_shift": 3.438,
     "p90_shift": 9.62,
     "same_quartile": 0.846,
-    "same_zone": 0.873
+    "same_zone": 0.867
    },
    "100": {
     "draws": 5100,
     "median_shift": 2.417,
     "p90_shift": 6.788,
     "same_quartile": 0.889,
-    "same_zone": 0.908
+    "same_zone": 0.902
    },
    "200": {
     "draws": 5100,
     "median_shift": 1.782,
     "p90_shift": 4.851,
     "same_quartile": 0.926,
-    "same_zone": 0.942
+    "same_zone": 0.94
    }
   }
  },
@@ -744,7 +765,8 @@
    "p90_shift": 0.3,
    "same_quartile": 0.991,
    "two_or_more_quartiles": 0,
-   "same_zone": 0.995
+   "with_zone": 48442,
+   "same_zone": 0.996
   },
   "those_under_90_percent": {
    "journals": 1397,
@@ -754,7 +776,8 @@
    "p90_shift": 6.1,
    "same_quartile": 0.883,
    "two_or_more_quartiles": 0,
-   "same_zone": 0.936
+   "with_zone": 0,
+   "same_zone": null
   },
   "without_self_citations": {
    "journals": 58588,
@@ -764,7 +787,8 @@
    "p90_shift": 3.7,
    "same_quartile": 0.922,
    "two_or_more_quartiles": 0.002,
-   "same_zone": 0.947,
+   "with_zone": 48442,
+   "same_zone": 0.946,
    "quartiles": {
     "Q1": {
      "Q1": 14032,
@@ -793,28 +817,28 @@
    },
    "zones": {
     "1": {
-     "1": 2764,
-     "2": 148,
-     "3": 9,
-     "4": 5
+     "1": 2506,
+     "2": 134,
+     "3": 5,
+     "4": 2
     },
     "2": {
-     "1": 162,
-     "2": 8145,
-     "3": 464,
-     "4": 19
+     "1": 139,
+     "2": 7374,
+     "3": 408,
+     "4": 12
     },
     "3": {
      "1": 0,
-     "2": 497,
-     "3": 16186,
-     "4": 902
+     "2": 423,
+     "3": 14093,
+     "4": 755
     },
     "4": {
      "1": 0,
      "2": 0,
-     "3": 926,
-     "4": 28361
+     "3": 751,
+     "4": 21840
     }
    }
   }
@@ -859,7 +883,8 @@
    "p90_shift": 13.2,
    "same_quartile": 0.764,
    "two_or_more_quartiles": 0.002,
-   "same_zone": 0.834
+   "with_zone": 7573,
+   "same_zone": 0.825
   }
  },
  "registration_agency": {
@@ -1053,6 +1078,7 @@
    "p90_shift": 0,
    "same_quartile": 1,
    "two_or_more_quartiles": 0,
+   "with_zone": 48442,
    "same_zone": 1
   }
  }
