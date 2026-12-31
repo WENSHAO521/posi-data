@@ -1,0 +1,1487 @@
+posi_id,issn,country_iso,country,source
+POSI-J-005568,2184-8645,PT,Portugal,openalex
+POSI-J-005628,0104-6675,BR,Brazil,openalex
+POSI-J-005645,1876-8024,NL,Netherlands,openalex
+POSI-J-006600,1679-4605,BR,Brazil,openalex
+POSI-J-009154,2595-4431,BR,Brazil,openalex
+POSI-J-013088,2675-3065,BR,Brazil,openalex
+POSI-J-017778,2785-7018,IT,Italy,openalex
+POSI-J-018875,3068-5540,US,United States,openalex
+POSI-J-019376,3068-7969,US,United States,openalex
+POSI-J-019702,2286-0452,RO,Romania,openalex
+POSI-J-020388,2338-5103,ID,Indonesia,openalex
+POSI-J-020450,3090-1928,ID,Indonesia,openalex
+POSI-J-020749,2179-6238,BR,Brazil,openalex
+POSI-J-022583,1812-2302,US,United States,openalex
+POSI-J-023305,2724-3745,IT,Italy,openalex
+POSI-J-026389,1755-3776,GB,United Kingdom,openalex
+POSI-J-026390,1865-1682,DE,Germany,openalex
+POSI-J-026392,2190-3735,DE,Germany,openalex
+POSI-J-026393,1328-8067,AU,Australia,issn_portal
+POSI-J-026394,1344-3941,JP,Japan,openalex
+POSI-J-026395,1365-2834,GB,United Kingdom,openalex
+POSI-J-026396,1745-4514,GB,United Kingdom,openalex
+POSI-J-026397,2314-6141,GB,United Kingdom,openalex
+POSI-J-026398,1520-6394,US,United States,openalex
+POSI-J-026399,1098-111X,US,United States,openalex
+POSI-J-026400,1745-4549,GB,United Kingdom,openalex
+POSI-J-026401,1600-0668,DK,Denmark,openalex
+POSI-J-026402,1467-825X,GB,United Kingdom,openalex
+POSI-J-026403,1365-2710,GB,United Kingdom,openalex
+POSI-J-026404,1365-2486,GB,United Kingdom,openalex
+POSI-J-026405,1868-0054,DE,Germany,openalex
+POSI-J-026406,2637-3726,GB,United Kingdom,openalex
+POSI-J-026408,1439-0272,DE,Germany,openalex
+POSI-J-026409,1600-0404,GB,United Kingdom,openalex
+POSI-J-026410,1540-8191,US,United States,openalex
+POSI-J-026411,1756-185X,AU,Australia,openalex
+POSI-J-026412,1687-7268,GB,United Kingdom,openalex
+POSI-J-026413,1600-0846,GB,United Kingdom,openalex
+POSI-J-026414,1530-8677,GB,United Kingdom,openalex
+POSI-J-026415,1475-2743,GB,United Kingdom,openalex
+POSI-J-026416,1440-1738,AU,Australia,openalex
+POSI-J-026417,1099-047X,US,United States,openalex
+POSI-J-026418,1875-905X,GB,United Kingdom,openalex
+POSI-J-026419,1522-1970,GB,United Kingdom,openalex
+POSI-J-026420,1744-6198,GB,United Kingdom,openalex
+POSI-J-026421,1687-5273,GB,United Kingdom,openalex
+POSI-J-026422,1615-9314,DE,Germany,openalex
+POSI-J-026423,1540-8175,US,United States,openalex
+POSI-J-026424,1099-1581,GB,United Kingdom,openalex
+POSI-J-026425,1099-0844,GB,United Kingdom,openalex
+POSI-J-026426,2049-1573,GB,United Kingdom,openalex
+POSI-J-026427,1099-0720,GB,United Kingdom,openalex
+POSI-J-026428,1610-0379,GB,United Kingdom,issn_portal
+POSI-J-026429,1467-923X,GB,United Kingdom,openalex
+POSI-J-026430,1439-0434,DE,Germany,openalex
+POSI-J-026431,2059-2310,GB,United Kingdom,openalex
+POSI-J-026432,2044-0588,GB,United Kingdom,openalex
+POSI-J-026433,1099-0755,GB,United Kingdom,openalex
+POSI-J-026435,1477-870X,GB,United Kingdom,openalex
+POSI-J-026436,1320-5331,AU,Australia,issn_portal
+POSI-J-026437,1552-146X,US,United States,openalex
+POSI-J-026438,2397-8325,GB,United Kingdom,openalex
+POSI-J-026439,2192-2659,DE,Germany,openalex
+POSI-J-026440,1365-2354,GB,United Kingdom,openalex
+POSI-J-026441,1875-919X,GB,United Kingdom,openalex
+POSI-J-026442,1745-4530,GB,United Kingdom,openalex
+POSI-J-026443,1600-0625,GB,United Kingdom,openalex
+POSI-J-026444,0003-8504,GB,United Kingdom,issn_portal
+POSI-J-026445,1399-543X,DK,Denmark,issn_portal
+POSI-J-026446,2691-1299,US,United States,openalex
+POSI-J-026447,1751-3928,GB,United Kingdom,openalex
+POSI-J-026448,1744-7992,GB,United Kingdom,openalex
+POSI-J-026449,1554-7531,US,United States,openalex
+POSI-J-026450,0175-8659,DE,Germany,issn_portal
+POSI-J-026451,1399-0012,DK,Denmark,openalex
+POSI-J-026452,1365-2117,GB,United Kingdom,openalex
+POSI-J-026453,2151-6952,US,United States,openalex
+POSI-J-026454,1614-6840,DE,Germany,openalex
+POSI-J-026455,1600-0838,GB,United Kingdom,openalex
+POSI-J-026456,1523-5378,GB,United Kingdom,openalex
+POSI-J-026457,1522-7243,GB,United Kingdom,openalex
+POSI-J-026458,1433-7347,DE,Germany,openalex
+POSI-J-026459,1099-0879,GB,United Kingdom,openalex
+POSI-J-026460,1098-1004,US,United States,openalex
+POSI-J-026461,1942-0994,GB,United Kingdom,openalex
+POSI-J-026462,1541-4337,US,United States,openalex
+POSI-J-026463,1461-0248,GB,United Kingdom,openalex
+POSI-J-026464,1758-6623,GB,United Kingdom,openalex
+POSI-J-026465,1654-1103,GB,United Kingdom,openalex
+POSI-J-026466,1551-8833,US,United States,openalex
+POSI-J-026467,1521-2254,GB,United Kingdom,openalex
+POSI-J-026468,1365-2389,GB,United Kingdom,openalex
+POSI-J-026469,1365-2214,GB,United Kingdom,openalex
+POSI-J-026470,1099-1611,GB,United Kingdom,openalex
+POSI-J-026471,1098-1098,US,United States,openalex
+POSI-J-026472,2637-496X,US,United States,openalex
+POSI-J-026473,1747-0285,GB,United Kingdom,openalex
+POSI-J-026474,1744-6163,GB,United Kingdom,openalex
+POSI-J-026475,1551-8701,US,United States,openalex
+POSI-J-026476,1521-3943,DE,Germany,openalex
+POSI-J-026477,1099-1654,GB,United Kingdom,openalex
+POSI-J-026478,2090-1410,GB,United Kingdom,openalex
+POSI-J-026480,1940-3496,US,United States,openalex
+POSI-J-026481,1862-6319,DE,Germany,openalex
+POSI-J-026482,1756-1183,US,United States,openalex
+POSI-J-026484,1744-7909,GB,United Kingdom,openalex
+POSI-J-026485,1468-0319,GB,United Kingdom,openalex
+POSI-J-026486,1745-6592,US,United States,openalex
+POSI-J-026487,1521-4052,DE,Germany,openalex
+POSI-J-026488,1439-0507,DE,Germany,openalex
+POSI-J-026489,1099-1085,GB,United Kingdom,openalex
+POSI-J-026490,2042-7689,GB,United Kingdom,openalex
+POSI-J-026492,1520-6327,US,United States,openalex
+POSI-J-026493,1439-0531,DE,Germany,openalex
+POSI-J-026494,1399-3038,GB,United Kingdom,openalex
+POSI-J-026495,2331-5466,US,United States,openalex
+POSI-J-026496,1468-246X,GB,United Kingdom,openalex
+POSI-J-026497,1445-5994,AU,Australia,openalex
+POSI-J-026498,1099-1166,GB,United Kingdom,openalex
+POSI-J-026499,1097-0223,US,United States,openalex
+POSI-J-026500,2365-709X,DE,Germany,openalex
+POSI-J-026501,2325-3606,US,United States,openalex
+POSI-J-026502,1943-0787,US,United States,openalex
+POSI-J-026503,1759-0884,US,United States,openalex
+POSI-J-026504,1600-0781,GB,United Kingdom,openalex
+POSI-J-026505,1536-0725,US,United States,openalex
+POSI-J-026506,1470-9856,GB,United Kingdom,openalex
+POSI-J-026507,1469-7750,GB,United Kingdom,openalex
+POSI-J-026508,1098-2795,US,United States,openalex
+POSI-J-026509,1098-2337,US,United States,openalex
+POSI-J-026510,2090-2875,GB,United Kingdom,openalex
+POSI-J-026511,1931-227X,GB,United Kingdom,openalex
+POSI-J-026512,1749-124X,GB,United Kingdom,openalex
+POSI-J-026513,1531-8257,US,United States,openalex
+POSI-J-026514,1521-4036,DE,Germany,openalex
+POSI-J-026515,1467-7660,GB,United Kingdom,openalex
+POSI-J-026516,1442-8903,AU,Australia,openalex
+POSI-J-026517,1099-1069,GB,United Kingdom,openalex
+POSI-J-026518,1099-0461,US,United States,openalex
+POSI-J-026519,1098-2280,US,United States,openalex
+POSI-J-026521,2330-4847,US,United States,openalex
+POSI-J-026522,2195-1071,DE,Germany,openalex
+POSI-J-026523,2090-3049,GB,United Kingdom,openalex
+POSI-J-026524,1939-0041,US,United States,openalex
+POSI-J-026525,1751-2980,AU,Australia,openalex
+POSI-J-026526,1744-4667,GB,United Kingdom,openalex
+POSI-J-026527,1654-109X,GB,United Kingdom,openalex
+POSI-J-026528,1600-0897,GB,United Kingdom,openalex
+POSI-J-026529,1552-4981,US,United States,openalex
+POSI-J-026530,1521-3994,DE,Germany,openalex
+POSI-J-026531,1477-8696,GB,United Kingdom,openalex
+POSI-J-026532,2993-7175,US,United States,openalex
+POSI-J-026533,2578-2363,US,United States,openalex
+POSI-J-026534,2573-5098,US,United States,openalex
+POSI-J-026535,2472-1727,US,United States,openalex
+POSI-J-026536,2367-198X,DE,Germany,openalex
+POSI-J-026537,1949-3606,US,United States,openalex
+POSI-J-026538,1939-0068,US,United States,openalex
+POSI-J-026539,1939-0122,GB,United Kingdom,openalex
+POSI-J-026540,1936-704X,US,United States,openalex
+POSI-J-026541,1931-2253,GB,United Kingdom,openalex
+POSI-J-026542,1864-0648,DE,Germany,openalex
+POSI-J-026543,1863-8899,DE,Germany,openalex
+POSI-J-026544,1860-7314,DE,Germany,openalex
+POSI-J-026545,1687-8566,GB,United Kingdom,openalex
+POSI-J-026546,1612-1880,CH,Switzerland,openalex
+POSI-J-026547,1600-079X,DK,Denmark,openalex
+POSI-J-026548,1542-2011,US,United States,openalex
+POSI-J-026549,1526-4610,US,United States,openalex
+POSI-J-026550,1525-1470,US,United States,openalex
+POSI-J-026551,1520-7560,GB,United Kingdom,openalex
+POSI-J-026552,1475-4983,GB,United Kingdom,openalex
+POSI-J-026553,1468-2427,GB,United Kingdom,openalex
+POSI-J-026554,1442-9993,AU,Australia,openalex
+POSI-J-026555,1442-6404,AU,Australia,issn_portal
+POSI-J-026556,1437-1049,DE,Germany,openalex
+POSI-J-026557,1399-3089,DK,Denmark,openalex
+POSI-J-026558,1365-2222,GB,United Kingdom,openalex
+POSI-J-026559,1099-0852,GB,United Kingdom,openalex
+POSI-J-026561,2475-0387,US,United States,openalex
+POSI-J-026563,2157-328X,US,United States,openalex
+POSI-J-026564,2056-2802,US,United States,openalex
+POSI-J-026565,2044-3749,US,United States,openalex
+POSI-J-026566,1869-344X,DE,Germany,openalex
+POSI-J-026567,1748-5967,AU,Australia,openalex
+POSI-J-026568,1687-9716,GB,United Kingdom,openalex
+POSI-J-026569,1687-4129,GB,United Kingdom,openalex
+POSI-J-026570,1600-0854,GB,United Kingdom,openalex
+POSI-J-026571,1524-475X,US,United States,openalex
+POSI-J-026572,1521-3730,DE,Germany,openalex
+POSI-J-026573,1437-1006,DE,Germany,openalex
+POSI-J-026574,1365-2451,GB,United Kingdom,openalex
+POSI-J-026575,1099-1212,GB,United Kingdom,openalex
+POSI-J-026577,2314-4394,GB,United Kingdom,openalex
+POSI-J-026578,2194-4296,DE,Germany,openalex
+POSI-J-026579,2040-4603,GB,United Kingdom,openalex
+POSI-J-026580,1949-3592,US,United States,openalex
+POSI-J-026581,1932-7005,GB,United Kingdom,openalex
+POSI-J-026582,1883-3772,JP,Japan,openalex
+POSI-J-026583,1756-8765,US,United States,openalex
+POSI-J-026584,1744-7429,US,United States,openalex
+POSI-J-026585,1742-4658,DE,Germany,openalex
+POSI-J-026586,1741-4857,GB,United Kingdom,openalex
+POSI-J-026587,1687-9813,GB,United Kingdom,openalex
+POSI-J-026588,1573-2665,GB,United Kingdom,openalex
+POSI-J-026589,1552-4957,US,United States,openalex
+POSI-J-026590,1542-4863,US,United States,openalex
+POSI-J-026591,1522-2683,DE,Germany,openalex
+POSI-J-026592,1521-4087,DE,Germany,openalex
+POSI-J-026593,1521-3935,DE,Germany,openalex
+POSI-J-026594,1520-6696,US,United States,openalex
+POSI-J-026595,1472-4669,GB,United Kingdom,openalex
+POSI-J-026596,1467-9973,GB,United Kingdom,openalex
+POSI-J-026597,1467-9639,GB,United Kingdom,openalex
+POSI-J-026598,1462-2920,GB,United Kingdom,openalex
+POSI-J-026599,1439-0264,DE,Germany,openalex
+POSI-J-026600,1437-0999,DE,Germany,openalex
+POSI-J-026601,1365-2990,GB,United Kingdom,openalex
+POSI-J-026602,2574-9870,US,United States,openalex
+POSI-J-026603,2511-9044,DE,Germany,openalex
+POSI-J-026604,2476-1281,US,United States,openalex
+POSI-J-026605,2366-9608,DE,Germany,openalex
+POSI-J-026606,2192-6549,TW,Taiwan,openalex
+POSI-J-026607,2040-0861,US,United States,openalex
+POSI-J-026608,0024-3590,US,United States,openalex
+POSI-J-026609,1934-1563,US,United States,openalex
+POSI-J-026610,1930-7837,US,United States,openalex
+POSI-J-026611,1758-5910,AU,Australia,openalex
+POSI-J-026612,1751-0813,GB,United Kingdom,openalex
+POSI-J-026613,1749-8198,GB,United Kingdom,openalex
+POSI-J-026614,1708-8240,US,United States,openalex
+POSI-J-026615,1687-9279,GB,United Kingdom,openalex
+POSI-J-026616,1615-9861,DE,Germany,openalex
+POSI-J-026617,1613-4133,DE,Germany,openalex
+POSI-J-026618,1600-0714,GB,United Kingdom,openalex
+POSI-J-026619,1534-8687,US,United States,openalex
+POSI-J-026620,1527-2648,DE,Germany,openalex
+POSI-J-026621,1522-2616,DE,Germany,openalex
+POSI-J-026622,1521-3927,DE,Germany,openalex
+POSI-J-026623,1521-379X,DE,Germany,openalex
+POSI-J-026624,1478-5153,GB,United Kingdom,openalex
+POSI-J-026625,1473-2165,GB,United Kingdom,openalex
+POSI-J-026626,1471-2865,GB,United Kingdom,openalex
+POSI-J-026627,1470-6431,GB,United Kingdom,openalex
+POSI-J-026628,1467-8683,GB,United Kingdom,openalex
+POSI-J-026629,1463-1318,GB,United Kingdom,openalex
+POSI-J-026630,1440-1819,AU,Australia,openalex
+POSI-J-026631,1440-1754,AU,Australia,openalex
+POSI-J-026632,1365-3040,GB,United Kingdom,openalex
+POSI-J-026633,1365-3024,GB,United Kingdom,openalex
+POSI-J-026634,1099-1751,GB,United Kingdom,openalex
+POSI-J-026635,1099-1557,GB,United Kingdom,openalex
+POSI-J-026636,1099-1360,GB,United Kingdom,openalex
+POSI-J-026637,1075-2196,GB,United Kingdom,issn_portal
+POSI-J-026638,1546-427X,GB,United Kingdom,openalex
+POSI-J-026639,1744-6155,US,United States,openalex
+POSI-J-026640,1745-493X,GB,United Kingdom,openalex
+POSI-J-026641,1522-726X,US,United States,openalex
+POSI-J-026642,1521-4176,DE,Germany,openalex
+POSI-J-026643,1521-3978,DE,Germany,openalex
+POSI-J-026644,1469-8129,GB,United Kingdom,openalex
+POSI-J-026645,1468-2265,GB,United Kingdom,openalex
+POSI-J-026646,1467-9493,SG,Singapore,openalex
+POSI-J-026647,1467-8551,GB,United Kingdom,openalex
+POSI-J-026648,1341-8076,AU,Australia,openalex
+POSI-J-026649,1443-1661,AU,Australia,openalex
+POSI-J-026650,1442-2042,JP,Japan,openalex
+POSI-J-026651,1440-169X,JP,Japan,openalex
+POSI-J-026652,1438-9312,DE,Germany,openalex
+POSI-J-026653,1369-1643,GB,United Kingdom,openalex
+POSI-J-026654,1365-2591,GB,United Kingdom,openalex
+POSI-J-026655,1099-1573,US,United States,openalex
+POSI-J-026656,1099-1395,GB,United Kingdom,openalex
+POSI-J-026657,1099-1255,GB,United Kingdom,openalex
+POSI-J-026658,1098-2396,US,United States,openalex
+POSI-J-026659,0951-4198,GB,United Kingdom,issn_portal
+POSI-J-026660,1097-0177,US,United States,openalex
+POSI-J-026661,1096-9888,GB,United Kingdom,openalex
+POSI-J-026662,1096-9837,GB,United Kingdom,openalex
+POSI-J-026663,1096-9101,US,United States,openalex
+POSI-J-026664,1098-0997,GB,United Kingdom,openalex
+POSI-J-026665,1740-8261,US,United States,openalex
+POSI-J-026666,1939-5582,US,United States,openalex
+POSI-J-026667,1872-8081,NL,Netherlands,openalex
+POSI-J-026668,1936-2722,US,United States,openalex
+POSI-J-026669,2041-7942,GB,United Kingdom,openalex
+POSI-J-026670,1614-7065,DE,Germany,openalex
+POSI-J-026671,1096-8652,US,United States,openalex
+POSI-J-026672,1099-1239,GB,United Kingdom,openalex
+POSI-J-026673,1468-0289,GB,United Kingdom,openalex
+POSI-J-026674,1444-1586,AU,Australia,openalex
+POSI-J-026675,1099-1719,GB,United Kingdom,openalex
+POSI-J-026676,1939-165X,US,United States,openalex
+POSI-J-026677,1439-7641,DE,Germany,openalex
+POSI-J-026678,2048-7177,US,United States,openalex
+POSI-J-026679,1744-9979,GB,United Kingdom,openalex
+POSI-J-026680,1548-0569,US,United States,openalex
+POSI-J-026681,1522-2586,US,United States,openalex
+POSI-J-026682,1463-1326,GB,United Kingdom,openalex
+POSI-J-026683,1460-9592,GB,United Kingdom,openalex
+POSI-J-026684,1365-3164,GB,United Kingdom,openalex
+POSI-J-026685,1099-0496,US,United States,openalex
+POSI-J-026686,2688-4542,US,United States,openalex
+POSI-J-026687,1939-019X,CA,Canada,openalex
+POSI-J-026688,1867-7185,CN,China,openalex
+POSI-J-026689,1861-471X,DE,Germany,openalex
+POSI-J-026690,1746-1405,US,United States,openalex
+POSI-J-026691,1742-6723,AU,Australia,openalex
+POSI-J-026692,1601-0825,GB,United Kingdom,openalex
+POSI-J-026693,1556-4967,US,United States,openalex
+POSI-J-026694,1550-9613,US,United States,openalex
+POSI-J-026695,1477-8947,GB,United Kingdom,openalex
+POSI-J-026696,1471-0528,GB,United Kingdom,openalex
+POSI-J-026697,1468-3148,GB,United Kingdom,openalex
+POSI-J-026698,1467-8519,GB,United Kingdom,openalex
+POSI-J-026699,1097-0347,US,United States,openalex
+POSI-J-026700,1460-2695,GB,United Kingdom,openalex
+POSI-J-026701,2366-7486,DE,Germany,openalex
+POSI-J-026702,2044-8279,GB,United Kingdom,openalex
+POSI-J-026703,0957-7734,GB,United Kingdom,openalex
+POSI-J-026704,1944-7450,US,United States,openalex
+POSI-J-026705,1944-4079,US,United States,openalex
+POSI-J-026706,1873-1317,US,United States,openalex
+POSI-J-026707,1864-564X,DE,Germany,openalex
+POSI-J-026708,1741-6787,GB,United Kingdom,openalex
+POSI-J-026709,1616-5195,DE,Germany,openalex
+POSI-J-026710,0105-1873,GB,United Kingdom,issn_portal
+POSI-J-026711,1557-6833,GB,United Kingdom,openalex
+POSI-J-026712,1547-5069,US,United States,openalex
+POSI-J-026713,1522-7278,US,United States,openalex
+POSI-J-026714,1479-8301,GB,United Kingdom,openalex
+POSI-J-026715,1469-8986,US,United States,openalex
+POSI-J-026716,1468-5965,GB,United Kingdom,openalex
+POSI-J-026717,1467-9434,GB,United Kingdom,openalex
+POSI-J-026718,1467-8640,GB,United Kingdom,openalex
+POSI-J-026719,1460-6984,GB,United Kingdom,openalex
+POSI-J-026720,1365-3148,GB,United Kingdom,openalex
+POSI-J-026721,1099-145X,GB,United Kingdom,openalex
+POSI-J-026722,1097-0339,US,United States,openalex
+POSI-J-026724,2701-0198,DE,Germany,openalex
+POSI-J-026725,2639-541X,US,United States,openalex
+POSI-J-026726,2578-4862,US,United States,openalex
+POSI-J-026727,2573-1815,DE,Germany,openalex
+POSI-J-026728,2513-0390,DE,Germany,openalex
+POSI-J-026729,2476-1508,US,United States,openalex
+POSI-J-026730,2366-3987,DE,Germany,openalex
+POSI-J-026731,2330-1619,US,United States,openalex
+POSI-J-026732,2193-5815,DE,Germany,openalex
+POSI-J-026733,2050-6414,GB,United Kingdom,openalex
+POSI-J-026734,2049-1948,US,United States,openalex
+POSI-J-026735,2044-8309,GB,United Kingdom,openalex
+POSI-J-026736,2042-6984,US,United States,openalex
+POSI-J-026737,2042-3306,GB,United Kingdom,openalex
+POSI-J-026738,1943-3638,US,United States,openalex
+POSI-J-026739,1932-443X,US,United States,openalex
+POSI-J-026740,1931-4981,US,United States,openalex
+POSI-J-026741,1875-9114,US,United States,openalex
+POSI-J-026742,1868-6982,JP,Japan,openalex
+POSI-J-026743,1862-8354,DE,Germany,openalex
+POSI-J-026744,1862-6270,DE,Germany,openalex
+POSI-J-026745,1860-7187,DE,Germany,openalex
+POSI-J-026746,1834-4453,AU,Australia,openalex
+POSI-J-026747,1759-2887,GB,United Kingdom,openalex
+POSI-J-026748,1758-8111,GB,United Kingdom,openalex
+POSI-J-026749,1758-5899,GB,United Kingdom,openalex
+POSI-J-026750,1758-5872,GB,United Kingdom,openalex
+POSI-J-026751,1756-1221,US,United States,openalex
+POSI-J-026752,1754-4505,US,United States,openalex
+POSI-J-026753,1749-4877,AU,Australia,openalex
+POSI-J-026754,1749-4486,GB,United Kingdom,openalex
+POSI-J-026755,1745-459X,GB,United Kingdom,openalex
+POSI-J-026756,1745-4565,US,United States,openalex
+POSI-J-026757,1743-498X,GB,United Kingdom,openalex
+POSI-J-026758,1651-2227,GB,United Kingdom,openalex
+POSI-J-026759,1601-6343,GB,United Kingdom,openalex
+POSI-J-026760,1601-183X,GB,United Kingdom,openalex
+POSI-J-026761,1600-0609,GB,United Kingdom,openalex
+POSI-J-026762,0903-4641,GB,United Kingdom,issn_portal
+POSI-J-026763,1552-6569,US,United States,openalex
+POSI-J-026764,1541-1338,US,United States,openalex
+POSI-J-026765,1541-0064,CA,Canada,openalex
+POSI-J-026766,1540-6237,US,United States,openalex
+POSI-J-026767,1538-4632,US,United States,openalex
+POSI-J-026768,1535-3966,GB,United Kingdom,openalex
+POSI-J-026769,1535-1467,GB,United Kingdom,openalex
+POSI-J-026770,1532-0634,GB,United Kingdom,openalex
+POSI-J-026771,1529-8027,US,United States,openalex
+POSI-J-026772,1522-239X,DE,Germany,openalex
+POSI-J-026773,1521-6551,US,United States,openalex
+POSI-J-026774,1521-4125,DE,Germany,openalex
+POSI-J-026775,1521-4028,DE,Germany,openalex
+POSI-J-026776,1521-3749,DE,Germany,openalex
+POSI-J-026777,1520-6777,US,United States,openalex
+POSI-J-026778,1479-1854,GB,United Kingdom,openalex
+POSI-J-026779,1479-1838,GB,United Kingdom,openalex
+POSI-J-026780,1475-6803,US,United States,openalex
+POSI-J-026781,1471-0374,GB,United Kingdom,openalex
+POSI-J-026782,1469-7998,GB,United Kingdom,openalex
+POSI-J-026783,1469-3518,GB,United Kingdom,openalex
+POSI-J-026784,1468-5914,GB,United Kingdom,openalex
+POSI-J-026785,1468-2397,GB,United Kingdom,openalex
+POSI-J-026786,1468-2230,GB,United Kingdom,openalex
+POSI-J-026787,1468-1293,GB,United Kingdom,openalex
+POSI-J-026788,1468-0017,GB,United Kingdom,openalex
+POSI-J-026789,1467-9892,GB,United Kingdom,openalex
+POSI-J-026790,1467-9671,GB,United Kingdom,openalex
+POSI-J-026791,1467-9590,US,United States,openalex
+POSI-J-026792,1467-9566,GB,United Kingdom,openalex
+POSI-J-026793,1467-9396,GB,United Kingdom,openalex
+POSI-J-026794,1467-6494,US,United States,openalex
+POSI-J-026795,1467-6451,GB,United Kingdom,openalex
+POSI-J-026796,1467-6435,GB,United Kingdom,openalex
+POSI-J-026797,1467-6427,GB,United Kingdom,openalex
+POSI-J-026798,1465-7295,US,United States,openalex
+POSI-J-026799,1465-7287,US,United States,openalex
+POSI-J-026800,1463-6409,SE,Sweden,openalex
+POSI-J-026801,1440-1797,AU,Australia,openalex
+POSI-J-026802,1439-0485,DE,Germany,openalex
+POSI-J-026803,1399-6576,GB,United Kingdom,openalex
+POSI-J-026804,1399-0004,GB,United Kingdom,openalex
+POSI-J-026805,1365-3156,GB,United Kingdom,openalex
+POSI-J-026806,1365-3016,GB,United Kingdom,openalex
+POSI-J-026807,1365-2982,GB,United Kingdom,openalex
+POSI-J-026808,1365-2923,GB,United Kingdom,openalex
+POSI-J-026809,1365-2893,GB,United Kingdom,openalex
+POSI-J-026810,1365-2869,GB,United Kingdom,openalex
+POSI-J-026811,1365-2850,GB,United Kingdom,openalex
+POSI-J-026812,1365-2729,GB,United Kingdom,openalex
+POSI-J-026813,1365-2664,GB,United Kingdom,openalex
+POSI-J-026814,1365-2656,GB,United Kingdom,openalex
+POSI-J-026815,1365-2575,GB,United Kingdom,openalex
+POSI-J-026816,1365-2265,GB,United Kingdom,openalex
+POSI-J-026817,1365-2206,GB,United Kingdom,openalex
+POSI-J-026818,1365-2052,GB,United Kingdom,openalex
+POSI-J-026819,1099-095X,GB,United Kingdom,openalex
+POSI-J-026820,1099-1506,GB,United Kingdom,openalex
+POSI-J-026821,1099-1492,GB,United Kingdom,openalex
+POSI-J-026822,1099-1379,GB,United Kingdom,openalex
+POSI-J-026823,1099-1352,GB,United Kingdom,openalex
+POSI-J-026824,1099-0542,US,United States,openalex
+POSI-J-026825,1099-050X,US,United States,openalex
+POSI-J-026826,1097-4555,GB,United Kingdom,openalex
+POSI-J-026827,1096-987X,US,United States,openalex
+POSI-J-026828,1096-9845,GB,United Kingdom,openalex
+POSI-J-026829,1096-9098,US,United States,openalex
+POSI-J-026830,1095-8649,GB,United Kingdom,openalex
+POSI-J-026831,1095-8355,GB,United Kingdom,openalex
+POSI-J-026832,1949-3185,US,United States,openalex
+POSI-J-026833,2325-8640,US,United States,openalex
+POSI-J-026834,2325-8608,US,United States,openalex
+POSI-J-026835,2326-5205,US,United States,openalex
+POSI-J-026836,1438-8677,DE,Germany,openalex
+POSI-J-026837,1097-0045,US,United States,openalex
+POSI-J-026838,1096-9853,GB,United Kingdom,openalex
+POSI-J-026839,1744-7402,US,United States,openalex
+POSI-J-026840,1600-0706,GB,United Kingdom,openalex
+POSI-J-026841,1464-066X,GB,United Kingdom,openalex
+POSI-J-026842,1365-2559,GB,United Kingdom,openalex
+POSI-J-026843,1553-5606,US,United States,openalex
+POSI-J-026844,1547-5905,US,United States,openalex
+POSI-J-026845,1545-5017,US,United States,openalex
+POSI-J-026846,1467-9515,GB,United Kingdom,openalex
+POSI-J-026847,1097-0029,US,United States,openalex
+POSI-J-026848,2642-4169,US,United States,openalex
+POSI-J-026849,2475-8817,US,United States,openalex
+POSI-J-026850,2160-7648,US,United States,openalex
+POSI-J-026851,2041-1014,GB,United Kingdom,openalex
+POSI-J-026852,1547-5913,US,United States,openalex
+POSI-J-026853,1545-5300,US,United States,openalex
+POSI-J-026854,1540-8167,US,United States,openalex
+POSI-J-026855,1533-2500,US,United States,openalex
+POSI-J-026856,1523-1739,US,United States,openalex
+POSI-J-026857,1520-6750,US,United States,openalex
+POSI-J-026858,1475-3995,GB,United Kingdom,openalex
+POSI-J-026859,1468-5973,GB,United Kingdom,openalex
+POSI-J-026860,1467-9957,GB,United Kingdom,openalex
+POSI-J-026861,1365-2699,GB,United Kingdom,openalex
+POSI-J-026862,1365-263X,GB,United Kingdom,openalex
+POSI-J-026863,1360-0443,GB,United Kingdom,openalex
+POSI-J-026864,1099-1344,GB,United Kingdom,openalex
+POSI-J-026865,1098-1128,US,United States,openalex
+POSI-J-026866,1097-0363,GB,United Kingdom,openalex
+POSI-J-026867,1097-0207,GB,United Kingdom,openalex
+POSI-J-026868,1097-0096,US,United States,openalex
+POSI-J-026869,1095-9254,NL,Netherlands,openalex
+POSI-J-026870,1520-6033,US,United States,openalex
+POSI-J-026871,2694-6424,US,United States,openalex
+POSI-J-026872,2692-7691,US,United States,openalex
+POSI-J-026873,2626-1308,DE,Germany,openalex
+POSI-J-026874,2578-0727,US,United States,openalex
+POSI-J-026875,2577-6983,US,United States,openalex
+POSI-J-026876,2566-6223,DE,Germany,openalex
+POSI-J-026877,2351-9800,US,United States,openalex
+POSI-J-026878,2161-1874,US,United States,openalex
+POSI-J-026879,2090-4010,GB,United Kingdom,openalex
+POSI-J-026880,2050-4217,GB,United Kingdom,openalex
+POSI-J-026881,2047-6310,GB,United Kingdom,openalex
+POSI-J-026882,2047-2927,GB,United Kingdom,openalex
+POSI-J-026883,0261-510X,GB,United Kingdom,openalex
+POSI-J-026884,2042-5805,GB,United Kingdom,openalex
+POSI-J-026885,1950-6945,FR,France,openalex
+POSI-J-026886,1943-5193,US,United States,openalex
+POSI-J-026887,1932-8494,US,United States,openalex
+POSI-J-026888,1932-2062,US,United States,openalex
+POSI-J-026889,1873-5924,US,United States,openalex
+POSI-J-026890,1869-5868,DE,Germany,openalex
+POSI-J-026891,1756-9338,GB,United Kingdom,openalex
+POSI-J-026892,1755-0998,GB,United Kingdom,openalex
+POSI-J-026893,1752-7325,GB,United Kingdom,openalex
+POSI-J-026894,1752-248X,GB,United Kingdom,openalex
+POSI-J-026895,1752-0118,GB,United Kingdom,openalex
+POSI-J-026896,1751-228X,GB,United Kingdom,openalex
+POSI-J-026897,1748-5827,GB,United Kingdom,openalex
+POSI-J-026898,1747-4477,AU,Australia,openalex
+POSI-J-026899,1741-4288,GB,United Kingdom,openalex
+POSI-J-026900,1740-1461,GB,United Kingdom,openalex
+POSI-J-026901,1600-0722,GB,United Kingdom,openalex
+POSI-J-026902,1600-051X,GB,United Kingdom,openalex
+POSI-J-026903,1600-0501,GB,United Kingdom,openalex
+POSI-J-026904,1548-2634,US,United States,openalex
+POSI-J-026905,1548-1387,US,United States,openalex
+POSI-J-026906,1548-0585,US,United States,openalex
+POSI-J-026907,1544-8452,GB,United Kingdom,openalex
+POSI-J-026908,1541-1508,US,United States,openalex
+POSI-J-026909,1539-6975,US,United States,openalex
+POSI-J-026910,1532-7078,US,United States,openalex
+POSI-J-026911,1532-2149,GB,United Kingdom,openalex
+POSI-J-026912,1530-2415,US,United States,openalex
+POSI-J-026913,1526-4998,GB,United Kingdom,openalex
+POSI-J-026914,1523-536X,US,United States,openalex
+POSI-J-026915,1521-3986,DE,Germany,openalex
+POSI-J-026916,1520-6483,US,United States,openalex
+POSI-J-026917,1520-6378,US,United States,openalex
+POSI-J-026918,1520-6297,US,United States,openalex
+POSI-J-026919,1475-682X,US,United States,openalex
+POSI-J-026920,1475-6811,GB,United Kingdom,openalex
+POSI-J-026921,1474-919X,GB,United Kingdom,openalex
+POSI-J-026922,1473-4192,NO,Norway,openalex
+POSI-J-026923,1469-7580,GB,United Kingdom,openalex
+POSI-J-026924,1468-5957,GB,United Kingdom,openalex
+POSI-J-026925,1468-5930,GB,United Kingdom,openalex
+POSI-J-026926,1468-5922,GB,United Kingdom,openalex
+POSI-J-026927,1468-2338,GB,United Kingdom,openalex
+POSI-J-026928,1468-2273,GB,United Kingdom,openalex
+POSI-J-026929,1468-0491,GB,United Kingdom,openalex
+POSI-J-026930,1468-0114,GB,United Kingdom,openalex
+POSI-J-026931,1468-0092,GB,United Kingdom,openalex
+POSI-J-026932,1468-005X,GB,United Kingdom,openalex
+POSI-J-026933,1467-9833,US,United States,openalex
+POSI-J-026934,1467-9361,GB,United Kingdom,openalex
+POSI-J-026935,1467-8659,NL,Netherlands,openalex
+POSI-J-026936,1467-8454,GB,United Kingdom,openalex
+POSI-J-026937,1467-7679,GB,United Kingdom,openalex
+POSI-J-026938,1467-6419,GB,United Kingdom,openalex
+POSI-J-026939,1466-7657,GB,United Kingdom,openalex
+POSI-J-026940,1465-3362,GB,United Kingdom,openalex
+POSI-J-026941,1464-5491,GB,United Kingdom,openalex
+POSI-J-026942,1464-0597,GB,United Kingdom,openalex
+POSI-J-026943,1463-5224,GB,United Kingdom,openalex
+POSI-J-026944,1440-1681,GB,United Kingdom,openalex
+POSI-J-026945,1439-0396,DE,Germany,openalex
+POSI-J-026946,1439-0310,DE,Germany,openalex
+POSI-J-026947,1365-2818,GB,United Kingdom,openalex
+POSI-J-026948,1365-2745,GB,United Kingdom,openalex
+POSI-J-026949,1365-2400,GB,United Kingdom,openalex
+POSI-J-026950,1099-1476,DE,Germany,openalex
+POSI-J-026951,1099-131X,GB,United Kingdom,openalex
+POSI-J-026952,1099-1158,GB,United Kingdom,openalex
+POSI-J-026953,1099-1026,GB,United Kingdom,openalex
+POSI-J-026954,1098-2744,US,United States,openalex
+POSI-J-026955,1098-2736,US,United States,openalex
+POSI-J-026956,1098-2353,US,United States,openalex
+POSI-J-026957,1097-4687,US,United States,openalex
+POSI-J-026958,1097-458X,GB,United Kingdom,openalex
+POSI-J-026959,1097-0274,US,United States,openalex
+POSI-J-026960,1097-0266,US,United States,openalex
+POSI-J-026961,1097-0118,US,United States,openalex
+POSI-J-026962,1097-0037,US,United States,openalex
+POSI-J-026963,1467-9655,GB,United Kingdom,openalex
+POSI-J-026964,1097-461X,US,United States,openalex
+POSI-J-026965,1445-2197,GB,United Kingdom,openalex
+POSI-J-026966,1615-4169,DE,Germany,openalex
+POSI-J-026967,1469-185X,GB,United Kingdom,openalex
+POSI-J-026968,1465-1858,GB,United Kingdom,openalex
+POSI-J-026970,1751-7648,DE,Germany,openalex
+POSI-J-026971,1554-527X,US,United States,openalex
+POSI-J-026972,1526-4025,GB,United Kingdom,openalex
+POSI-J-026973,1520-6300,US,United States,openalex
+POSI-J-026974,1365-2702,GB,United Kingdom,openalex
+POSI-J-026975,1097-0088,GB,United Kingdom,openalex
+POSI-J-026976,2691-171X,US,United States,openalex
+POSI-J-026977,2629-2742,DE,Germany,openalex
+POSI-J-026978,2330-1643,US,United States,openalex
+POSI-J-026979,1934-6093,AU,Australia,openalex
+POSI-J-026980,1868-1751,DE,Germany,openalex
+POSI-J-026981,1863-2378,DE,Germany,openalex
+POSI-J-026982,1745-6584,US,United States,openalex
+POSI-J-026983,1743-7563,AU,Australia,openalex
+POSI-J-026984,1552-4930,US,United States,openalex
+POSI-J-026985,1552-4604,GB,United Kingdom,openalex
+POSI-J-026986,1531-0361,GB,United Kingdom,openalex
+POSI-J-026987,1526-100X,US,United States,openalex
+POSI-J-026988,1521-4109,DE,Germany,openalex
+POSI-J-026989,1478-596X,GB,United Kingdom,openalex
+POSI-J-026990,1475-4754,GB,United Kingdom,openalex
+POSI-J-026991,1468-232X,US,United States,openalex
+POSI-J-026992,1468-229X,GB,United Kingdom,openalex
+POSI-J-026993,1468-0394,GB,United Kingdom,openalex
+POSI-J-026994,1467-8691,GB,United Kingdom,openalex
+POSI-J-026995,1467-8586,GB,United Kingdom,openalex
+POSI-J-026996,1447-0349,AU,Australia,openalex
+POSI-J-026997,1439-4227,DE,Germany,issn_portal
+POSI-J-026998,1365-2796,GB,United Kingdom,openalex
+POSI-J-026999,1365-2567,GB,United Kingdom,openalex
+POSI-J-027000,1098-2299,US,United States,openalex
+POSI-J-027001,1098-1136,US,United States,openalex
+POSI-J-027002,1097-0126,US,United States,openalex
+POSI-J-027003,2162-6057,US,United States,openalex
+POSI-J-027004,2161-1912,US,United States,openalex
+POSI-J-027005,2052-6121,GB,United Kingdom,openalex
+POSI-J-027006,2049-4173,GB,United Kingdom,openalex
+POSI-J-027007,2041-1294,US,United States,openalex
+POSI-J-027008,2040-2309,GB,United Kingdom,openalex
+POSI-J-027009,1945-5100,US,United States,openalex
+POSI-J-027010,1943-278X,US,United States,openalex
+POSI-J-027011,1942-7611,US,United States,openalex
+POSI-J-027012,1941-2444,US,United States,openalex
+POSI-J-027013,1934-6638,US,United States,openalex
+POSI-J-027014,1932-1031,GB,United Kingdom,openalex
+POSI-J-027015,1911-3846,CA,Canada,openalex
+POSI-J-027016,1879-3479,US,United States,openalex
+POSI-J-027017,1862-8338,DE,Germany,openalex
+POSI-J-027018,1755-148X,GB,United Kingdom,openalex
+POSI-J-027019,1753-5131,GB,United Kingdom,openalex
+POSI-J-027020,1753-1411,GB,United Kingdom,openalex
+POSI-J-027021,1752-4598,GB,United Kingdom,openalex
+POSI-J-027022,1751-7893,GB,United Kingdom,openalex
+POSI-J-027023,0141-9854,GB,United Kingdom,issn_portal
+POSI-J-027024,1746-1561,US,United States,openalex
+POSI-J-027025,1746-1049,GB,United Kingdom,openalex
+POSI-J-027026,1745-7939,AU,Australia,openalex
+POSI-J-027027,1745-3984,GB,United Kingdom,openalex
+POSI-J-027028,1742-7363,GB,United Kingdom,openalex
+POSI-J-027029,1556-9187,GB,United Kingdom,openalex
+POSI-J-027030,1708-8208,CA,Canada,openalex
+POSI-J-027031,1681-4835,HK,Hong Kong,openalex
+POSI-J-027032,1617-7061,DE,Germany,openalex
+POSI-J-027033,1612-8869,DE,Germany,openalex
+POSI-J-027034,1558-9293,US,United States,openalex
+POSI-J-027035,1552-5015,US,United States,openalex
+POSI-J-027036,1549-8719,US,United States,openalex
+POSI-J-027037,1540-5885,US,United States,openalex
+POSI-J-027038,1539-6088,US,United States,openalex
+POSI-J-027039,1532-2998,US,United States,openalex
+POSI-J-027040,1529-8817,GB,United Kingdom,openalex
+POSI-J-027041,1525-139X,US,United States,openalex
+POSI-J-027042,1522-7219,GB,United Kingdom,issn_portal
+POSI-J-027043,1521-1878,US,United States,openalex
+POSI-J-027044,1520-6793,US,United States,openalex
+POSI-J-027045,1520-6564,US,United States,openalex
+POSI-J-027046,1471-0307,GB,United Kingdom,openalex
+POSI-J-027047,1468-2435,GB,United Kingdom,openalex
+POSI-J-027048,1468-0432,GB,United Kingdom,openalex
+POSI-J-027049,1468-0130,GB,United Kingdom,openalex
+POSI-J-027050,1468-0084,GB,United Kingdom,openalex
+POSI-J-027051,1467-9930,GB,United Kingdom,openalex
+POSI-J-027052,1467-9701,GB,United Kingdom,openalex
+POSI-J-027053,1467-9507,GB,United Kingdom,openalex
+POSI-J-027054,1467-9450,GB,United Kingdom,openalex
+POSI-J-027055,1467-9310,GB,United Kingdom,openalex
+POSI-J-027056,1467-9221,US,United States,openalex
+POSI-J-027057,1467-9205,GB,United Kingdom,openalex
+POSI-J-027058,1467-8535,GB,United Kingdom,openalex
+POSI-J-027059,1467-8268,GB,United Kingdom,openalex
+POSI-J-027060,0001-3072,AU,Australia,issn_portal
+POSI-J-027061,1465-3435,GB,United Kingdom,openalex
+POSI-J-027062,1442-2018,AU,Australia,openalex
+POSI-J-027063,1440-1843,AU,Australia,openalex
+POSI-J-027064,1440-1800,AU,Australia,openalex
+POSI-J-027065,1399-3046,US,United States,openalex
+POSI-J-027066,1365-3083,GB,United Kingdom,openalex
+POSI-J-027067,1365-3059,GB,United Kingdom,openalex
+POSI-J-027068,1365-2842,GB,United Kingdom,openalex
+POSI-J-027069,1365-2427,GB,United Kingdom,openalex
+POSI-J-027070,0143-6570,GB,United Kingdom,issn_portal
+POSI-J-027071,1099-1131,GB,United Kingdom,openalex
+POSI-J-027072,1099-1115,US,United States,openalex
+POSI-J-027073,1099-0909,GB,United Kingdom,openalex
+POSI-J-027074,1099-0860,GB,United Kingdom,openalex
+POSI-J-027075,1099-0739,GB,United Kingdom,openalex
+POSI-J-027076,1098-240X,US,United States,openalex
+POSI-J-027077,1098-2302,US,United States,openalex
+POSI-J-027078,1098-1063,US,United States,openalex
+POSI-J-027079,1097-4660,GB,United Kingdom,openalex
+POSI-J-027080,1097-4598,US,United States,openalex
+POSI-J-027081,1097-0355,US,United States,openalex
+POSI-J-027082,1097-024X,GB,United Kingdom,openalex
+POSI-J-027083,2042-7670,US,United States,openalex
+POSI-J-027084,1399-3062,DK,Denmark,openalex
+POSI-J-027085,2199-692X,DE,Germany,openalex
+POSI-J-027086,1872-034X,NL,Netherlands,openalex
+POSI-J-027087,1365-2788,GB,United Kingdom,openalex
+POSI-J-027088,1096-9896,GB,United Kingdom,openalex
+POSI-J-027089,1935-9780,US,United States,openalex
+POSI-J-027090,1557-0681,GB,United Kingdom,openalex
+POSI-J-027091,2151-4658,US,United States,openalex
+POSI-J-027092,1939-3806,US,United States,openalex
+POSI-J-027093,1937-2817,US,United States,openalex
+POSI-J-027094,1756-1051,SE,Sweden,openalex
+POSI-J-027095,1749-818X,GB,United Kingdom,openalex
+POSI-J-027096,1708-945X,CA,Canada,openalex
+POSI-J-027097,1477-9730,GB,United Kingdom,openalex
+POSI-J-027098,1467-999X,IT,Italy,openalex
+POSI-J-027099,1439-0418,DE,Germany,openalex
+POSI-J-027100,1365-2583,GB,United Kingdom,openalex
+POSI-J-027101,1097-0134,US,United States,openalex
+POSI-J-027102,2475-5389,US,United States,openalex
+POSI-J-027103,2472-5390,US,United States,openalex
+POSI-J-027104,2152-3878,GB,United Kingdom,openalex
+POSI-J-027105,1939-5086,US,United States,openalex
+POSI-J-027106,1936-0592,GB,United Kingdom,openalex
+POSI-J-027107,1875-8630,GB,United Kingdom,openalex
+POSI-J-027108,1873-474X,GB,United Kingdom,openalex
+POSI-J-027109,1867-3899,DE,Germany,openalex
+POSI-J-027110,1758-0854,GB,United Kingdom,openalex
+POSI-J-027111,1747-6593,GB,United Kingdom,openalex
+POSI-J-027112,1744-7917,AU,Australia,openalex
+POSI-J-027113,1744-7348,GB,United Kingdom,openalex
+POSI-J-027114,1744-313X,GB,United Kingdom,openalex
+POSI-J-027115,1570-7458,GB,United Kingdom,openalex
+POSI-J-027116,1548-1352,US,United States,openalex
+POSI-J-027117,1545-7249,US,United States,openalex
+POSI-J-027118,1542-7854,US,United States,openalex
+POSI-J-027119,1540-6288,US,United States,openalex
+POSI-J-027120,1540-6229,GB,United Kingdom,openalex
+POSI-J-027121,1528-0691,US,United States,openalex
+POSI-J-027122,1479-828X,AU,Australia,openalex
+POSI-J-027123,1475-5661,GB,United Kingdom,openalex
+POSI-J-027124,1475-4991,GB,United Kingdom,openalex
+POSI-J-027125,1469-2120,GB,United Kingdom,openalex
+POSI-J-027126,1468-3156,GB,United Kingdom,openalex
+POSI-J-027127,1468-036X,GB,United Kingdom,openalex
+POSI-J-027128,1468-0025,GB,United Kingdom,openalex
+POSI-J-027129,1467-8578,GB,United Kingdom,openalex
+POSI-J-027130,1467-8543,GB,United Kingdom,openalex
+POSI-J-027131,1467-629X,AU,Australia,openalex
+POSI-J-027132,1461-9563,GB,United Kingdom,openalex
+POSI-J-027133,1440-1703,JP,Japan,openalex
+POSI-J-027134,1365-3091,GB,United Kingdom,openalex
+POSI-J-027135,0307-6946,GB,United Kingdom,issn_portal
+POSI-J-027136,1099-1514,GB,United Kingdom,openalex
+POSI-J-027137,1099-1077,GB,United Kingdom,openalex
+POSI-J-027138,1099-0992,GB,United Kingdom,openalex
+POSI-J-027139,1097-0258,US,United States,openalex
+POSI-J-027140,1556-7591,US,United States,openalex
+POSI-J-027141,1556-7583,US,United States,openalex
+POSI-J-027142,1553-2712,US,United States,openalex
+POSI-J-027143,1099-1565,GB,United Kingdom,openalex
+POSI-J-027144,1552-4965,US,United States,openalex
+POSI-J-027145,1532-7663,NL,Netherlands,openalex
+POSI-J-027146,1600-0528,GB,United Kingdom,openalex
+POSI-J-027147,1536-7150,US,United States,openalex
+POSI-J-027148,1475-6773,GB,United Kingdom,openalex
+POSI-J-027149,1467-839X,GB,United Kingdom,openalex
+POSI-J-027150,1467-789X,GB,United Kingdom,openalex
+POSI-J-027151,1440-1746,GB,United Kingdom,openalex
+POSI-J-027152,1099-1417,GB,United Kingdom,openalex
+POSI-J-027153,1099-0836,GB,United Kingdom,openalex
+POSI-J-027154,2049-6613,GB,United Kingdom,openalex
+POSI-J-027155,2040-7947,GB,United Kingdom,openalex
+POSI-J-027156,1932-2143,GB,United Kingdom,openalex
+POSI-J-027158,1749-771X,GB,United Kingdom,openalex
+POSI-J-027159,1741-6612,GB,United Kingdom,openalex
+POSI-J-027160,1600-0765,DK,Denmark,openalex
+POSI-J-027161,1573-3599,US,United States,openalex
+POSI-J-027162,1477-9552,GB,United Kingdom,openalex
+POSI-J-027163,1440-0960,AU,Australia,openalex
+POSI-J-027164,1365-3113,GB,United Kingdom,openalex
+POSI-J-027165,1365-277X,GB,United Kingdom,openalex
+POSI-J-027166,0140-7775,GB,United Kingdom,issn_portal
+POSI-J-027167,1099-0801,GB,United Kingdom,openalex
+POSI-J-027168,1096-9934,US,United States,openalex
+POSI-J-027170,2577-0470,US,United States,openalex
+POSI-J-027171,2201-1617,AU,Australia,openalex
+POSI-J-027172,2196-9744,DE,Germany,openalex
+POSI-J-027173,2192-6506,DE,Germany,openalex
+POSI-J-027174,2044-8333,GB,United Kingdom,openalex
+POSI-J-027175,1948-4682,US,United States,openalex
+POSI-J-027176,1936-2714,US,United States,openalex
+POSI-J-027177,1930-739X,US,United States,openalex
+POSI-J-027178,1813-6982,ZA,South Africa,openalex
+POSI-J-027179,1759-1961,US,United States,openalex
+POSI-J-027180,1755-618X,US,United States,openalex
+POSI-J-027181,1754-9469,GB,United Kingdom,openalex
+POSI-J-027182,1745-4603,GB,United Kingdom,openalex
+POSI-J-027183,1741-5446,US,United States,openalex
+POSI-J-027185,1615-6854,DE,Germany,openalex
+POSI-J-027186,1600-0579,GB,United Kingdom,openalex
+POSI-J-027187,1600-0560,GB,United Kingdom,openalex
+POSI-J-027188,1573-6598,NL,Netherlands,openalex
+POSI-J-027189,1555-2934,US,United States,openalex
+POSI-J-027190,1541-0072,US,United States,openalex
+POSI-J-027191,1540-6385,US,United States,openalex
+POSI-J-027192,1539-3429,NL,Netherlands,openalex
+POSI-J-027193,1539-1612,GB,United Kingdom,openalex
+POSI-J-027194,1538-4616,US,United States,openalex
+POSI-J-027195,1532-7795,US,United States,openalex
+POSI-J-027196,1532-1096,US,United States,openalex
+POSI-J-027197,1525-1594,US,United States,openalex
+POSI-J-027198,1522-2608,DE,Germany,openalex
+POSI-J-027199,1521-3781,DE,Germany,openalex
+POSI-J-027200,1472-8206,GB,United Kingdom,openalex
+POSI-J-027201,1471-6712,GB,United Kingdom,openalex
+POSI-J-027202,1470-8744,US,United States,openalex
+POSI-J-027203,1468-2494,GB,United Kingdom,openalex
+POSI-J-027204,1468-2257,US,United States,openalex
+POSI-J-027205,1468-0424,GB,United Kingdom,openalex
+POSI-J-027206,1468-0416,US,United States,openalex
+POSI-J-027207,1468-0343,GB,United Kingdom,openalex
+POSI-J-027208,1467-9922,US,United States,openalex
+POSI-J-027209,1467-9914,GB,United Kingdom,openalex
+POSI-J-027210,1467-9779,US,United States,openalex
+POSI-J-027211,1467-9663,GB,United Kingdom,openalex
+POSI-J-027212,1467-9604,GB,United Kingdom,openalex
+POSI-J-027213,1467-9442,GB,United Kingdom,openalex
+POSI-J-027214,1467-9337,GB,United Kingdom,openalex
+POSI-J-027215,1467-8497,AU,Australia,openalex
+POSI-J-027216,1440-1835,AU,Australia,openalex
+POSI-J-027217,1440-1711,AU,Australia,openalex
+POSI-J-027218,1440-1630,AU,Australia,openalex
+POSI-J-027219,1438-390X,JP,Japan,openalex
+POSI-J-027220,1365-2885,GB,United Kingdom,openalex
+POSI-J-027221,1365-2753,GB,United Kingdom,openalex
+POSI-J-027222,1365-2419,GB,United Kingdom,openalex
+POSI-J-027223,1099-1727,GB,United Kingdom,openalex
+POSI-J-027224,1099-1522,GB,United Kingdom,openalex
+POSI-J-027225,1099-1387,US,United States,openalex
+POSI-J-027226,1099-1123,US,United States,openalex
+POSI-J-027227,1099-1050,US,United States,openalex
+POSI-J-027228,1099-1034,GB,United Kingdom,openalex
+POSI-J-027229,1099-1018,GB,United Kingdom,openalex
+POSI-J-027230,1098-1101,US,United States,openalex
+POSI-J-027231,1097-007X,GB,United Kingdom,openalex
+POSI-J-027232,1096-9918,US,United States,openalex
+POSI-J-027233,2325-8616,US,United States,openalex
+POSI-J-027234,2325-8578,US,United States,openalex
+POSI-J-027235,2325-8624,US,United States,openalex
+POSI-J-027236,2325-8586,US,United States,openalex
+POSI-J-027237,1540-9309,US,United States,openalex
+POSI-J-027238,1758-2229,US,United States,openalex
+POSI-J-027239,1521-4079,DE,Germany,openalex
+POSI-J-027240,1469-1809,GB,United Kingdom,openalex
+POSI-J-027241,1099-159X,GB,United Kingdom,openalex
+POSI-J-027242,2044-8287,GB,United Kingdom,openalex
+POSI-J-027243,1943-3670,US,United States,openalex
+POSI-J-027244,1867-0539,DE,Germany,openalex
+POSI-J-027245,1467-6486,GB,United Kingdom,openalex
+POSI-J-027246,1439-0523,DE,Germany,openalex
+POSI-J-027247,2327-6096,US,United States,openalex
+POSI-J-027248,2161-1920,US,United States,openalex
+POSI-J-027249,1873-0604,NL,Netherlands,openalex
+POSI-J-027250,1863-0669,DE,Germany,openalex
+POSI-J-027251,1755-053X,US,United States,openalex
+POSI-J-027252,1747-0080,GB,United Kingdom,openalex
+POSI-J-027253,1744-697X,GB,United Kingdom,openalex
+POSI-J-027254,1741-4369,GB,United Kingdom,openalex
+POSI-J-027255,1741-3729,US,United States,openalex
+POSI-J-027256,1741-1130,GB,United Kingdom,openalex
+POSI-J-027257,1600-065X,US,United States,openalex
+POSI-J-027258,1573-2770,NL,Netherlands,openalex
+POSI-J-027259,1548-1409,US,United States,openalex
+POSI-J-027260,1548-744X,US,United States,openalex
+POSI-J-027261,1548-1425,US,United States,openalex
+POSI-J-027262,1532-849X,US,United States,openalex
+POSI-J-027263,1475-097X,GB,United Kingdom,openalex
+POSI-J-027264,1471-8847,GB,United Kingdom,openalex
+POSI-J-027265,1469-3704,GB,United Kingdom,openalex
+POSI-J-027266,1468-2362,GB,United Kingdom,openalex
+POSI-J-027267,1468-2354,US,United States,openalex
+POSI-J-027268,1467-9469,SE,Sweden,openalex
+POSI-J-027269,1467-9329,GB,United Kingdom,openalex
+POSI-J-027270,1467-8330,GB,United Kingdom,openalex
+POSI-J-027271,1467-7687,GB,United Kingdom,openalex
+POSI-J-027272,1466-822X,GB,United Kingdom,openalex
+POSI-J-027273,1365-2826,GB,United Kingdom,openalex
+POSI-J-027274,1365-2494,GB,United Kingdom,openalex
+POSI-J-027275,1365-2478,GB,United Kingdom,openalex
+POSI-J-027276,1365-2362,GB,United Kingdom,openalex
+POSI-J-027277,1365-2303,GB,United Kingdom,openalex
+POSI-J-027278,1346-8138,AU,Australia,openalex
+POSI-J-027279,1099-1204,GB,United Kingdom,openalex
+POSI-J-027280,1097-4539,GB,United Kingdom,openalex
+POSI-J-027281,1097-0061,GB,United Kingdom,openalex
+POSI-J-027282,1949-3215,US,United States,openalex
+POSI-J-027283,1099-0682,DE,Germany,openalex
+POSI-J-027284,1556-7575,US,United States,openalex
+POSI-J-027285,1468-0378,GB,United Kingdom,openalex
+POSI-J-027286,1468-5884,GB,United Kingdom,openalex
+POSI-J-027288,1949-3533,US,United States,openalex
+POSI-J-027289,2575-0356,US,United States,openalex
+POSI-J-027290,2572-3170,US,United States,openalex
+POSI-J-027291,2475-6725,GB,United Kingdom,openalex
+POSI-J-027292,2471-5646,US,United States,openalex
+POSI-J-027293,2380-6567,US,United States,openalex
+POSI-J-027294,0738-4602,US,United States,openalex
+POSI-J-027295,2169-8996,US,United States,openalex
+POSI-J-027296,2059-1101,GB,United Kingdom,openalex
+POSI-J-027297,2044-8260,GB,United Kingdom,openalex
+POSI-J-027298,2040-5804,GB,United Kingdom,openalex
+POSI-J-027299,1942-4795,US,United States,openalex
+POSI-J-027300,1834-7819,AU,Australia,openalex
+POSI-J-027301,1748-5991,AU,Australia,openalex
+POSI-J-027302,1745-6606,US,United States,openalex
+POSI-J-027303,1745-3992,GB,United Kingdom,openalex
+POSI-J-027304,1742-7843,GB,United Kingdom,openalex
+POSI-J-027305,1741-2358,GB,United Kingdom,openalex
+POSI-J-027306,1556-6978,US,United States,openalex
+POSI-J-027307,1552-4876,US,United States,openalex
+POSI-J-027308,1550-7408,US,United States,openalex
+POSI-J-027309,1537-2537,US,United States,openalex
+POSI-J-027310,1530-9134,US,United States,openalex
+POSI-J-027311,1478-3231,GB,United Kingdom,openalex
+POSI-J-027312,1475-679X,GB,United Kingdom,openalex
+POSI-J-027313,1475-1305,GB,United Kingdom,openalex
+POSI-J-027315,1463-1652,GB,United Kingdom,openalex
+POSI-J-027316,1467-9795,GB,United Kingdom,openalex
+POSI-J-027317,1467-8438,GB,United Kingdom,openalex
+POSI-J-027318,1467-646X,GB,United Kingdom,openalex
+POSI-J-027319,1440-1827,AU,Australia,openalex
+POSI-J-027320,1440-1789,AU,Australia,openalex
+POSI-J-027321,1439-0388,DE,Germany,openalex
+POSI-J-027322,1365-2516,GB,United Kingdom,openalex
+POSI-J-027323,1099-1263,GB,United Kingdom,openalex
+POSI-J-027324,1099-0968,GB,United Kingdom,openalex
+POSI-J-027325,1098-2418,US,United States,openalex
+POSI-J-027326,1097-4601,US,United States,openalex
+POSI-J-027327,1096-0031,US,United States,openalex
+POSI-J-027328,1949-3207,US,United States,openalex
+POSI-J-027329,1945-6239,US,United States,openalex
+POSI-J-027330,2692-3823,US,United States,openalex
+POSI-J-027331,2153-9588,US,United States,openalex
+POSI-J-027332,2044-8317,GB,United Kingdom,openalex
+POSI-J-027333,1748-1716,GB,United Kingdom,openalex
+POSI-J-027334,1600-9657,DK,Denmark,openalex
+POSI-J-027335,1476-5829,GB,United Kingdom,openalex
+POSI-J-027336,1468-0300,IT,Italy,openalex
+POSI-J-027337,1365-3121,GB,United Kingdom,openalex
+POSI-J-027338,1881-4204,AU,Australia,openalex
+POSI-J-027339,1757-7799,US,United States,openalex
+POSI-J-027340,1756-5391,GB,United Kingdom,issn_portal
+POSI-J-027341,1751-908X,FR,France,openalex
+POSI-J-027342,1748-6653,GB,United Kingdom,openalex
+POSI-J-027343,1745-5871,GB,United Kingdom,openalex
+POSI-J-027344,1740-4762,GB,United Kingdom,openalex
+POSI-J-027345,1573-7861,NL,Netherlands,openalex
+POSI-J-027346,1541-5856,US,United States,openalex
+POSI-J-027347,1532-950X,GB,United Kingdom,openalex
+POSI-J-027348,1471-2857,GB,United Kingdom,openalex
+POSI-J-027349,1468-5906,US,United States,openalex
+POSI-J-027350,1467-9787,US,United States,openalex
+POSI-J-027351,1467-8500,AU,Australia,openalex
+POSI-J-027352,1467-8462,GB,United Kingdom,openalex
+POSI-J-027353,1467-2979,GB,United Kingdom,openalex
+POSI-J-027354,1463-6395,GB,United Kingdom,openalex
+POSI-J-027355,1365-3180,GB,United Kingdom,openalex
+POSI-J-027356,1365-2907,GB,United Kingdom,openalex
+POSI-J-027357,1099-1689,GB,United Kingdom,openalex
+POSI-J-027358,1099-128X,GB,United Kingdom,openalex
+POSI-J-027359,1099-1190,GB,United Kingdom,openalex
+POSI-J-027360,2051-5545,IT,Italy,openalex
+POSI-J-027361,1949-3193,US,United States,openalex
+POSI-J-027362,1542-7862,US,United States,openalex
+POSI-J-027363,1752-1688,US,United States,openalex
+POSI-J-027364,1475-4762,GB,United Kingdom,openalex
+POSI-J-027365,1941-2452,US,United States,openalex
+POSI-J-027366,1742-7924,GB,United Kingdom,openalex
+POSI-J-027367,1098-2361,US,United States,openalex
+POSI-J-027368,2168-9830,US,United States,openalex
+POSI-J-027369,2090-133X,GB,United Kingdom,openalex
+POSI-J-027370,2044-8341,GB,United Kingdom,openalex
+POSI-J-027371,2044-8295,GB,United Kingdom,openalex
+POSI-J-027373,1756-2589,US,United States,openalex
+POSI-J-027374,1744-6171,GB,United Kingdom,openalex
+POSI-J-027375,1687-8469,GB,United Kingdom,openalex
+POSI-J-027376,1600-0684,US,United States,openalex
+POSI-J-027377,1574-0862,NL,Netherlands,openalex
+POSI-J-027378,1520-6505,US,United States,openalex
+POSI-J-027379,1468-2451,GB,United Kingdom,openalex
+POSI-J-027380,1468-0408,GB,United Kingdom,openalex
+POSI-J-027381,1467-9485,GB,United Kingdom,openalex
+POSI-J-027382,1467-9477,GB,United Kingdom,openalex
+POSI-J-027383,1099-162X,GB,United Kingdom,openalex
+POSI-J-027384,1097-0312,US,United States,openalex
+POSI-J-027385,1520-636X,US,United States,openalex
+POSI-J-027386,1468-0009,US,United States,openalex
+POSI-J-027387,2769-1357,US,United States,openalex
+POSI-J-027388,2205-0140,AU,Australia,openalex
+POSI-J-027389,1751-9020,GB,United Kingdom,openalex
+POSI-J-027390,1751-9004,GB,United Kingdom,openalex
+POSI-J-027391,1744-1633,GB,United Kingdom,openalex
+POSI-J-027392,1600-0757,GB,United Kingdom,openalex
+POSI-J-027393,1600-0633,GB,United Kingdom,openalex
+POSI-J-027394,1541-7808,GB,United Kingdom,openalex
+POSI-J-027395,1522-2624,DE,Germany,openalex
+POSI-J-027396,1478-4408,GB,United Kingdom,openalex
+POSI-J-027397,1468-2370,GB,United Kingdom,openalex
+POSI-J-027399,1445-6664,AU,Australia,openalex
+POSI-J-027400,1440-172X,AU,Australia,openalex
+POSI-J-027401,1099-1743,US,United States,openalex
+POSI-J-027402,1099-078X,GB,United Kingdom,openalex
+POSI-J-027403,1943-7587,US,United States,openalex
+POSI-J-027404,1530-8286,US,United States,openalex
+POSI-J-027405,1556-7567,US,United States,openalex
+POSI-J-027406,1439-0329,DE,Germany,openalex
+POSI-J-027407,1439-037X,DE,Germany,openalex
+POSI-J-027408,1471-3802,GB,United Kingdom,openalex
+POSI-J-027409,1748-0361,US,United States,openalex
+POSI-J-027410,1556-6676,US,United States,openalex
+POSI-J-027411,0036-0112,US,United States,openalex
+POSI-J-027412,1542-734X,US,United States,openalex
+POSI-J-027413,1467-8489,GB,United Kingdom,openalex
+POSI-J-027414,2769-2485,US,United States,openalex
+POSI-J-027415,2367-0932,DE,Germany,openalex
+POSI-J-027416,2330-8516,US,United States,openalex
+POSI-J-027417,2168-8281,US,United States,openalex
+POSI-J-027418,2153-960X,US,United States,openalex
+POSI-J-027420,2050-0394,GB,United Kingdom,openalex
+POSI-J-027421,1938-3703,US,United States,openalex
+POSI-J-027422,1752-0606,GB,United Kingdom,openalex
+POSI-J-027423,1748-7692,US,United States,openalex
+POSI-J-027424,1601-5037,GB,United Kingdom,openalex
+POSI-J-027425,1556-3537,US,United States,openalex
+POSI-J-027426,1544-4767,GB,United Kingdom,openalex
+POSI-J-027427,1540-5931,GB,United Kingdom,openalex
+POSI-J-027428,1520-6610,US,United States,openalex
+POSI-J-027429,1467-3010,GB,United Kingdom,openalex
+POSI-J-027430,1471-0366,GB,United Kingdom,openalex
+POSI-J-027431,1468-2419,GB,United Kingdom,openalex
+POSI-J-027432,1468-0068,US,United States,openalex
+POSI-J-027433,0960-1627,GB,United Kingdom,issn_portal
+POSI-J-027434,1467-9817,GB,United Kingdom,openalex
+POSI-J-027435,1467-9574,NL,Netherlands,openalex
+POSI-J-027436,1467-8594,US,United States,openalex
+POSI-J-027437,1467-8373,US,United States,openalex
+POSI-J-027438,1365-2443,GB,United Kingdom,openalex
+POSI-J-027439,1348-0421,JP,Japan,openalex
+POSI-J-027440,1088-4963,US,United States,openalex
+POSI-J-027441,2155-6458,US,United States,openalex
+POSI-J-027442,1529-9163,US,United States,openalex
+POSI-J-027444,2055-2335,AU,Australia,openalex
+POSI-J-027445,1759-3441,AU,Australia,openalex
+POSI-J-027446,1753-0237,GB,United Kingdom,openalex
+POSI-J-027447,1747-1346,US,United States,openalex
+POSI-J-027448,0360-4918,GB,United Kingdom,openalex
+POSI-J-027449,1600-0471,GB,United Kingdom,openalex
+POSI-J-027450,1557-7015,US,United States,openalex
+POSI-J-027451,1525-1314,GB,United Kingdom,openalex
+POSI-J-027452,1467-8705,GB,United Kingdom,openalex
+POSI-J-027453,1467-842X,GB,United Kingdom,openalex
+POSI-J-027454,1442-1984,JP,Japan,openalex
+POSI-J-027455,1098-2272,US,United States,openalex
+POSI-J-027456,1468-0254,GB,United Kingdom,openalex
+POSI-J-027457,1099-1328,GB,United Kingdom,openalex
+POSI-J-027458,1520-6831,US,United States,openalex
+POSI-J-027459,1475-3588,GB,United Kingdom,openalex
+POSI-J-027460,1399-5618,GB,United Kingdom,openalex
+POSI-J-027461,2639-5355,US,United States,openalex
+POSI-J-027462,2314-5757,GB,United Kingdom,openalex
+POSI-J-027463,2044-8325,GB,United Kingdom,openalex
+POSI-J-027464,1944-2866,US,United States,openalex
+POSI-J-027465,1662-6370,GB,United Kingdom,openalex
+POSI-J-027466,1525-1446,US,United States,openalex
+POSI-J-027467,1525-142X,US,United States,openalex
+POSI-J-027468,1521-4117,DE,Germany,openalex
+POSI-J-027469,1521-186X,US,United States,openalex
+POSI-J-027470,1520-6858,US,United States,openalex
+POSI-J-027471,1520-6629,US,United States,openalex
+POSI-J-027472,1477-4658,GB,United Kingdom,openalex
+POSI-J-027473,1099-081X,GB,United Kingdom,openalex
+POSI-J-027474,1098-2426,US,United States,openalex
+POSI-J-027475,1467-8675,GB,United Kingdom,openalex
+POSI-J-027476,2163-0097,US,United States,openalex
+POSI-J-027477,1839-4655,AU,Australia,openalex
+POSI-J-027479,1935-262X,US,United States,openalex
+POSI-J-027480,1932-1872,US,United States,openalex
+POSI-J-027481,1873-961X,NL,Netherlands,openalex
+POSI-J-027482,1835-2561,AU,Australia,openalex
+POSI-J-027483,1540-4609,US,United States,openalex
+POSI-J-027484,1469-1795,GB,United Kingdom,openalex
+POSI-J-027485,1467-9809,AU,Australia,openalex
+POSI-J-027486,1440-1584,AU,Australia,openalex
+POSI-J-027487,1365-2613,GB,United Kingdom,openalex
+POSI-J-027488,1175-8643,NZ,New Zealand,openalex
+POSI-J-027489,1943-8001,US,United States,openalex
+POSI-J-027490,1943-7552,US,United States,openalex
+POSI-J-027491,1943-7560,US,United States,openalex
+POSI-J-027492,1944-9720,US,United States,openalex
+POSI-J-027493,1744-7976,CA,Canada,openalex
+POSI-J-027494,1533-8665,US,United States,openalex
+POSI-J-027495,1469-896X,GB,United Kingdom,openalex
+POSI-J-027496,1365-2338,GB,United Kingdom,openalex
+POSI-J-027497,2637-403X,US,United States,openalex
+POSI-J-027498,1931-2393,US,United States,openalex
+POSI-J-027499,1755-6686,FR,France,openalex
+POSI-J-027500,1754-0208,GB,United Kingdom,openalex
+POSI-J-027502,1548-1492,US,United States,openalex
+POSI-J-027503,1540-5850,US,United States,openalex
+POSI-J-027504,1526-968X,US,United States,openalex
+POSI-J-027505,1468-2389,GB,United Kingdom,openalex
+POSI-J-027506,1467-8411,AU,Australia,openalex
+POSI-J-027507,1099-1298,GB,United Kingdom,openalex
+POSI-J-027508,1552-3934,US,United States,openalex
+POSI-J-027509,1759-6831,CN,China,openalex
+POSI-J-027510,1520-6548,US,United States,openalex
+POSI-J-027511,2052-1758,GB,United Kingdom,openalex
+POSI-J-027512,1939-9162,US,United States,openalex
+POSI-J-027513,1744-1722,GB,United Kingdom,openalex
+POSI-J-027514,1476-8070,GB,United Kingdom,openalex
+POSI-J-027515,1467-9523,NL,Netherlands,openalex
+POSI-J-027516,1365-2915,GB,United Kingdom,openalex
+POSI-J-027517,1099-0798,GB,United Kingdom,openalex
+POSI-J-027518,2573-8615,US,United States,openalex
+POSI-J-027519,1521-0391,US,United States,openalex
+POSI-J-027520,1175-8783,NZ,New Zealand,openalex
+POSI-J-027521,2158-1592,US,United States,openalex
+POSI-J-027523,1748-3131,AU,Australia,openalex
+POSI-J-027524,1747-1796,GB,United Kingdom,openalex
+POSI-J-027525,1475-5890,GB,United Kingdom,openalex
+POSI-J-027526,1475-4967,GB,United Kingdom,openalex
+POSI-J-027527,1365-3032,GB,United Kingdom,openalex
+POSI-J-027528,1097-0053,US,United States,openalex
+POSI-J-027529,1878-0369,NL,Netherlands,openalex
+POSI-J-027530,1175-8805,GB,United Kingdom,openalex
+POSI-J-027531,1944-8201,US,United States,openalex
+POSI-J-027532,1748-3743,GB,United Kingdom,openalex
+POSI-J-027533,1741-4520,JP,Japan,openalex
+POSI-J-027534,1099-1530,GB,United Kingdom,openalex
+POSI-J-027535,1175-8791,NZ,New Zealand,openalex
+POSI-J-027537,2054-6750,AU,Australia,openalex
+POSI-J-027538,1744-1714,US,United States,openalex
+POSI-J-027539,1558-9307,US,United States,openalex
+POSI-J-027540,1542-0981,GB,United Kingdom,openalex
+POSI-J-027541,1540-5982,CA,Canada,openalex
+POSI-J-027542,1945-6247,US,United States,openalex
+POSI-J-027543,1556-7532,US,United States,openalex
+POSI-J-027545,1467-9191,US,United States,openalex
+POSI-J-027546,1098-2752,US,United States,openalex
+POSI-J-027547,2169-9356,US,United States,openalex
+POSI-J-027548,2169-9100,US,United States,openalex
+POSI-J-027549,2169-9011,US,United States,openalex
+POSI-J-027550,2169-8961,US,United States,openalex
+POSI-J-027551,2041-6156,GB,United Kingdom,openalex
+POSI-J-027552,1944-9224,US,United States,openalex
+POSI-J-027553,1938-5455,US,United States,openalex
+POSI-J-027554,1936-2706,US,United States,openalex
+POSI-J-027555,1749-8171,GB,United Kingdom,openalex
+POSI-J-027556,1747-9991,GB,United Kingdom,openalex
+POSI-J-027557,1687-9333,GB,United Kingdom,openalex
+POSI-J-027558,1540-5907,US,United States,openalex
+POSI-J-027559,1478-0542,GB,United Kingdom,openalex
+POSI-J-027560,1175-8899,GB,United Kingdom,openalex
+POSI-J-027561,1945-6263,US,United States,openalex
+POSI-J-027562,0004-8992,AU,Australia,issn_portal
+POSI-J-027563,1911-3838,CA,Canada,openalex
+POSI-J-027564,1753-8424,GB,United Kingdom,openalex
+POSI-J-027565,0105-7510,US,United States,issn_portal
+POSI-J-027566,2572-4525,US,United States,openalex
+POSI-J-027567,2169-9402,US,United States,openalex
+POSI-J-027568,2169-9291,US,United States,openalex
+POSI-J-027569,1944-9194,US,United States,openalex
+POSI-J-027570,1468-2443,GB,United Kingdom,openalex
+POSI-J-027571,1099-1697,GB,United Kingdom,openalex
+POSI-J-027572,1098-2787,US,United States,openalex
+POSI-J-027573,1467-8322,GB,United Kingdom,openalex
+POSI-J-027574,1531-5355,US,United States,openalex
+POSI-J-027575,1175-8821,GB,United Kingdom,openalex
+POSI-J-027576,2573-5152,US,United States,openalex
+POSI-J-027577,1932-863X,GB,United Kingdom,openalex
+POSI-J-027578,1754-7121,GB,United Kingdom,openalex
+POSI-J-027579,1748-8583,GB,United Kingdom,openalex
+POSI-J-027580,1744-6570,GB,United Kingdom,openalex
+POSI-J-027581,1552-485X,US,United States,openalex
+POSI-J-027582,1099-0771,GB,United Kingdom,openalex
+POSI-J-027583,1521-3900,DE,Germany,openalex
+POSI-J-027584,1467-9418,GB,United Kingdom,openalex
+POSI-J-027585,1365-2028,GB,United Kingdom,openalex
+POSI-J-027586,1468-0270,GB,United Kingdom,openalex
+POSI-J-027587,2572-8288,VN,Vietnam,openalex
+POSI-J-027588,1755-6724,GB,United Kingdom,openalex
+POSI-J-027589,1468-0386,GB,United Kingdom,openalex
+POSI-J-027590,1521-3811,US,United States,openalex
+POSI-J-027592,1865-7389,DE,Germany,openalex
+POSI-J-027593,0264-2824,GB,United Kingdom,issn_portal
+POSI-J-027594,1437-0980,DE,Germany,openalex
+POSI-J-027595,1098-2264,US,United States,openalex
+POSI-J-027596,2156-4868,US,United States,openalex
+POSI-J-027598,1522-2454,DE,Germany,openalex
+POSI-J-027599,1175-8775,NZ,New Zealand,openalex
+POSI-J-027600,1460-244X,GB,United Kingdom,openalex
+POSI-J-027601,2166-3327,US,United States,openalex
+POSI-J-027602,2059-3031,GB,United Kingdom,openalex
+POSI-J-027603,0040-5825,SE,Sweden,openalex
+POSI-J-027604,1745-9125,GB,United Kingdom,openalex
+POSI-J-027605,1521-3870,DE,Germany,openalex
+POSI-J-027606,2637-7489,US,United States,openalex
+POSI-J-027607,1938-3657,US,United States,openalex
+POSI-J-027608,2688-8939,US,United States,openalex
+POSI-J-027609,1768-322X,US,United States,openalex
+POSI-J-027610,1540-5915,US,United States,openalex
+POSI-J-027611,1467-9841,GB,United Kingdom,openalex
+POSI-J-027612,1099-1107,CA,Canada,openalex
+POSI-J-027613,1944-799X,US,United States,openalex
+POSI-J-027614,1750-4910,US,United States,openalex
+POSI-J-027615,2573-9468,US,United States,openalex
+POSI-J-027616,1540-4560,US,United States,openalex
+POSI-J-027617,2047-7481,US,United States,openalex
+POSI-J-027619,1540-6296,US,United States,openalex
+POSI-J-027621,1687-9155,GB,United Kingdom,openalex
+POSI-J-027622,1548-1417,US,United States,openalex
+POSI-J-027623,1520-6874,US,United States,openalex
+POSI-J-027624,1479-8298,GB,United Kingdom,openalex
+POSI-J-027625,2042-0072,GB,United Kingdom,openalex
+POSI-J-027626,2053-4515,US,United States,openalex
+POSI-J-027627,1935-4940,US,United States,openalex
+POSI-J-027628,1746-692X,GB,United Kingdom,openalex
+POSI-J-027629,1744-7410,US,United States,openalex
+POSI-J-027630,1467-971X,GB,United Kingdom,openalex
+POSI-J-027631,1475-4932,AU,Australia,openalex
+POSI-J-027632,1834-4461,AU,Australia,openalex
+POSI-J-027633,1542-4758,CA,Canada,openalex
+POSI-J-027634,1467-9612,GB,United Kingdom,openalex
+POSI-J-027635,1467-8365,GB,United Kingdom,openalex
+POSI-J-027636,1467-7717,GB,United Kingdom,openalex
+POSI-J-027637,2090-0252,GB,United Kingdom,openalex
+POSI-J-027638,1467-6478,GB,United Kingdom,openalex
+POSI-J-027640,2314-6486,GB,United Kingdom,openalex
+POSI-J-027641,1756-2171,US,United States,openalex
+POSI-J-027642,1940-1582,US,United States,openalex
+POSI-J-027643,1520-6416,US,United States,openalex
+POSI-J-027644,1942-9541,US,United States,openalex
+POSI-J-027645,1476-4431,GB,United Kingdom,openalex
+POSI-J-027646,2161-0045,US,United States,openalex
+POSI-J-027647,1757-5672,AU,Australia,openalex
+POSI-J-027648,1521-3919,DE,Germany,openalex
+POSI-J-027649,1468-0106,GB,United Kingdom,openalex
+POSI-J-027650,1744-7941,GB,United Kingdom,openalex
+POSI-J-027651,2190-6653,DE,Germany,openalex
+POSI-J-027652,2090-3499,GB,United Kingdom,openalex
+POSI-J-027653,1948-7169,US,United States,openalex
+POSI-J-027654,2041-6962,US,United States,openalex
+POSI-J-027655,1548-1395,US,United States,openalex
+POSI-J-027656,1466-769X,GB,United Kingdom,openalex
+POSI-J-027657,2041-7373,US,United States,openalex
+POSI-J-027658,1687-5923,GB,United Kingdom,openalex
+POSI-J-027659,1944-2858,DE,Germany,openalex
+POSI-J-027660,1467-968X,GB,United Kingdom,openalex
+POSI-J-027662,1548-1379,US,United States,openalex
+POSI-J-027663,2643-7961,US,United States,openalex
+POSI-J-027664,1555-4317,GB,United Kingdom,openalex
+POSI-J-027665,1751-5823,GB,United Kingdom,openalex
+POSI-J-027666,1744-1617,GB,United Kingdom,openalex
+POSI-J-027667,2570-4206,DE,Germany,openalex
+POSI-J-027668,1536-0741,US,United States,openalex
+POSI-J-027669,1468-2303,GB,United Kingdom,openalex
+POSI-J-027670,1099-1441,GB,United Kingdom,openalex
+POSI-J-027671,1748-0922,GB,United Kingdom,openalex
+POSI-J-027672,2509-7075,DE,Germany,openalex
+POSI-J-027673,1936-4393,US,United States,openalex
+POSI-J-027674,1757-7012,GB,United Kingdom,openalex
+POSI-J-027675,1534-875X,US,United States,openalex
+POSI-J-027676,1467-8748,GB,United Kingdom,openalex
+POSI-J-027677,2699-1721,DE,Germany,openalex
+POSI-J-027678,1548-7458,US,United States,openalex
+POSI-J-027679,1536-0733,US,United States,openalex
+POSI-J-027680,1094-348X,US,United States,openalex
+POSI-J-027681,2373-3357,US,United States,openalex
+POSI-J-027682,2770-5706,AU,Australia,openalex
+POSI-J-027683,1536-0768,US,United States,openalex
+POSI-J-027685,2041-840X,US,United States,openalex
+POSI-J-027686,1536-0717,US,United States,openalex
+POSI-J-027687,1939-3466,US,United States,openalex
+POSI-J-027688,1536-0695,US,United States,openalex
+POSI-J-027689,1467-9647,GB,United Kingdom,openalex
+POSI-J-027690,1468-2249,GB,United Kingdom,openalex
+POSI-J-027691,1467-8381,GB,United Kingdom,openalex
+POSI-J-027692,2577-8161,US,United States,openalex
+POSI-J-027693,1755-6988,US,United States,openalex
+POSI-J-027694,2994-1393,US,United States,openalex
+POSI-J-027695,2625-073X,DE,Germany,openalex
+POSI-J-027696,1522-2632,DE,Germany,openalex
+POSI-J-027697,1936-4490,CA,Canada,openalex
+POSI-J-027698,2161-1939,US,United States,openalex
+POSI-J-027699,1932-846X,US,United States,openalex
+POSI-J-027700,2693-3101,US,United States,openalex
+POSI-J-027701,1467-9582,US,United States,openalex
+POSI-J-027702,2356-6124,GB,United Kingdom,openalex
+POSI-J-027703,2573-8461,US,United States,openalex
+POSI-J-027704,1976-5118,KR,South Korea,openalex
+POSI-J-027705,1741-4113,GB,United Kingdom,openalex
+POSI-J-027706,2314-6176,GB,United Kingdom,openalex
+POSI-J-027707,2314-615X,GB,United Kingdom,openalex
+POSI-J-027708,2090-0430,GB,United Kingdom,openalex
+POSI-J-027710,1835-9310,AU,Australia,openalex
+POSI-J-027711,2831-865X,US,United States,openalex
+POSI-J-027713,1468-0483,GB,United Kingdom,openalex
+POSI-J-027714,1747-5457,GB,United Kingdom,openalex
+POSI-J-027717,1522-2365,DE,Germany,openalex
+POSI-J-027718,2153-9561,US,United States,openalex
+POSI-J-027719,2573-2331,GB,United Kingdom,openalex
+POSI-J-027720,1478-1913,GB,United Kingdom,openalex
+POSI-J-027721,2314-758X,GB,United Kingdom,openalex
+POSI-J-027722,2372-8639,US,United States,openalex
+POSI-J-027723,2090-3553,GB,United Kingdom,openalex
+POSI-J-027724,1944-9208,US,United States,openalex
+POSI-J-027725,1552-504X,GB,United Kingdom,openalex
+POSI-J-027726,1758-6631,GB,United Kingdom,openalex
+POSI-J-027727,2090-3065,GB,United Kingdom,openalex
+POSI-J-027728,2633-4674,GB,United Kingdom,openalex
+POSI-J-027730,1804-3194,CZ,Czech Republic,issn_portal
+POSI-J-027732,1551-8248,US,United States,openalex
+POSI-J-027733,1746-9066,GB,United Kingdom,openalex
+POSI-J-027736,2996-2757,GB,United Kingdom,openalex
+POSI-J-027737,2994-9890,AU,Australia,openalex
+POSI-J-027738,2994-175X,GB,United Kingdom,openalex
+POSI-J-027739,2837-6757,AU,Australia,openalex
+POSI-J-027740,1533-6077,US,United States,openalex
+POSI-J-027741,1751-2409,US,United States,openalex
+POSI-J-027743,1948-7177,US,United States,openalex
+POSI-J-027744,2835-3617,GB,United Kingdom,openalex
+POSI-J-027746,1520-8583,US,United States,openalex
+POSI-J-027747,2627-1850,DE,Germany,openalex
+POSI-J-027748,3064-7878,GB,United Kingdom,openalex
+POSI-J-027784,1745-9133,US,United States,openalex
+POSI-J-027788,1528-8889,US,United States,openalex
+POSI-J-027789,2150-1092,US,United States,openalex
+POSI-J-027790,1556-3502,US,United States,openalex
+POSI-J-027791,1748-6718,EG,Egypt,openalex
+POSI-J-027792,2330-4448,US,United States,openalex
+POSI-J-027793,1932-8745,GB,United Kingdom,openalex
+POSI-J-027794,1863-9119,DE,Germany,openalex
+POSI-J-027795,2057-1615,GB,United Kingdom,openalex
+POSI-J-027796,2090-6498,GB,United Kingdom,openalex
+POSI-J-027797,2396-8397,GB,United Kingdom,openalex
+POSI-J-027798,1941-9635,US,United States,openalex
+POSI-J-027799,1540-5842,US,United States,openalex
+POSI-J-027800,2314-4335,GB,United Kingdom,openalex
+POSI-J-027801,1934-8533,US,United States,openalex
+POSI-J-027802,2521-3555,US,United States,openalex
+POSI-J-027803,1934-368X,US,United States,openalex
+POSI-J-027804,1934-3663,US,United States,openalex
+POSI-J-027805,1934-3647,US,United States,openalex
+POSI-J-027806,1687-921X,GB,United Kingdom,openalex
+POSI-J-027807,1541-4329,US,United States,openalex
+POSI-J-027809,2314-5749,GB,United Kingdom,openalex
+POSI-J-027810,2090-1518,GB,United Kingdom,openalex
+POSI-J-027811,2325-4750,US,United States,openalex
+POSI-J-027812,2090-2093,GB,United Kingdom,openalex
+POSI-J-027813,2090-1453,GB,United Kingdom,openalex
+POSI-J-027814,1934-9300,US,United States,openalex
+POSI-J-027815,1687-7063,GB,United Kingdom,issn_portal
+POSI-J-027816,1530-0277,US,United States,openalex
+POSI-J-027817,2326-2222,US,United States,openalex
+POSI-J-027818,2325-4432,US,United States,openalex
+POSI-J-027819,1934-8258,US,United States,openalex
+POSI-J-027820,1542-8427,US,United States,openalex
+POSI-J-027821,1096-8644,US,United States,openalex
+POSI-J-027822,1099-0518,US,United States,openalex
+POSI-J-027823,1099-0488,US,United States,openalex
+POSI-J-027824,2314-7571,GB,United Kingdom,openalex
+POSI-J-027825,2044-4362,GB,United Kingdom,openalex
+POSI-J-027826,1687-627X,GB,United Kingdom,openalex
+POSI-J-027827,1523-1496,US,United States,openalex
+POSI-J-027828,1467-8608,US,United States,openalex
+POSI-J-027829,1467-9698,GB,United Kingdom,openalex
+POSI-J-027830,2379-6154,US,United States,openalex
+POSI-J-027831,1479-103X,GB,United Kingdom,openalex
+POSI-J-027832,2041-1626,AU,Australia,openalex
+POSI-J-027833,1751-2824,GB,United Kingdom,openalex
+POSI-J-027834,1939-005X,US,United States,openalex
+POSI-J-027835,1759-7692,US,United States,openalex
+POSI-J-027836,2090-2077,GB,United Kingdom,openalex
+POSI-J-027837,2052-4412,GB,United Kingdom,openalex
+POSI-J-027838,1750-4716,GB,United Kingdom,openalex
+POSI-J-027839,1563-5171,GB,United Kingdom,openalex
+POSI-J-027840,1545-7907,US,United States,openalex
+POSI-J-027841,2366-7478,DE,Germany,issn_portal
+POSI-J-027842,2314-8071,EG,Egypt,openalex
+POSI-J-027843,2042-003X,GB,United Kingdom,openalex
+POSI-J-027844,2090-3995,GB,United Kingdom,openalex
+POSI-J-027845,2090-3022,GB,United Kingdom,openalex
+POSI-J-027846,1467-940X,GB,United Kingdom,openalex
+POSI-J-027847,1748-1090,GB,United Kingdom,openalex
+POSI-J-027848,2090-2751,GB,United Kingdom,openalex
+POSI-J-027849,2090-1992,GB,United Kingdom,openalex
+POSI-J-027850,1687-5648,GB,United Kingdom,openalex
+POSI-J-027851,2470-6981,US,United States,openalex
+POSI-J-027852,2314-4270,GB,United Kingdom,openalex
+POSI-J-027853,1751-9861,GB,United Kingdom,openalex
+POSI-J-027854,2314-4874,GB,United Kingdom,openalex
+POSI-J-027855,2090-4037,EG,Egypt,openalex
+POSI-J-027856,1467-9760,GB,United Kingdom,openalex
+POSI-J-027857,2314-4971,GB,United Kingdom,openalex
+POSI-J-027858,1468-0351,GB,United Kingdom,openalex
+POSI-J-027859,1029-0516,GB,United Kingdom,openalex
+POSI-J-027860,2314-6966,GB,United Kingdom,openalex
+POSI-J-027861,1521-415X,DE,Germany,openalex
+POSI-J-027862,2191-1975,DE,Germany,openalex
+POSI-J-027863,1437-1022,DE,Germany,openalex
+POSI-J-027864,2573-802X,US,United States,openalex
+POSI-J-027865,1934-9262,US,United States,openalex
+POSI-J-027866,1938-8969,US,United States,openalex
+POSI-J-027867,0952-1909,GB,United Kingdom,issn_portal
+POSI-J-027868,2090-1550,GB,United Kingdom,openalex
+POSI-J-027869,2090-1291,GB,United Kingdom,openalex
+POSI-J-027870,1687-9457,GB,United Kingdom,openalex
+POSI-J-027871,1687-8841,EG,Egypt,openalex
+POSI-J-027872,2090-1828,EG,Egypt,openalex
+POSI-J-027873,2090-3146,EG,Egypt,openalex
+POSI-J-027874,2090-0139,GB,United Kingdom,openalex
+POSI-J-027875,2090-9195,EG,Egypt,openalex
+POSI-J-027876,2314-6923,EG,Egypt,openalex
+POSI-J-027877,2090-3162,GB,United Kingdom,openalex
+POSI-J-027878,2090-9918,GB,United Kingdom,issn_portal
+POSI-J-027879,1475-6781,AU,Australia,openalex
+POSI-J-027880,2090-3006,GB,United Kingdom,openalex
+POSI-J-027881,1542-7811,US,United States,openalex
+POSI-J-027882,1536-075X,US,United States,openalex
+POSI-J-027883,2632-3494,US,United States,openalex
+POSI-J-027884,1934-340X,US,United States,openalex
+POSI-J-027885,1548-7423,US,United States,openalex
+POSI-J-027886,2380-6540,US,United States,openalex
+POSI-J-027887,1934-9289,US,United States,openalex
+POSI-J-027888,1934-2616,US,United States,openalex
+POSI-J-027889,2161-2617,US,United States,openalex
+POSI-J-027890,2160-4762,US,United States,openalex
+POSI-J-027891,2379-8068,US,United States,openalex
+POSI-J-027892,1934-8290,US,United States,openalex
+POSI-J-027893,1467-8446,AU,Australia,openalex
+POSI-J-027894,2314-6230,GB,United Kingdom,openalex
+POSI-J-027895,2314-4157,GB,United Kingdom,openalex
+POSI-J-027896,2090-147X,GB,United Kingdom,openalex
+POSI-J-027897,2090-0414,GB,United Kingdom,openalex
+POSI-J-027898,2058-3273,GB,United Kingdom,openalex
+POSI-J-027899,2314-6109,GB,United Kingdom,openalex
+POSI-J-027900,1687-6008,EG,Egypt,openalex
+POSI-J-027901,1687-8035,GB,United Kingdom,openalex
+POSI-J-027902,1619-8166,DE,Germany,openalex
+POSI-J-027903,2161-1882,US,United States,openalex
+POSI-J-027904,1934-8576,US,United States,openalex
+POSI-J-027905,2314-503X,GB,United Kingdom,openalex
+POSI-J-027906,1607-8462,GB,United Kingdom,openalex
+POSI-J-027907,1948-3430,US,United States,openalex
+POSI-J-027908,1520-6459,US,United States,openalex
+POSI-J-027909,1522-2322,DE,Germany,openalex
+POSI-J-027910,2314-4998,GB,United Kingdom,openalex
+POSI-J-027912,2059-1594,US,United States,openalex
+POSI-J-027913,2573-7619,US,United States,openalex
+POSI-J-027914,1687-7993,GB,United Kingdom,openalex
+POSI-J-027915,2090-7850,GB,United Kingdom,openalex
+POSI-J-027916,2090-3340,GB,United Kingdom,openalex
+POSI-J-027917,1472-3654,GB,United Kingdom,openalex
+POSI-J-027918,2090-1933,GB,United Kingdom,openalex
+POSI-J-027919,2314-596X,EG,Egypt,openalex
+POSI-J-027920,2314-6907,EG,Egypt,openalex
+POSI-J-027921,1687-8019,EG,Egypt,openalex
+POSI-J-027922,2090-2662,GB,United Kingdom,openalex
+POSI-J-027923,2048-416X,GB,United Kingdom,openalex
+POSI-J-027924,1468-2281,GB,United Kingdom,openalex
+POSI-J-027925,1467-9728,GB,United Kingdom,openalex
+POSI-J-027926,2164-0254,US,United States,openalex
+POSI-J-027927,2356-7872,EG,Egypt,openalex
+POSI-J-027928,2330-7625,US,United States,openalex
+POSI-J-027929,1687-949X,GB,United Kingdom,openalex
+POSI-J-027930,2314-5013,EG,Egypt,openalex
+POSI-J-027931,1687-9473,EG,Egypt,openalex
+POSI-J-027932,2314-839X,EG,Egypt,openalex
+POSI-J-027933,2642-3561,US,United States,openalex
+POSI-J-027934,2314-7474,EG,Egypt,openalex
+POSI-J-027935,2090-7699,EG,Egypt,openalex
+POSI-J-027936,2090-2115,EG,Egypt,openalex
+POSI-J-027937,2314-8047,EG,Egypt,openalex
+POSI-J-027938,2090-1747,EG,Egypt,openalex
+POSI-J-027939,2689-1816,GB,United Kingdom,openalex
+POSI-J-027940,2090-2190,EG,Egypt,openalex
+POSI-J-027941,2314-6877,EG,Egypt,openalex
+POSI-J-028106,1097-6817,US,United States,openalex
