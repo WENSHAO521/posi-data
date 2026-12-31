@@ -10,6 +10,20 @@ whether two PCI values across years were computed the same way." This file
 existing at all is itself new — no top-level CHANGELOG previously existed
 despite PJR-SPEC.md referencing one since v1.0.
 
+## 2026-12-31 — Shadow benchmark and ranking on the register of retractions
+
+**No change to any published value.** Affects experimental methods only; no rule changed.
+
+### Added
+- `benchmarks/GB-2025-shadow.3/`: new snapshot from PNCI-2.0-shadow.3; replaces
+  GB-2025-shadow.2, which stays.
+- `audits/next-generation-ranking-shadow3-2026-12/`: Citation Ranking 2.0 on it, before
+  and after.
+
+### Changed
+- `CITATION-RANK-2.0-SPEC.md` § 7 and `governance/methodologies.json`: a known limitation
+  and open decision, journals with many retracted items can rank high.
+
 ## 2026-12-31 — Register of retractions in the shadow methods
 
 **No change to any published value.** Affects experimental methods only.

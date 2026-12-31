@@ -592,6 +592,7 @@
         "Not independently reviewed.",
         "Journals whose DOIs are registered at agencies other than Crossref and DataCite stand about 17 percentile points lower than comparable journals; measured missing citations explain only a small part.",
         "For 45% of ranked journals the quartile does not hold in nine of ten redraws of their publications.",
+        "A journal with many retracted items can rank high: citations made before a retraction count, and the rank does not show it.",
         "Zones cut the same percentile as quartiles and add no information."
       ],
       "spec": "CITATION-RANK-2.0-SPEC.md",

@@ -9,7 +9,9 @@ Version: `CITATION-RANK-2.0-shadow.1`. Implementation: posi-engine
 `src/ranking2/`, `scripts/ranking2/`. First run and checks:
 [audits/next-generation-phase-4c-2026-12](./audits/next-generation-phase-4c-2026-12/README.md).
 Run again on PNCI-2.0-shadow.2:
-[audits/next-generation-doi-observability-2026-12](./audits/next-generation-doi-observability-2026-12/README.md).
+[audits/next-generation-doi-observability-2026-12](./audits/next-generation-doi-observability-2026-12/README.md);
+on PNCI-2.0-shadow.3, the current run:
+[audits/next-generation-ranking-shadow3-2026-12](./audits/next-generation-ranking-shadow3-2026-12/README.md).
 
 ## 1. What changes from 1.0
 
@@ -96,6 +98,9 @@ the method is shown apart from that of the journal.
 - Whether zones stay, as they add no information of their own.
 - Whether PNCI excludes a journal's own citations.
 - How the percentile range is shown.
+- What a journal gets when a large part of its items was retracted. PNCI counts the
+  citations made before a retraction, so such a journal can stand in Q1. Proposed: hold
+  its quartile and zone until a person has looked at it.
 - Independent review.
 
 A hold on single journals under an integrity review is not part of this version.
