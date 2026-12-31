@@ -5,14 +5,14 @@
   "corpus": 192330,
   "status": {
     "classified": 144350,
-    "domain_general": 9008,
-    "multidisciplinary": 10761,
+    "domain_general": 9015,
+    "multidisciplinary": 10754,
     "unclassified": 28211
   },
   "confidence": {
-    "high": 89822,
-    "low": 23672,
-    "medium": 30856,
+    "high": 89841,
+    "low": 23591,
+    "medium": 30918,
     "none": 47980
   },
   "not_classified_because": {
@@ -21,45 +21,45 @@
     "not_in_openalex": 332,
     "openalex_source_not_in_this_snapshot": 16744
   },
-  "with_discipline": 111287,
-  "in_more_than_one_category": 53100,
+  "with_discipline": 111288,
+  "in_more_than_one_category": 53216,
   "against_published": {
-    "high_in_both": 69925,
-    "high_in_both_different_category": 10121,
-    "published_high_not_high_now": 29906,
-    "high_now_not_published_high": 19897
+    "high_in_both": 69932,
+    "high_in_both_different_category": 10123,
+    "published_high_not_high_now": 29899,
+    "high_now_not_published_high": 19909
   },
   "high_confidence_by_category": {
     "P1.01": 1677,
-    "P1.02": 2294,
+    "P1.02": 2296,
     "P1.03": 773,
     "P1.04": 1084,
-    "P1.05": 1721,
+    "P1.05": 1723,
     "P1.06": 2518,
     "P2.01": 871,
-    "P2.02": 1432,
+    "P2.02": 1433,
     "P2.03": 963,
     "P2.04": 26,
-    "P2.05": 955,
+    "P2.05": 957,
     "P2.06": 4,
     "P2.07": 1048,
     "P2.10": 3,
     "P2.11": 712,
-    "P3.01": 1094,
-    "P3.02": 12908,
-    "P3.03": 5378,
+    "P3.01": 1095,
+    "P3.02": 12912,
+    "P3.03": 5380,
     "P3.04": 1,
     "P3.05": 5,
     "P4.01": 2641,
     "P4.02": 378,
     "P4.03": 158,
     "P5.01": 1892,
-    "P5.02": 12382,
+    "P5.02": 12385,
     "P5.03": 10036,
     "P5.04": 1189,
     "P5.05": 5182,
     "P5.06": 2377,
-    "P5.07": 1153,
+    "P5.07": 1155,
     "P5.08": 1794,
     "P6.01": 2847,
     "P6.02": 6474,
@@ -103,6 +103,6 @@
   "changes": null,
   "reviewed": 0,
   "review_queue": {
-    "high_confidence_in_both_but_different": 10121
+    "high_confidence_in_both_but_different": 10123
   }
 }
