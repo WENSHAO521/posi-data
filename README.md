@@ -53,6 +53,7 @@ and kept only as archive.
 | [PJR](./PJR-SPEC.md) | PCI / PCI-5 and PJR releases |
 | [PCS-1.0](./PCS-1.0-SPEC.md) | PCS |
 | [PSC-CROSSWALK](./PSC-CROSSWALK.md) | Subject classification |
+| [CITATION-GRAPH-0.1](./CITATION-GRAPH-0.1-SPEC.md) | Publication inventory, citation graph and data quality: experimental, read by no published metric |
 | [GLOBAL-INDEX-1.0](./GLOBAL-INDEX-1.0-SPEC.md) | The global journal index cycle |
 | [POSI-R-1.0](./POSI-R-1.0-SPEC.md) | Platform releases |
 | [PCS-Q-1.0](./PCS-Q-1.0-SPEC.md), [POSI-ZONES-1.0](./POSI-ZONES-1.0-SPEC.md), [EARLY-STAGE-RATING](./EARLY-STAGE-RATING-SPEC.md) | Superseded, kept for the record |

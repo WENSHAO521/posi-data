@@ -1,0 +1,60 @@
+{
+  "observed_at": "2026-12-31",
+  "graph_version": "GRAPH-0.1",
+  "inventory_version": "INVENTORY-0.1",
+  "eligible_types": [
+    "article",
+    "review"
+  ],
+  "record_types": [
+    "dataset",
+    "software",
+    "supplementary-materials",
+    "paratext",
+    "peer-review",
+    "erratum",
+    "retraction",
+    "libguides",
+    "other"
+  ],
+  "citing_years": [
+    2021,
+    2026
+  ],
+  "buckets": 32,
+  "sources": {
+    "openalex_snapshot": {
+      "date": "2026-10-14",
+      "batches": 276,
+      "batches_expected": 276,
+      "works": 464765468,
+      "relations": 1130949132
+    },
+    "opencitations": {
+      "dump": "10.6084/m9.figshare.24356626.v8",
+      "published": "2026-09-08T09:33:59Z",
+      "files": 94,
+      "relations_all_years": 2556381540,
+      "relations_read": 1166806672,
+      "citing_outside_years": 191935524,
+      "citing_unresolved": 40511090,
+      "cited_unresolved": 5168552,
+      "self_loops": 123852
+    }
+  },
+  "identity": {
+    "works_merged_by_doi": 390396,
+    "omids_linked": 107219510,
+    "omids_naming_several_works": 240953
+  },
+  "relations": {
+    "relations": 1302092216,
+    "openalex_only": 378285003,
+    "opencitations_only": 171578865,
+    "both": 752228348,
+    "from_records": 237969935,
+    "from_records_opencitations_only": 156805402,
+    "reported_openalex": 1130948920,
+    "reported_opencitations": 929067654
+  }
+}

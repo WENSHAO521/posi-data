@@ -393,6 +393,38 @@
         "export": "GLOBAL_INDEX_METHODOLOGY_VERSION"
       },
       "previous_versions": []
+    },
+    {
+      "id": "CITATION-GRAPH",
+      "name": "Publication inventory, citation graph and data quality",
+      "status": "experimental",
+      "version": "GRAPH-0.1",
+      "stamps": [
+        "GRAPH-0.1",
+        "INVENTORY-0.1",
+        "QUALITY-0.1"
+      ],
+      "first_applied": null,
+      "purpose": "Lists each journal's publications, joins the citation relations of several sources without counting one twice, and states how much of a journal can be seen.",
+      "formula": "The union of the relations of OpenAlex and OpenCitations, one per pair of citing and cited work.",
+      "unit": "works, relations, coverage ratios with numerator and denominator",
+      "statistical_window": "Citing works published from 2021 to 2026 in the first edition.",
+      "eligible_population": "Every work OpenAlex places in a journal; articles and reviews are eligible, with or without a DOI.",
+      "data_requirements": "A dated OpenAlex snapshot and dated OpenCitations Index and Meta dumps.",
+      "missing_data_policy": "Nine states tell a zero from what cannot be seen. No missing citation is estimated.",
+      "self_citation_policy": "Journal self-citations are counted and given apart. Author self-citations are not checked.",
+      "retraction_policy": "Retracted works stay listed and marked. Citations from them are given apart.",
+      "coverage_requirements": "None. Coverage bands are candidates and decide nothing.",
+      "publication_rules": "Experimental. No published metric reads it.",
+      "known_limitations": [
+        "OpenCitations and OpenAlex read many of the same reference lists, so agreement is not independent confirmation.",
+        "Works without a DOI are rarely seen as cited, so their zero is not stated.",
+        "Works that OpenAlex does not hold are missing."
+      ],
+      "spec": "CITATION-GRAPH-0.1-SPEC.md",
+      "implementation": "src/graph/",
+      "engine_constant": null,
+      "previous_versions": []
     }
   ]
 }

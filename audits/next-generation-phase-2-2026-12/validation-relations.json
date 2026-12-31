@@ -1,0 +1,1107 @@
+{
+ "relations": {
+  "both": {
+   "doi_in_list": 54,
+   "described_in_list": 3,
+   "not_in_list": 0,
+   "no_list": 3,
+   "request_failed": 0
+  },
+  "openalex_only": {
+   "doi_in_list": 34,
+   "described_in_list": 10,
+   "not_in_list": 5,
+   "no_list": 11,
+   "request_failed": 0
+  },
+  "opencitations_only": {
+   "doi_in_list": 20,
+   "described_in_list": 2,
+   "not_in_list": 12,
+   "no_list": 26,
+   "request_failed": 0
+  }
+ },
+ "rows": [
+  {
+   "kind": "both",
+   "citing": "10.1109/tiv.2024.3414198",
+   "cited": "10.1109/jas.2021.1003952",
+   "verdict": "doi_in_list"
+  },
+  {
+   "kind": "both",
+   "citing": "10.1103/physrevb.108.155126",
+   "cited": "10.1103/physrevb.96.100504",
+   "verdict": "doi_in_list"
+  },
+  {
+   "kind": "both",
+   "citing": "10.1016/j.jclepro.2023.138334",
+   "cited": "10.1007/bf02707331",
+   "verdict": "doi_in_list"
+  },
+  {
+   "kind": "both",
+   "citing": "10.1109/lwc.2026.3661163",
+   "cited": "10.1109/mcom.001.1900346",
+   "verdict": "doi_in_list"
+  },
+  {
+   "kind": "both",
+   "citing": "10.3390/nu15224727",
+   "cited": "10.1002/jcsm.12674",
+   "verdict": "doi_in_list"
+  },
+  {
+   "kind": "both",
+   "citing": "10.1002/smll.202502083",
+   "cited": "10.1021/acsami.1c06714",
+   "verdict": "doi_in_list"
+  },
+  {
+   "kind": "both",
+   "citing": "10.17648/acta.scientiae.6814",
+   "cited": "10.1080/0966976990070204",
+   "verdict": "no_list"
+  },
+  {
+   "kind": "both",
+   "citing": "10.1038/s41598-022-05581-5",
+   "cited": "10.1080/15440478.2020.1870618",
+   "verdict": "doi_in_list"
+  },
+  {
+   "kind": "both",
+   "citing": "10.48130/emst-0025-0003",
+   "cited": "10.1016/j.cej.2022.136899",
+   "verdict": "doi_in_list"
+  },
+  {
+   "kind": "both",
+   "citing": "10.21468/scipostphyscore.6.1.023",
+   "cited": "10.1038/s41567-020-01112-z",
+   "verdict": "doi_in_list"
+  },
+  {
+   "kind": "both",
+   "citing": "10.4213/tmf10488",
+   "cited": "10.1103/physrevlett.19.1312",
+   "verdict": "doi_in_list"
+  },
+  {
+   "kind": "both",
+   "citing": "10.1016/j.jmmm.2023.171129",
+   "cited": "10.1016/0304-8853(90)90162-j",
+   "verdict": "doi_in_list"
+  },
+  {
+   "kind": "both",
+   "citing": "10.3390/jcm14051589",
+   "cited": "10.1016/j.cjtee.2020.10.002",
+   "verdict": "doi_in_list"
+  },
+  {
+   "kind": "both",
+   "citing": "10.1016/j.jhydrol.2024.131113",
+   "cited": "10.3390/land11081368",
+   "verdict": "doi_in_list"
+  },
+  {
+   "kind": "both",
+   "citing": "10.1073/pnas.2507810122",
+   "cited": "10.1098/rspb.2020.0825",
+   "verdict": "doi_in_list"
+  },
+  {
+   "kind": "both",
+   "citing": "10.1016/j.jweia.2022.105066",
+   "cited": "10.1016/0167-6105(92)90138-z",
+   "verdict": "doi_in_list"
+  },
+  {
+   "kind": "both",
+   "citing": "10.3991/ijet.v18i22.44097",
+   "cited": "10.1108/ir-10-2020-0241",
+   "verdict": "no_list"
+  },
+  {
+   "kind": "both",
+   "citing": "10.32350/sri.31.05",
+   "cited": "10.1177/089124388002003004",
+   "verdict": "doi_in_list"
+  },
+  {
+   "kind": "both",
+   "citing": "10.3390/ma16216948",
+   "cited": "10.46873/2300-3960.1060",
+   "verdict": "described_in_list"
+  },
+  {
+   "kind": "both",
+   "citing": "10.15247/devdergisi.1547947",
+   "cited": "10.9761/jasss1991",
+   "verdict": "doi_in_list"
+  },
+  {
+   "kind": "both",
+   "citing": "10.3390/aerospace8040102",
+   "cited": "10.1137/130940785",
+   "verdict": "doi_in_list"
+  },
+  {
+   "kind": "both",
+   "citing": "10.17162/au.v14i1.1555",
+   "cited": "10.1007/s10956-007-9079-x",
+   "verdict": "no_list"
+  },
+  {
+   "kind": "both",
+   "citing": "10.1007/s13205-021-03041-x",
+   "cited": "10.1038/ncomms15790",
+   "verdict": "described_in_list"
+  },
+  {
+   "kind": "both",
+   "citing": "10.1016/j.jff.2024.106215",
+   "cited": "10.1016/j.cell.2022.02.013",
+   "verdict": "doi_in_list"
+  },
+  {
+   "kind": "both",
+   "citing": "10.1016/j.matt.2022.12.012",
+   "cited": "10.1021/acs.jpclett.6b00094",
+   "verdict": "doi_in_list"
+  },
+  {
+   "kind": "both",
+   "citing": "10.1002/adfm.202425815",
+   "cited": "10.1016/j.renene.2017.10.104",
+   "verdict": "doi_in_list"
+  },
+  {
+   "kind": "both",
+   "citing": "10.1007/s12688-022-00534-2",
+   "cited": "10.1056/nejmoa2026834",
+   "verdict": "doi_in_list"
+  },
+  {
+   "kind": "both",
+   "citing": "10.1371/journal.pone.0339276",
+   "cited": "10.2196/50642",
+   "verdict": "doi_in_list"
+  },
+  {
+   "kind": "both",
+   "citing": "10.3390/chemosensors13030084",
+   "cited": "10.1016/0022-0728(92)80390-p",
+   "verdict": "doi_in_list"
+  },
+  {
+   "kind": "both",
+   "citing": "10.3390/nu14235122",
+   "cited": "10.3928/24748307-20190225-01",
+   "verdict": "described_in_list"
+  },
+  {
+   "kind": "both",
+   "citing": "10.1016/j.ecoenv.2023.114944",
+   "cited": "10.1016/j.scitotenv.2021.151807",
+   "verdict": "doi_in_list"
+  },
+  {
+   "kind": "both",
+   "citing": "10.1103/physrevd.108.095052",
+   "cited": "10.1103/physrevd.108.015005",
+   "verdict": "doi_in_list"
+  },
+  {
+   "kind": "both",
+   "citing": "10.1186/s40001-023-01364-4",
+   "cited": "10.3390/nu15102398",
+   "verdict": "doi_in_list"
+  },
+  {
+   "kind": "both",
+   "citing": "10.1007/s00289-023-04818-1",
+   "cited": "10.1016/s0032-3861(02)00820-0",
+   "verdict": "doi_in_list"
+  },
+  {
+   "kind": "both",
+   "citing": "10.1080/23311916.2024.2382232",
+   "cited": "10.1109/tpel.2011.2171195",
+   "verdict": "doi_in_list"
+  },
+  {
+   "kind": "both",
+   "citing": "10.1016/j.combustflame.2025.114714",
+   "cited": "10.1016/j.combustflame.2019.06.026",
+   "verdict": "doi_in_list"
+  },
+  {
+   "kind": "both",
+   "citing": "10.1016/j.mtbio.2024.101198",
+   "cited": "10.3390/nano12050784",
+   "verdict": "doi_in_list"
+  },
+  {
+   "kind": "both",
+   "citing": "10.1021/acscatal.4c02365",
+   "cited": "10.1021/acscatal.4c02704",
+   "verdict": "doi_in_list"
+  },
+  {
+   "kind": "both",
+   "citing": "10.1038/s41598-021-03033-0",
+   "cited": "10.1155/2015/570674",
+   "verdict": "doi_in_list"
+  },
+  {
+   "kind": "both",
+   "citing": "10.1002/app.52391",
+   "cited": "10.1080/02678292.2018.1545935",
+   "verdict": "doi_in_list"
+  },
+  {
+   "kind": "both",
+   "citing": "10.1192/bjo.2023.646",
+   "cited": "10.1177/00048674221089230",
+   "verdict": "doi_in_list"
+  },
+  {
+   "kind": "both",
+   "citing": "10.1021/acscatal.3c00246",
+   "cited": "10.1021/ja00117a013",
+   "verdict": "doi_in_list"
+  },
+  {
+   "kind": "both",
+   "citing": "10.1007/s00414-021-02578-z",
+   "cited": "10.1016/j.clinbiochem.2008.09.111",
+   "verdict": "doi_in_list"
+  },
+  {
+   "kind": "both",
+   "citing": "10.1016/j.ceramint.2023.01.039",
+   "cited": "10.1038/nphoton.2012.149",
+   "verdict": "doi_in_list"
+  },
+  {
+   "kind": "both",
+   "citing": "10.1111/ene.15570",
+   "cited": "10.1212/wnl.0000000000007968",
+   "verdict": "doi_in_list"
+  },
+  {
+   "kind": "both",
+   "citing": "10.3390/app11209765",
+   "cited": "10.1016/j.ssci.2012.05.027",
+   "verdict": "doi_in_list"
+  },
+  {
+   "kind": "both",
+   "citing": "10.1134/s1990793123080018",
+   "cited": "10.1134/s1990793121070071",
+   "verdict": "doi_in_list"
+  },
+  {
+   "kind": "both",
+   "citing": "10.56294/dm20251229",
+   "cited": "10.3991/ijac.v17i4.45683",
+   "verdict": "doi_in_list"
+  },
+  {
+   "kind": "both",
+   "citing": "10.1016/j.mric.2023.09.012",
+   "cited": "10.1002/mrm.1910170208",
+   "verdict": "doi_in_list"
+  },
+  {
+   "kind": "both",
+   "citing": "10.3390/su15043740",
+   "cited": "10.1016/j.epsr.2011.01.007",
+   "verdict": "doi_in_list"
+  },
+  {
+   "kind": "both",
+   "citing": "10.1093/biolinnean/blad019",
+   "cited": "10.1038/s41467-018-05479-9",
+   "verdict": "doi_in_list"
+  },
+  {
+   "kind": "both",
+   "citing": "10.1016/j.yexmp.2022.104750",
+   "cited": "10.18632/oncotarget.6382",
+   "verdict": "doi_in_list"
+  },
+  {
+   "kind": "both",
+   "citing": "10.1111/jar.13216",
+   "cited": "10.1016/j.beth.2014.09.005",
+   "verdict": "doi_in_list"
+  },
+  {
+   "kind": "both",
+   "citing": "10.18568/ijbmkt.8.1.257",
+   "cited": "10.1016/j.jbusres.2015.10.017",
+   "verdict": "doi_in_list"
+  },
+  {
+   "kind": "both",
+   "citing": "10.1021/acsmedchemlett.3c00574",
+   "cited": "10.1038/nrd.2018.93",
+   "verdict": "doi_in_list"
+  },
+  {
+   "kind": "both",
+   "citing": "10.3390/en16176397",
+   "cited": "10.1016/j.rser.2016.01.044",
+   "verdict": "doi_in_list"
+  },
+  {
+   "kind": "both",
+   "citing": "10.1108/ijopm-12-2022-0773",
+   "cited": "10.1037/h0048100",
+   "verdict": "doi_in_list"
+  },
+  {
+   "kind": "both",
+   "citing": "10.1021/acs.chemrev.0c00812",
+   "cited": "10.1021/es0009121",
+   "verdict": "doi_in_list"
+  },
+  {
+   "kind": "both",
+   "citing": "10.1167/iovs.64.6.5",
+   "cited": "10.1016/j.ajo.2021.09.018",
+   "verdict": "doi_in_list"
+  },
+  {
+   "kind": "both",
+   "citing": "10.1080/10408444.2024.2311270",
+   "cited": "10.1021/bi501120p",
+   "verdict": "doi_in_list"
+  },
+  {
+   "kind": "openalex_only",
+   "citing": "10.35631/ijemp.933035",
+   "cited": "10.2307/258963",
+   "verdict": "doi_in_list"
+  },
+  {
+   "kind": "openalex_only",
+   "citing": "10.1002/adfm.75763",
+   "cited": "10.1021/acsnano.5c17322",
+   "verdict": "doi_in_list"
+  },
+  {
+   "kind": "openalex_only",
+   "citing": "10.1016/j.memsci.2022.120356",
+   "cited": "10.1016/0032-3861(75)90130-5",
+   "verdict": "not_in_list"
+  },
+  {
+   "kind": "openalex_only",
+   "citing": "10.1111/ropr.12553",
+   "cited": "10.5751/es-06639-190258",
+   "verdict": "not_in_list"
+  },
+  {
+   "kind": "openalex_only",
+   "citing": "10.1007/s12517-026-12465-9",
+   "cited": "10.1016/j.jksus.2024.103221",
+   "verdict": "doi_in_list"
+  },
+  {
+   "kind": "openalex_only",
+   "citing": "10.1007/s10924-023-02772-7",
+   "cited": "10.1155/2018/6546193",
+   "verdict": "described_in_list"
+  },
+  {
+   "kind": "openalex_only",
+   "citing": "10.21744/lingcure.v5ns2.1361",
+   "cited": "10.1177/1057083710395500",
+   "verdict": "no_list"
+  },
+  {
+   "kind": "openalex_only",
+   "citing": "10.18799/24131830/2022/6/3548",
+   "cited": "10.1134/s0097807811050149",
+   "verdict": "no_list"
+  },
+  {
+   "kind": "openalex_only",
+   "citing": "10.1007/s10560-026-01139-w",
+   "cited": "10.1177/0038026117711645",
+   "verdict": "doi_in_list"
+  },
+  {
+   "kind": "openalex_only",
+   "citing": "10.1016/j.ijheatmasstransfer.2026.129644",
+   "cited": "10.1016/j.compositesb.2019.05.004",
+   "verdict": "doi_in_list"
+  },
+  {
+   "kind": "openalex_only",
+   "citing": "10.5821/ace.16.47.9042",
+   "cited": "10.1016/j.jum.2015.07.001",
+   "verdict": "no_list"
+  },
+  {
+   "kind": "openalex_only",
+   "citing": "10.1186/s42836-026-00395-6",
+   "cited": "10.1080/14397595.2016.1176624",
+   "verdict": "doi_in_list"
+  },
+  {
+   "kind": "openalex_only",
+   "citing": "10.60014/pmjg.v9i1.215",
+   "cited": "10.1186/1471-2393-13-59",
+   "verdict": "no_list"
+  },
+  {
+   "kind": "openalex_only",
+   "citing": "10.1111/eip.70254",
+   "cited": "10.1037/met0000167",
+   "verdict": "doi_in_list"
+  },
+  {
+   "kind": "openalex_only",
+   "citing": "10.51501/jotnafe.v38i1.167",
+   "cited": "10.1016/0379-7112(88)90004-5",
+   "verdict": "no_list"
+  },
+  {
+   "kind": "openalex_only",
+   "citing": "10.54448/mdnt22s613",
+   "cited": "10.1111/ipd.12491",
+   "verdict": "no_list"
+  },
+  {
+   "kind": "openalex_only",
+   "citing": "10.1177/17456916241231584",
+   "cited": "10.1016/0002-8223(94)92216-0",
+   "verdict": "described_in_list"
+  },
+  {
+   "kind": "openalex_only",
+   "citing": "10.1007/s11090-023-10391-2",
+   "cited": "10.1016/j.mlblux.2021.100105",
+   "verdict": "described_in_list"
+  },
+  {
+   "kind": "openalex_only",
+   "citing": "10.4103/sujhs.sujhs_110_25",
+   "cited": "10.1590/0103-6440201602453",
+   "verdict": "doi_in_list"
+  },
+  {
+   "kind": "openalex_only",
+   "citing": "10.3389/fneur.2022.1026334",
+   "cited": "10.1002/14651858.cd002918.pub3",
+   "verdict": "described_in_list"
+  },
+  {
+   "kind": "openalex_only",
+   "citing": "10.62180/nsm4nm70",
+   "cited": "10.61132/fonologi.v1i4.152",
+   "verdict": "no_list"
+  },
+  {
+   "kind": "openalex_only",
+   "citing": "10.1093/jee/toag083",
+   "cited": "10.1371/journal.pone.0092072",
+   "verdict": "doi_in_list"
+  },
+  {
+   "kind": "openalex_only",
+   "citing": "10.1134/s1021443721030110",
+   "cited": "10.1016/0169-5002(91)90296-i",
+   "verdict": "described_in_list"
+  },
+  {
+   "kind": "openalex_only",
+   "citing": "10.62487/saimsara08385f4",
+   "cited": "10.1016/j.apmr.2025.05.011",
+   "verdict": "doi_in_list"
+  },
+  {
+   "kind": "openalex_only",
+   "citing": "10.1016/j.jacep.2024.03.003",
+   "cited": "10.1093/europace/euad149",
+   "verdict": "described_in_list"
+  },
+  {
+   "kind": "openalex_only",
+   "citing": "10.18240/ijo.2024.06.08",
+   "cited": "10.4103/ijo.ijo_2841_22",
+   "verdict": "no_list"
+  },
+  {
+   "kind": "openalex_only",
+   "citing": "10.52493/j.cote.2022.2.31",
+   "cited": "10.2105/ajph.82.3.476",
+   "verdict": "no_list"
+  },
+  {
+   "kind": "openalex_only",
+   "citing": "10.1186/s12943-026-02667-w",
+   "cited": "10.1136/gutjnl-2021-325117",
+   "verdict": "doi_in_list"
+  },
+  {
+   "kind": "openalex_only",
+   "citing": "10.1016/j.mtbio.2026.103039",
+   "cited": "10.2147/ijn.s531849",
+   "verdict": "doi_in_list"
+  },
+  {
+   "kind": "openalex_only",
+   "citing": "10.3390/biom16040496",
+   "cited": "10.1016/s0190-9622(84)80193-0",
+   "verdict": "doi_in_list"
+  },
+  {
+   "kind": "openalex_only",
+   "citing": "10.52711/2231-3915.2026.00008",
+   "cited": "10.1016/j.mee.2010.12.067",
+   "verdict": "doi_in_list"
+  },
+  {
+   "kind": "openalex_only",
+   "citing": "10.1021/acs.jpclett.6c02046",
+   "cited": "10.1103/physrevlett.57.719",
+   "verdict": "doi_in_list"
+  },
+  {
+   "kind": "openalex_only",
+   "citing": "10.1038/s41388-026-03913-7",
+   "cited": "10.1038/s41420-025-02625-3",
+   "verdict": "doi_in_list"
+  },
+  {
+   "kind": "openalex_only",
+   "citing": "10.1007/s10068-026-02318-2",
+   "cited": "10.1111/jtxs.12404",
+   "verdict": "doi_in_list"
+  },
+  {
+   "kind": "openalex_only",
+   "citing": "10.3390/pr14182978",
+   "cited": "10.1016/j.combustflame.2009.03.005",
+   "verdict": "doi_in_list"
+  },
+  {
+   "kind": "openalex_only",
+   "citing": "10.3389/fnut.2026.1864107",
+   "cited": "10.1002/jcb.29506",
+   "verdict": "doi_in_list"
+  },
+  {
+   "kind": "openalex_only",
+   "citing": "10.66224/ijmt.22.1.48",
+   "cited": "10.1177/0959651821991359",
+   "verdict": "doi_in_list"
+  },
+  {
+   "kind": "openalex_only",
+   "citing": "10.3390/biomimetics11060429",
+   "cited": "10.1021/acsbiomaterials.2c00730",
+   "verdict": "doi_in_list"
+  },
+  {
+   "kind": "openalex_only",
+   "citing": "10.3389/fpls.2026.1797910",
+   "cited": "10.3389/fpls.2020.572920",
+   "verdict": "doi_in_list"
+  },
+  {
+   "kind": "openalex_only",
+   "citing": "10.3390/machines14080835",
+   "cited": "10.1016/j.sigpro.2018.10.016",
+   "verdict": "doi_in_list"
+  },
+  {
+   "kind": "openalex_only",
+   "citing": "10.3934/neuroscience.2024009",
+   "cited": "10.1523/jneurosci.15-10-06552.1995",
+   "verdict": "not_in_list"
+  },
+  {
+   "kind": "openalex_only",
+   "citing": "10.1007/s00540-026-03862-1",
+   "cited": "10.4097/kjae.2017.70.1.72",
+   "verdict": "doi_in_list"
+  },
+  {
+   "kind": "openalex_only",
+   "citing": "10.1039/d5cs01539a",
+   "cited": "10.1039/c5sc02923f",
+   "verdict": "doi_in_list"
+  },
+  {
+   "kind": "openalex_only",
+   "citing": "10.1038/s41392-026-02688-3",
+   "cited": "10.1096/fj.201900233rr",
+   "verdict": "doi_in_list"
+  },
+  {
+   "kind": "openalex_only",
+   "citing": "10.1021/acs.analchem.6c00203",
+   "cited": "10.1038/s41596-018-0085-7",
+   "verdict": "doi_in_list"
+  },
+  {
+   "kind": "openalex_only",
+   "citing": "10.1007/s41742-026-01214-1",
+   "cited": "10.1016/j.jclepro.2024.142586",
+   "verdict": "doi_in_list"
+  },
+  {
+   "kind": "openalex_only",
+   "citing": "10.1016/j.jsames.2021.103599",
+   "cited": "10.1029/2018gc008124",
+   "verdict": "not_in_list"
+  },
+  {
+   "kind": "openalex_only",
+   "citing": "10.1186/s12909-026-09093-y",
+   "cited": "10.3399/bjgp11x548875",
+   "verdict": "doi_in_list"
+  },
+  {
+   "kind": "openalex_only",
+   "citing": "10.35544/jeoshs.v7i1.74",
+   "cited": "10.1089/apc.2018.0166",
+   "verdict": "no_list"
+  },
+  {
+   "kind": "openalex_only",
+   "citing": "10.1007/s11696-026-04943-x",
+   "cited": "10.1016/j.ijbiomac.2010.02.006",
+   "verdict": "doi_in_list"
+  },
+  {
+   "kind": "openalex_only",
+   "citing": "10.1016/j.phymed.2026.158054",
+   "cited": "10.1016/j.cmet.2014.09.018",
+   "verdict": "doi_in_list"
+  },
+  {
+   "kind": "openalex_only",
+   "citing": "10.1088/2057-1976/ad8c46",
+   "cited": "10.1016/j.engappai.2023.106416",
+   "verdict": "described_in_list"
+  },
+  {
+   "kind": "openalex_only",
+   "citing": "10.1016/j.neuint.2026.106204",
+   "cited": "10.1016/j.explore.2024.02.008",
+   "verdict": "not_in_list"
+  },
+  {
+   "kind": "openalex_only",
+   "citing": "10.1590/1982-7849rac2026250276.por",
+   "cited": "10.1177/09500170241254794",
+   "verdict": "doi_in_list"
+  },
+  {
+   "kind": "openalex_only",
+   "citing": "10.1016/j.automatica.2021.109517",
+   "cited": "10.1109/tsmc.2020.3010515",
+   "verdict": "described_in_list"
+  },
+  {
+   "kind": "openalex_only",
+   "citing": "10.1016/j.enconman.2024.118333",
+   "cited": "10.18280/mmep.080206",
+   "verdict": "described_in_list"
+  },
+  {
+   "kind": "openalex_only",
+   "citing": "10.1007/s11235-026-01506-z",
+   "cited": "10.1109/ojvt.2024.3466858",
+   "verdict": "doi_in_list"
+  },
+  {
+   "kind": "openalex_only",
+   "citing": "10.1371/journal.pntd.0014312",
+   "cited": "10.3389/fimmu.2022.880196",
+   "verdict": "doi_in_list"
+  },
+  {
+   "kind": "openalex_only",
+   "citing": "10.1002/er.6554",
+   "cited": "10.1016/j.matpr.2020.09.047",
+   "verdict": "described_in_list"
+  },
+  {
+   "kind": "openalex_only",
+   "citing": "10.21608/abj.2023.287120",
+   "cited": "10.2308/accr.2008.83.3.757",
+   "verdict": "no_list"
+  },
+  {
+   "kind": "opencitations_only",
+   "citing": "10.18231/j.jsas.2020.017",
+   "cited": "10.3389/fpsyt.2019.00892",
+   "verdict": "no_list"
+  },
+  {
+   "kind": "opencitations_only",
+   "citing": "10.3390/pharmaceutics18020150",
+   "cited": "10.1021/acs.molpharmaceut.2c00882",
+   "verdict": "doi_in_list"
+  },
+  {
+   "kind": "opencitations_only",
+   "citing": "10.1080/20018525.2025.2546673",
+   "cited": "10.1371/journal.pone.0063103",
+   "verdict": "doi_in_list"
+  },
+  {
+   "kind": "opencitations_only",
+   "citing": "10.1103/w3nw-hbjc",
+   "cited": "10.1103/c91x-bhqw",
+   "verdict": "doi_in_list"
+  },
+  {
+   "kind": "opencitations_only",
+   "citing": "10.29140/ajal.v5n1.643",
+   "cited": "10.1177/1362168816653271",
+   "verdict": "no_list"
+  },
+  {
+   "kind": "opencitations_only",
+   "citing": "10.1037/xge0001708",
+   "cited": "10.3758/s13414-016-1161-0",
+   "verdict": "no_list"
+  },
+  {
+   "kind": "opencitations_only",
+   "citing": "10.29303/jppipa.v11i10.12700",
+   "cited": "10.53889/ijses.v4i1.317",
+   "verdict": "no_list"
+  },
+  {
+   "kind": "opencitations_only",
+   "citing": "10.3390/ijerph19105940",
+   "cited": "10.1027/1015-5759.23.3.193",
+   "verdict": "not_in_list"
+  },
+  {
+   "kind": "opencitations_only",
+   "citing": "10.1080/23311975.2023.2210353",
+   "cited": "10.35241/emeraldopenres.14511.1",
+   "verdict": "not_in_list"
+  },
+  {
+   "kind": "opencitations_only",
+   "citing": "10.3390/pr14040592",
+   "cited": "10.1016/j.ijpharm.2024.124654",
+   "verdict": "doi_in_list"
+  },
+  {
+   "kind": "opencitations_only",
+   "citing": "10.36253/bae-16785",
+   "cited": "10.1111/1467-8489.12048",
+   "verdict": "doi_in_list"
+  },
+  {
+   "kind": "opencitations_only",
+   "citing": "10.36909/jer.8811",
+   "cited": "10.1063/1.4929703",
+   "verdict": "doi_in_list"
+  },
+  {
+   "kind": "opencitations_only",
+   "citing": "10.21009/biosferjpb.57782",
+   "cited": "10.22437/biodik.v10i2.33803",
+   "verdict": "no_list"
+  },
+  {
+   "kind": "opencitations_only",
+   "citing": "10.1016/j.ecoenv.2022.113541",
+   "cited": "10.1038/s41587-019-0209-9",
+   "verdict": "described_in_list"
+  },
+  {
+   "kind": "opencitations_only",
+   "citing": "10.22394/2074-0492-2023-4-85-121",
+   "cited": "10.2307/20040235",
+   "verdict": "described_in_list"
+  },
+  {
+   "kind": "opencitations_only",
+   "citing": "10.11114/ijsss.v12i2.6736",
+   "cited": "10.4314/majohe.v8i1.4",
+   "verdict": "no_list"
+  },
+  {
+   "kind": "opencitations_only",
+   "citing": "10.18240/ijo.2021.02.07",
+   "cited": "10.1016/j.cellsig.2014.01.005",
+   "verdict": "no_list"
+  },
+  {
+   "kind": "opencitations_only",
+   "citing": "10.1016/j.ijmecsci.2025.111081",
+   "cited": "10.1016/j.msea.2020.139500",
+   "verdict": "doi_in_list"
+  },
+  {
+   "kind": "opencitations_only",
+   "citing": "10.62347/baqd6951",
+   "cited": "10.1161/circresaha.116.306853",
+   "verdict": "doi_in_list"
+  },
+  {
+   "kind": "opencitations_only",
+   "citing": "10.22207/jpam.19.4.55",
+   "cited": "10.1139/cjm-2013-0542",
+   "verdict": "doi_in_list"
+  },
+  {
+   "kind": "opencitations_only",
+   "citing": "10.1590/1983-1447.2022.20210057.en",
+   "cited": "10.1590/2177-9465-ean-2019-0316",
+   "verdict": "not_in_list"
+  },
+  {
+   "kind": "opencitations_only",
+   "citing": "10.55041/ijsrem40966",
+   "cited": "10.1001/jama.2021.3839",
+   "verdict": "no_list"
+  },
+  {
+   "kind": "opencitations_only",
+   "citing": "10.1515/arege-2025-0002",
+   "cited": "10.3406/cchyp.2015.1621",
+   "verdict": "doi_in_list"
+  },
+  {
+   "kind": "opencitations_only",
+   "citing": "10.14309/crj.0000000000001882",
+   "cited": "10.3109/15563650.2010.492526",
+   "verdict": "doi_in_list"
+  },
+  {
+   "kind": "opencitations_only",
+   "citing": "10.1038/s43247-025-02598-2",
+   "cited": "10.1029/2007jc004254",
+   "verdict": "doi_in_list"
+  },
+  {
+   "kind": "opencitations_only",
+   "citing": "10.3390/molecules31010105",
+   "cited": "10.1080/17518253.2025.2549732",
+   "verdict": "doi_in_list"
+  },
+  {
+   "kind": "opencitations_only",
+   "citing": "10.3390/pathogens10101307",
+   "cited": "10.1056/nejmoa050043",
+   "verdict": "not_in_list"
+  },
+  {
+   "kind": "opencitations_only",
+   "citing": "10.54660/.ijfmr.2022.3.1.188-200",
+   "cited": "10.2308/ciia-2019-501",
+   "verdict": "no_list"
+  },
+  {
+   "kind": "opencitations_only",
+   "citing": "10.31965/infokes.vol23.iss3.2074",
+   "cited": "10.2174/1389557522666220404090429",
+   "verdict": "no_list"
+  },
+  {
+   "kind": "opencitations_only",
+   "citing": "10.9734/jammr/2024/v36i115641",
+   "cited": "10.1038/s41372-021-01243-y",
+   "verdict": "no_list"
+  },
+  {
+   "kind": "opencitations_only",
+   "citing": "10.26811/peuradeun.v13i2.2040",
+   "cited": "10.31538/nzh.v7i1.4419",
+   "verdict": "no_list"
+  },
+  {
+   "kind": "opencitations_only",
+   "citing": "10.61413/ukqm5117",
+   "cited": "10.17212/1994-6309-2022-24.3-53-65",
+   "verdict": "no_list"
+  },
+  {
+   "kind": "opencitations_only",
+   "citing": "10.3389/fphys.2021.668144",
+   "cited": "10.1159/000493861",
+   "verdict": "not_in_list"
+  },
+  {
+   "kind": "opencitations_only",
+   "citing": "10.5267/j.ac.2024.11.001",
+   "cited": "10.1016/j.jimonfin.2021.102502",
+   "verdict": "not_in_list"
+  },
+  {
+   "kind": "opencitations_only",
+   "citing": "10.34133/research.0934",
+   "cited": "10.1016/j.redox.2023.102939",
+   "verdict": "doi_in_list"
+  },
+  {
+   "kind": "opencitations_only",
+   "citing": "10.18280/ijsdp.201017",
+   "cited": "10.1111/maec.12372",
+   "verdict": "no_list"
+  },
+  {
+   "kind": "opencitations_only",
+   "citing": "10.1111/evo.14429",
+   "cited": "10.1111/j.0014-3820.2005.tb01812.x",
+   "verdict": "doi_in_list"
+  },
+  {
+   "kind": "opencitations_only",
+   "citing": "10.23925/1984-4840.2025v27a25",
+   "cited": "10.1001/jama.2009.1902",
+   "verdict": "no_list"
+  },
+  {
+   "kind": "opencitations_only",
+   "citing": "10.30699/ijp.2025.2030358.3309",
+   "cited": "10.1186/s13045-019-0734-5",
+   "verdict": "no_list"
+  },
+  {
+   "kind": "opencitations_only",
+   "citing": "10.1038/s41571-023-00744-3",
+   "cited": "10.1038/nature12965",
+   "verdict": "doi_in_list"
+  },
+  {
+   "kind": "opencitations_only",
+   "citing": "10.63922/ijbqr.v3i01.1570",
+   "cited": "10.33096/paradoks.v2i2.167",
+   "verdict": "no_list"
+  },
+  {
+   "kind": "opencitations_only",
+   "citing": "10.20960/nh.05713",
+   "cited": "10.20960/nh.04696",
+   "verdict": "not_in_list"
+  },
+  {
+   "kind": "opencitations_only",
+   "citing": "10.1016/j.scitotenv.2021.146553",
+   "cited": "10.1016/s0026-895x(25)10932-2",
+   "verdict": "not_in_list"
+  },
+  {
+   "kind": "opencitations_only",
+   "citing": "10.2174/011570159x380644250707075513",
+   "cited": "10.1007/s11481-016-9700-y",
+   "verdict": "doi_in_list"
+  },
+  {
+   "kind": "opencitations_only",
+   "citing": "10.7358/neur-2024-036-balc",
+   "cited": "10.1080/1750984x.2020.1783696",
+   "verdict": "no_list"
+  },
+  {
+   "kind": "opencitations_only",
+   "citing": "10.46298/arcs.10897",
+   "cited": "10.3917/tt.019.0161",
+   "verdict": "no_list"
+  },
+  {
+   "kind": "opencitations_only",
+   "citing": "10.5267/j.uscm.2022.2.012",
+   "cited": "10.1108/jbim-05-2014-0091",
+   "verdict": "not_in_list"
+  },
+  {
+   "kind": "opencitations_only",
+   "citing": "10.32996/jefas.2026.8.2.1",
+   "cited": "10.1371/journal.pone.0311984",
+   "verdict": "no_list"
+  },
+  {
+   "kind": "opencitations_only",
+   "citing": "10.62754/joe.v3i7.4450",
+   "cited": "10.1109/access.2024.3375766",
+   "verdict": "no_list"
+  },
+  {
+   "kind": "opencitations_only",
+   "citing": "10.38035/jimt.v6i1.2802",
+   "cited": "10.24912/jmieb.v4i2.9144",
+   "verdict": "no_list"
+  },
+  {
+   "kind": "opencitations_only",
+   "citing": "10.1186/s12889-025-24824-4",
+   "cited": "10.1001/jamanetworkopen.2021.15653",
+   "verdict": "doi_in_list"
+  },
+  {
+   "kind": "opencitations_only",
+   "citing": "10.1016/j.jgg.2022.01.010",
+   "cited": "10.1111/tpj.13515",
+   "verdict": "not_in_list"
+  },
+  {
+   "kind": "opencitations_only",
+   "citing": "10.23736/s2784-8469.24.04475-4",
+   "cited": "10.1097/00006534-198505000-00073",
+   "verdict": "not_in_list"
+  },
+  {
+   "kind": "opencitations_only",
+   "citing": "10.1681/asn.20233411s1241d",
+   "cited": "10.1038/s41592-022-01409-2",
+   "verdict": "no_list"
+  },
+  {
+   "kind": "opencitations_only",
+   "citing": "10.38204/tematik.v12i1.2435",
+   "cited": "10.3390/make3020018",
+   "verdict": "no_list"
+  },
+  {
+   "kind": "opencitations_only",
+   "citing": "10.1002/slct.202403459",
+   "cited": "10.3389/fmolb.2022.954926",
+   "verdict": "not_in_list"
+  },
+  {
+   "kind": "opencitations_only",
+   "citing": "10.2166/wp.2025.245",
+   "cited": "10.2166/ws.2005.0076",
+   "verdict": "doi_in_list"
+  },
+  {
+   "kind": "opencitations_only",
+   "citing": "10.3390/f17010076",
+   "cited": "10.1111/ppa.14044",
+   "verdict": "doi_in_list"
+  },
+  {
+   "kind": "opencitations_only",
+   "citing": "10.32014/2025.2518-1467.906",
+   "cited": "10.1016/j.jik.2022.100219",
+   "verdict": "no_list"
+  },
+  {
+   "kind": "opencitations_only",
+   "citing": "10.59188/jcs.v3i11.2706",
+   "cited": "10.30598/barekengvol17iss3pp1575-1584",
+   "verdict": "no_list"
+  }
+ ]
+}
