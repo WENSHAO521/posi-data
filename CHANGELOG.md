@@ -10,6 +10,17 @@ whether two PCI values across years were computed the same way." This file
 existing at all is itself new — no top-level CHANGELOG previously existed
 despite PJR-SPEC.md referencing one since v1.0.
 
+## 2026-12-31 — PQF 2.0 as shadow
+
+**No change to any published value.** PQF 1.0 stays in force.
+
+### Added
+- `PQF-2.0-SPEC.md`: PQF-2.0-shadow.1. One evidence record per criterion, no
+  points or weights, 18 languages, no part for DOIs or database listings.
+- `audits/next-generation-phase-3a-2026-12/`: 282 sampled journals and the Core
+  Collection beside PQF 1.0.
+- `governance/methodologies.json`: PQF 2.0 registered as experimental.
+
 ## 2026-12-31 — Subject classification 1.0 as shadow
 
 **No change to any published value.** PSC-CROSSWALK-0.3 and PSC 1.0 stay in

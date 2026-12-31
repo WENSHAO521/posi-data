@@ -1,0 +1,247 @@
+{
+ "methodology_version": "PQF-2.0-shadow.1",
+ "official": false,
+ "all": {
+  "journals": 32,
+  "pqf1": {
+   "scored": 32,
+   "mean": 75.1,
+   "status": {
+    "eligible": 23,
+    "review_required": 9
+   }
+  },
+  "pqf2": {
+   "site_read": 28,
+   "outcome": {
+    "review_required": 9,
+    "insufficient_evidence": 8,
+    "eligible": 15
+   },
+   "outcome_site_read": {
+    "insufficient_evidence": 8,
+    "eligible": 15,
+    "review_required": 5
+   }
+  }
+ },
+ "site_not_read": {
+  "site_unreachable": 3,
+  "site_refused": 1
+ },
+ "pqf1_status_against_pqf2_outcome": {
+  "review_required": {
+   "insufficient_evidence": 4,
+   "review_required": 4
+  },
+  "eligible": {
+   "insufficient_evidence": 4,
+   "eligible": 15,
+   "review_required": 1
+  }
+ },
+ "pqf1_mean_by_pqf2_outcome": {
+  "eligible": 83.9,
+  "insufficient_evidence": 65.8,
+  "review_required": 60.6
+ },
+ "rank_correlation_pqf1_score_with_verified_criteria": {
+  "journals": 28,
+  "spearman": 0.831
+ },
+ "criteria": {
+  "PQF2-EG-1": {
+   "class": "mandatory",
+   "verified": 28
+  },
+  "PQF2-EG-2": {
+   "class": "mandatory",
+   "verified": 26,
+   "pending_verification": 2
+  },
+  "PQF2-EI-1": {
+   "class": "recommended",
+   "no_public_evidence": 11,
+   "verified": 13,
+   "pending_verification": 4
+  },
+  "PQF2-PR-1": {
+   "class": "mandatory",
+   "verified": 26,
+   "pending_verification": 2
+  },
+  "PQF2-PR-2": {
+   "class": "recommended",
+   "no_public_evidence": 10,
+   "pending_verification": 4,
+   "verified": 14
+  },
+  "PQF2-PE-1": {
+   "class": "mandatory",
+   "no_public_evidence": 8,
+   "verified": 15,
+   "pending_verification": 5
+  },
+  "PQF2-RI-1": {
+   "class": "recommended",
+   "verified": 22,
+   "no_public_evidence": 3,
+   "pending_verification": 3
+  },
+  "PQF2-RI-2": {
+   "class": "recommended",
+   "no_public_evidence": 2,
+   "pending_verification": 11,
+   "verified": 15
+  },
+  "PQF2-AT-1": {
+   "class": "recommended",
+   "no_public_evidence": 10,
+   "verified": 15,
+   "pending_verification": 3
+  },
+  "PQF2-AT-2": {
+   "class": "recommended",
+   "verified": 28
+  },
+  "PQF2-FT-1": {
+   "class": "mandatory",
+   "no_public_evidence": 1,
+   "verified": 24,
+   "pending_verification": 3
+  },
+  "PQF2-FT-2": {
+   "class": "recommended",
+   "no_public_evidence": 7,
+   "pending_verification": 7,
+   "verified": 14
+  },
+  "PQF2-FT-3": {
+   "class": "recommended",
+   "no_public_evidence": 12,
+   "verified": 11,
+   "pending_verification": 5
+  },
+  "PQF2-CL-1": {
+   "class": "mandatory",
+   "verified": 25,
+   "pending_verification": 3
+  },
+  "PQF2-CL-2": {
+   "class": "recommended",
+   "no_public_evidence": 1,
+   "verified": 26,
+   "pending_verification": 1
+  },
+  "PQF2-DP-1": {
+   "class": "recommended",
+   "no_public_evidence": 1,
+   "verified": 24,
+   "pending_verification": 3
+  },
+  "PQF2-RG-1": {
+   "class": "recommended",
+   "verified": 15,
+   "no_public_evidence": 10,
+   "pending_verification": 3
+  },
+  "PQF2-CR-1": {
+   "class": "recommended",
+   "no_public_evidence": 1,
+   "pending_verification": 12,
+   "verified": 15
+  },
+  "PQF2-CA-1": {
+   "class": "recommended",
+   "no_public_evidence": 10,
+   "verified": 15,
+   "pending_verification": 3
+  },
+  "PQF2-CI-1": {
+   "class": "recommended",
+   "no_public_evidence": 10,
+   "verified": 15,
+   "pending_verification": 3
+  },
+  "PQF2-DM-1": {
+   "class": "recommended",
+   "no_public_evidence": 10,
+   "verified": 14,
+   "pending_verification": 4
+  },
+  "PQF2-AI-1": {
+   "class": "recommended",
+   "no_public_evidence": 7,
+   "verified": 16,
+   "pending_verification": 5
+  },
+  "PQF2-PA-1": {
+   "class": "mandatory",
+   "verified": 27,
+   "pending_verification": 1
+  },
+  "PQF2-PA-2": {
+   "class": "mandatory",
+   "verified": 28
+  },
+  "PQF2-MD-1": {
+   "class": "informational",
+   "verified": 26,
+   "pending_verification": 2
+  },
+  "PQF2-MD-2": {
+   "class": "informational",
+   "verified": 27,
+   "no_public_evidence": 1
+  },
+  "PQF2-AC-1": {
+   "class": "informational",
+   "verified": 28
+  }
+ },
+ "pending_reasons_mandatory": {
+  "mentioned_only": 2,
+  "few_pages_read": 14
+ },
+ "mandatory_set_sensitivity": {
+  "chosen": {
+   "criteria": [
+    "PQF2-EG-1",
+    "PQF2-EG-2",
+    "PQF2-PR-1",
+    "PQF2-PE-1",
+    "PQF2-FT-1",
+    "PQF2-CL-1",
+    "PQF2-PA-1",
+    "PQF2-PA-2"
+   ],
+   "outcome": {
+    "insufficient_evidence": 8,
+    "eligible": 15,
+    "review_required": 5
+   }
+  },
+  "every_must": {
+   "criteria": [
+    "PQF2-EG-1",
+    "PQF2-EG-2",
+    "PQF2-PR-1",
+    "PQF2-PE-1",
+    "PQF2-RI-1",
+    "PQF2-AT-1",
+    "PQF2-FT-1",
+    "PQF2-CL-1",
+    "PQF2-CA-1",
+    "PQF2-CI-1",
+    "PQF2-AI-1",
+    "PQF2-PA-1",
+    "PQF2-PA-2"
+   ],
+   "outcome": {
+    "insufficient_evidence": 10,
+    "eligible": 15,
+    "review_required": 3
+   }
+  }
+ }
+}
