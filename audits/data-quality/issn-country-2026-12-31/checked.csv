@@ -1,0 +1,181 @@
+posi_id,issn,before,openalex,issn_record_iso,issn_record,action
+POSI-J-000065,1420-3049,Germany,CH,CH,Switzerland,correct
+POSI-J-000259,1835-6842,Germany,GB,GB,United Kingdom,correct
+POSI-J-000273,1947-573X,Italy,GB,GB,United Kingdom,correct
+POSI-J-000276,2223-8379,United States,TW,TW,Taiwan,correct
+POSI-J-000309,1177-889X,United Kingdom,NZ,NZ,New Zealand,correct
+POSI-J-000314,1541-2563,United Kingdom,US,US,United States,correct
+POSI-J-000315,2530-0709,Spain,MX,ES,Spain,already right
+POSI-J-000388,2961-6484,United Kingdom,TZ,TZ,Tanzania,correct
+POSI-J-000454,2160-9381,Italy,US,IT,Italy,already right
+POSI-J-000462,2666-5557,Netherlands,CN,CN,China,correct
+POSI-J-000468,2314-7172,United Kingdom,EG,EG,Egypt,correct
+POSI-J-000481,2631-6315,United Kingdom,US,US,United States,correct
+POSI-J-000486,1866-8887,United Kingdom,DE,DE,Germany,correct
+POSI-J-000499,2426-0266,France,CH,FR,France,already right
+POSI-J-000501,1988-0847,Spain,DE,II,,international registration
+POSI-J-000524,1350-911X,United States,GB,US,United States,already right
+POSI-J-000871,1751-8687,United States,GB,GB,United Kingdom,correct
+POSI-J-000937,1751-8628,United States,GB,GB,United Kingdom,correct
+POSI-J-001016,1751-8644,United States,GB,GB,United Kingdom,correct
+POSI-J-001072,1755-4535,United States,GB,GB,United Kingdom,correct
+POSI-J-001118,2051-3305,United States,GB,US,United States,already right
+POSI-J-001357,1750-0443,United States,GB,US,United States,already right
+POSI-J-001680,1751-8660,United States,GB,GB,United Kingdom,correct
+POSI-J-001754,0334-6455,Poland,DE,DE,Germany,correct
+POSI-J-002163,1017-0839,Singapore,US,SG,Singapore,already right
+POSI-J-002353,1751-9675,United States,GB,GB,United Kingdom,correct
+POSI-J-002830,1751-9632,United States,GB,GB,United Kingdom,correct
+POSI-J-002922,1026-2881,Switzerland,CA,II,,international registration
+POSI-J-003313,1751-8741,United States,GB,GB,United Kingdom,correct
+POSI-J-003876,1687-8426,United Kingdom,EG,EG,Egypt,correct
+POSI-J-004052,1751-8709,United States,GB,GB,United Kingdom,correct
+POSI-J-004264,1740-357X,Switzerland,GB,GB,United Kingdom,correct
+POSI-J-004292,2514-8281,United Kingdom,BE,GB,United Kingdom,already right
+POSI-J-004477,1751-8768,United States,GB,GB,United Kingdom,correct
+POSI-J-004821,3005-1193,Slovenia,SG,SG,Singapore,correct
+POSI-J-005000,2706-6312,Côte d’Ivoire,HR,CI,Côte d’Ivoire,already right
+POSI-J-005126,1751-8849,United States,GB,GB,United Kingdom,correct
+POSI-J-005352,3005-1207,Slovenia,SG,SG,Singapore,correct
+POSI-J-005370,1450-104X,New Zealand,US,II,,international registration
+POSI-J-005775,1868-1034,United Kingdom,DE,DE,Germany,correct
+POSI-J-006415,1112-4393,United Arab Emirates,DZ,DZ,Algeria,correct
+POSI-J-006663,2053-3713,United States,GB,US,United States,already right
+POSI-J-006760,2079-3871,United Kingdom,CA,II,,international registration
+POSI-J-006833,2515-2947,United States,GB,US,United States,already right
+POSI-J-009534,2398-3396,United States,GB,US,United States,already right
+POSI-J-010074,1139-8736,Switzerland,ES,CH,Switzerland,already right
+POSI-J-010224,1658-8185,Switzerland,SA,SA,Saudi Arabia,correct
+POSI-J-010254,2195-3228,Iran,GB,DE,Germany,correct
+POSI-J-010579,2578-5826,United Kingdom,JP,GB,United Kingdom,already right
+POSI-J-011079,2095-087X,Germany,CN,CN,China,correct
+POSI-J-011604,2352-4146,India,HK,CN,China,correct
+POSI-J-011634,2551-895X,Poland,FR,FR,France,correct
+POSI-J-011742,3005-1223,Slovenia,SG,SG,Singapore,correct
+POSI-J-011881,2516-8398,United States,GB,US,United States,already right
+POSI-J-011914,0551-3677,Slovakia,PL,SK,Slovakia,already right
+POSI-J-012125,2410-0218,Slovakia,BE,SK,Slovakia,already right
+POSI-J-012261,2662-4745,Germany,SG,SG,Singapore,correct
+POSI-J-012377,1923-2993,Tunisia,CA,CA,Canada,correct
+POSI-J-012716,2716-8093,United Arab Emirates,DZ,DZ,Algeria,correct
+POSI-J-012781,3006-9491,Bulgaria,BD,BD,Bangladesh,correct
+POSI-J-012958,2514-3255,United States,GB,US,United States,already right
+POSI-J-013190,2518-0231,France,CA,II,,international registration
+POSI-J-013571,2631-7680,United States,GB,US,United States,already right
+POSI-J-013681,2632-8925,United States,GB,US,United States,already right
+POSI-J-013982,2617-9148,United Kingdom,HR,II,,international registration
+POSI-J-014307,2233-3746,Georgia,US,GE,Georgia,already right
+POSI-J-014581,2788-6921,Peru,CU,PE,Peru,already right
+POSI-J-014650,2510-523X,United States,EG,DE,Germany,correct
+POSI-J-014900,2634-1573,United States,GB,US,United States,already right
+POSI-J-015205,2836-9092,Austria,AU,US,United States,correct
+POSI-J-015281,2831-5332,Ukraine,US,US,United States,correct
+POSI-J-015310,2708-3764,Italy,US,II,,international registration
+POSI-J-015390,2790-2110,Australia,CN,MO,Macao,correct
+POSI-J-015552,2303-7423,Brunei,BA,BA,Bosnia and Herzegovina,correct
+POSI-J-015640,3005-1215,Slovenia,SG,SG,Singapore,correct
+POSI-J-015695,2767-8490,United States,FR,US,United States,already right
+POSI-J-016650,3030-5330,Malaysia,VN,MY,Malaysia,already right
+POSI-J-016668,2518-3893,Slovakia,BE,II,,international registration
+POSI-J-016803,2397-8570,United Kingdom,FR,GB,United Kingdom,already right
+POSI-J-016953,2770-7571,United Kingdom,US,US,United States,correct
+POSI-J-017217,2398-6182,United States,GB,US,United States,already right
+POSI-J-017409,2366-7958,Netherlands,DE,NL,Netherlands,already right
+POSI-J-017411,1994-7712,Kenya,ZA,KE,Kenya,already right
+POSI-J-017789,2584-0479,India,US,IN,India,already right
+POSI-J-018074,2219-0627,Pakistan,US,PK,Pakistan,already right
+POSI-J-018140,1658-8959,Saudi Arabia,US,SA,Saudi Arabia,already right
+POSI-J-018148,2959-9784,Hong Kong,CN,HK,Hong Kong,already right
+POSI-J-018156,2994-4147,Austria,AU,AU,Australia,correct
+POSI-J-018263,3008-1858,Saudi Arabia,ZA,ZA,South Africa,correct
+POSI-J-018297,3059-2658,Slovenia,SG,SG,Singapore,correct
+POSI-J-018299,2791-5301,Italy,AT,AT,Austria,correct
+POSI-J-018334,2835-687X,Puerto Rico,US,PR,Puerto Rico,already right
+POSI-J-018688,3009-6324,Ukraine,EG,EG,Egypt,correct
+POSI-J-018691,2667-9124,Georgia,US,GE,Georgia,already right
+POSI-J-018732,3009-6391,Ukraine,EG,EG,Egypt,correct
+POSI-J-018818,3033-3997,United Kingdom,IT,GB,United Kingdom,already right
+POSI-J-018840,2709-8478,Saudi Arabia,ZA,ZA,South Africa,correct
+POSI-J-018903,2990-2630,Spain,EC,ES,Spain,already right
+POSI-J-018977,3004-1570,Romania,HU,HU,Hungary,correct
+POSI-J-018978,1817-5589,Côte d’Ivoire,HR,CI,Côte d’Ivoire,already right
+POSI-J-019003,2837-181X,Ukraine,US,UA,Ukraine,already right
+POSI-J-019139,2784-9597,Italy,FR,IT,Italy,already right
+POSI-J-019247,3004-9768,Slovenia,SG,SG,Singapore,correct
+POSI-J-019298,2788-8495,Côte d’Ivoire,HR,CI,Côte d’Ivoire,already right
+POSI-J-019321,2410-4507,Mongolia,BE,MN,Mongolia,already right
+POSI-J-019330,3005-0960,Slovenia,SG,SG,Singapore,correct
+POSI-J-019361,2709-832X,Saudi Arabia,ZA,ZA,South Africa,correct
+POSI-J-019364,3004-9377,Slovenia,SG,SG,Singapore,correct
+POSI-J-019491,2449-2795,Georgia,US,GE,Georgia,already right
+POSI-J-019585,2615-9821,Vietnam,GB,VN,Vietnam,already right
+POSI-J-019595,2990-1936,Spain,EC,ES,Spain,already right
+POSI-J-019633,1687-8892,Ukraine,EG,EG,Egypt,correct
+POSI-J-019634,3006-6492,Saudi Arabia,ZA,ZA,South Africa,correct
+POSI-J-019641,3004-9520,Slovenia,SG,SG,Singapore,correct
+POSI-J-019671,2664-3022,Saudi Arabia,ZA,ZA,South Africa,correct
+POSI-J-019673,3009-7002,Ukraine,EG,EG,Egypt,correct
+POSI-J-019704,2667-9663,Georgia,US,GE,Georgia,already right
+POSI-J-019741,3007-5297,Saudi Arabia,ZA,ZA,South Africa,correct
+POSI-J-019743,3007-9055,Bulgaria,BD,BD,Bangladesh,correct
+POSI-J-019782,3006-841X,Saudi Arabia,ZA,ZA,South Africa,correct
+POSI-J-019806,3009-6839,Ukraine,EG,EG,Egypt,correct
+POSI-J-019944,3031-1004,Indonesia,VN,ID,Indonesia,already right
+POSI-J-020061,3005-9437,Saudi Arabia,ZA,ZA,South Africa,correct
+POSI-J-020102,0257-1838,Niger,NL,NE,Niger,already right
+POSI-J-020133,2707-3378,Ecuador,CU,EC,Ecuador,already right
+POSI-J-020138,1577-3388,Germany,ES,ES,Spain,correct
+POSI-J-020143,3009-6332,Ukraine,EG,EG,Egypt,correct
+POSI-J-020229,3030-1653,Lithuania,BA,LT,Lithuania,already right
+POSI-J-020255,2009-1788,Croatia,GB,HR,Croatia,already right
+POSI-J-020278,2321-6689,India,NG,IN,India,already right
+POSI-J-020319,2425-3510,Germany,FR,FR,France,correct
+POSI-J-020389,2489-4265,Åland Islands,FI,FI,Finland,correct
+POSI-J-020435,3100-5098,Romania,PL,RO,Romania,already right
+POSI-J-020517,3009-6987,Ukraine,EG,EG,Egypt,correct
+POSI-J-020984,1668-8090,Argentina,PL,AR,Argentina,already right
+POSI-J-021014,2414-0201,Austria,DE,DE,Germany,correct
+POSI-J-021022,2183-2234,Belgium,PT,PT,Portugal,correct
+POSI-J-021054,2965-8101,Brazil,CH,BR,Brazil,already right
+POSI-J-021077,1718-5556,Canada,FR,CA,Canada,already right
+POSI-J-021197,2096-0212,China,IN,CN,China,already right
+POSI-J-021363,2184-6995,Cyprus,PT,CY,Cyprus,already right
+POSI-J-021410,2587-456X,Georgia,US,GE,Georgia,already right
+POSI-J-021458,2414-6250,Germany,SI,II,,international registration
+POSI-J-021942,2285-0430,Italy,RO,RO,Romania,correct
+POSI-J-022022,2255-3371,Mexico,ES,ES,Spain,correct
+POSI-J-022075,2524-1788,Netherlands,JP,JP,Japan,correct
+POSI-J-022307,2340-5813,Spain,UY,UY,Uruguay,correct
+POSI-J-022338,2474-0896,Switzerland,GB,CH,Switzerland,already right
+POSI-J-022699,3006-2306,Congo,CD,CD,Congo - Kinshasa,correct
+POSI-J-022811,2833-0188,United States,GB,GB,United Kingdom,correct
+POSI-J-022834,1757-0522,Italy,GB,GB,United Kingdom,correct
+POSI-J-022836,3090-577X,Iran,ID,ID,Indonesia,correct
+POSI-J-022888,2981-765X,Colombia,FR,CO,Colombia,already right
+POSI-J-022951,3007-8997,Saudi Arabia,ZA,ZA,South Africa,correct
+POSI-J-022956,3078-2260,Saudi Arabia,ZA,ZA,South Africa,correct
+POSI-J-022958,2977-8441,United Kingdom,IQ,GB,United Kingdom,already right
+POSI-J-022979,3066-7399,Puerto Rico,US,PR,Puerto Rico,already right
+POSI-J-023044,2959-3832,Côte d’Ivoire,HR,CI,Côte d’Ivoire,already right
+POSI-J-023173,2706-7394,Côte d’Ivoire,HR,CI,Côte d’Ivoire,already right
+POSI-J-023223,2788-9343,Côte d’Ivoire,HR,CI,Côte d’Ivoire,already right
+POSI-J-023232,2708-390X,Côte d’Ivoire,HR,CI,Côte d’Ivoire,already right
+POSI-J-023236,1996-8310,Côte d’Ivoire,HR,CI,Côte d’Ivoire,already right
+POSI-J-023273,1756-7599,United Kingdom,IE,GB,United Kingdom,already right
+POSI-J-024313,2950-2489,Niger,NL,CN,China,correct
+POSI-J-026391,1365-2524,United States,GB,US,United States,already right
+POSI-J-027522,2046-0260,United States,GB,GB,United Kingdom,correct
+POSI-J-027953,2835-236X,United States,GB,GB,United Kingdom,correct
+POSI-J-028155,2173-5115,Netherlands,ES,ES,Spain,correct
+POSI-J-028165,2225-4757,United Kingdom,US,II,,international registration
+POSI-J-028176,2573-7732,United Kingdom,US,GB,United Kingdom,already right
+POSI-J-028178,1337-947X,Poland,SK,SK,Slovakia,correct
+POSI-J-028263,2719-8634,Israel,PL,PL,Poland,correct
+POSI-J-028325,1869-6090,United Kingdom,DE,GB,United Kingdom,already right
+POSI-J-028431,2008-9244,Germany,GB,IR,Iran,correct
+POSI-J-028570,2997-9676,United Kingdom,US,US,United States,correct
+POSI-J-002404,1749-8546,MO,,GB,United Kingdom,correct
+POSI-J-014158,2996-9506,VRA,,AU,Australia,correct
+POSI-J-019013,2837-6722,VRA,,DE,Germany,correct
+POSI-J-019701,2982-2084,VRA,,AU,Australia,correct
+POSI-J-019740,2982-2106,VRA,,AU,Australia,correct
