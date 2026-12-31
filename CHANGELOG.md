@@ -10,6 +10,19 @@ whether two PCI values across years were computed the same way." This file
 existing at all is itself new — no top-level CHANGELOG previously existed
 despite PJR-SPEC.md referencing one since v1.0.
 
+## 2026-12-31 — Global benchmark population as shadow
+
+**No change to any published value.** The Citation Ranking keeps the cohort rule
+of POSI-EVAL-1.0.
+
+### Added
+- `GLOBAL-BENCHMARK-1.0-SPEC.md`: who a journal is compared with, twelve reasons
+  for exclusion, and annual snapshots that are never edited.
+- `benchmarks/GB-2025-shadow.1/`: the first snapshot, 58,628 of 192,330 journals.
+- `audits/next-generation-phase-4b-2026-12/`: who is left out, and how far other
+  rules would move percentiles.
+- `governance/methodologies.json`: registered as experimental.
+
 ## 2026-12-31 — AJR-E, AJR-M and the step between them, version 2.0 as shadow
 
 **No change to any published value.** AJR-E-1.2, AJR-M-1.2 and LIFECYCLE-1.1
