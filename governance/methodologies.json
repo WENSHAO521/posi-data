@@ -303,6 +303,36 @@
       ]
     },
     {
+      "id": "PSC",
+      "name": "Subject classification",
+      "status": "experimental",
+      "version": "PSC-CROSSWALK-1.0-shadow",
+      "stamps": [
+        "PSC-CROSSWALK-1.0-shadow"
+      ],
+      "first_applied": null,
+      "purpose": "Assigns subjects to journals and publications, with a discipline and more than one subject where they apply.",
+      "formula": "The category with the largest share of OpenAlex topics, each mapped by its id. High confidence needs a 50% share, a 2x lead and 20 publications.",
+      "unit": "category, discipline, weights and confidence",
+      "statistical_window": "All of the journal's works in OpenAlex.",
+      "eligible_population": "Every indexed journal; publications with OpenAlex topics.",
+      "data_requirements": "OpenAlex topic counts from a dated snapshot, or a person's decision with evidence.",
+      "missing_data_policy": "No topics, or more than 10% of topics missing from the crosswalk: unclassified, with the reason.",
+      "self_citation_policy": "Not applicable: uses no citation counts.",
+      "retraction_policy": "Not applicable.",
+      "coverage_requirements": "20 publications for high confidence.",
+      "publication_rules": "Shadow only. Not published and not used for ranking.",
+      "known_limitations": [
+        "No person has reviewed the topic decisions or the level 3 disciplines.",
+        "Checked against DOAJ's editors, so on open access journals only.",
+        "Not yet run on publications."
+      ],
+      "spec": "PSC-CROSSWALK.md",
+      "implementation": "src/subjects/classify.mjs",
+      "engine_constant": null,
+      "previous_versions": []
+    },
+    {
       "id": "GLOBAL-INDEX",
       "name": "Global index population",
       "status": "in_force",
