@@ -1,0 +1,686 @@
+{
+ "snapshot": "GB-2025-shadow.3",
+ "journal_list": "df3e3ec065fd8e95c792eca5606bbe56e657a8d9810750ca464fe723d18f6663",
+ "rules": {
+  "standard_only": {
+   "population": 46682,
+   "compared": 46682,
+   "median_change": -2.5,
+   "median_absolute": 2.5,
+   "p90_absolute": 3.8,
+   "same_quarter": 0.915
+  },
+  "minimum_20_items": {
+   "population": 52500,
+   "compared": 52500,
+   "median_change": -1.2,
+   "median_absolute": 1.2,
+   "p90_absolute": 2.1,
+   "same_quarter": 0.957
+  },
+  "minimum_50_items": {
+   "population": 39758,
+   "compared": 39758,
+   "median_change": -4.5,
+   "median_absolute": 4.5,
+   "p90_absolute": 7.9,
+   "same_quarter": 0.838
+  },
+  "minimum_5_items": {
+   "population": 58323,
+   "compared": 56471,
+   "median_change": 0.7,
+   "median_absolute": 0.7,
+   "p90_absolute": 1.1,
+   "same_quarter": 0.978
+  },
+  "coverage_50": {
+   "population": 58031,
+   "compared": 56471,
+   "median_change": 0.4,
+   "median_absolute": 0.4,
+   "p90_absolute": 1,
+   "same_quarter": 0.983
+  },
+  "coverage_any_unseen_as_uncited": {
+   "population": 65074,
+   "compared": 56471,
+   "median_change": 4.4,
+   "median_absolute": 4.4,
+   "p90_absolute": 9,
+   "same_quarter": 0.827
+  },
+  "coverage_90": {
+   "population": 54751,
+   "compared": 54751,
+   "median_change": -0.4,
+   "median_absolute": 0.4,
+   "p90_absolute": 0.8,
+   "same_quarter": 0.986
+  },
+  "subject_medium_too": {
+   "population": 71978,
+   "compared": 56471,
+   "median_change": 0.6,
+   "median_absolute": 0.8,
+   "p90_absolute": 2.3,
+   "same_quarter": 0.962
+  },
+  "subject_any_confidence": {
+   "population": 80430,
+   "compared": 56471,
+   "median_change": 0.9,
+   "median_absolute": 1.1,
+   "p90_absolute": 3.1,
+   "same_quarter": 0.949
+  },
+  "all_active_with_a_leading_category": {
+   "population": 105064,
+   "compared": 56471,
+   "median_change": 9.1,
+   "median_absolute": 9.1,
+   "p90_absolute": 14.5,
+   "same_quarter": 0.677
+  },
+  "several_subjects_by_weight": {
+   "compared": 56471,
+   "median_change": 1.3,
+   "median_absolute": 1.4,
+   "p90_absolute": 3.9,
+   "same_quarter": 0.933
+  }
+ },
+ "without_group": {
+  "country": {
+   "ID": {
+    "journals": 10723,
+    "population": 45748,
+    "compared": 45748,
+    "median_change": -0.1,
+    "median_absolute": 1.1,
+    "p90_absolute": 6.5,
+    "same_quarter": 0.91
+   },
+   "US": {
+    "journals": 6841,
+    "population": 49630,
+    "compared": 49630,
+    "median_change": 1.3,
+    "median_absolute": 1.3,
+    "p90_absolute": 3.6,
+    "same_quarter": 0.939
+   },
+   "GB": {
+    "journals": 4962,
+    "population": 51509,
+    "compared": 51509,
+    "median_change": 2,
+    "median_absolute": 2,
+    "p90_absolute": 4.7,
+    "same_quarter": 0.914
+   },
+   "BR": {
+    "journals": 2238,
+    "population": 54233,
+    "compared": 54233,
+    "median_change": -0.4,
+    "median_absolute": 0.4,
+    "p90_absolute": 2.1,
+    "same_quarter": 0.971
+   },
+   "RU": {
+    "journals": 1969,
+    "population": 54502,
+    "compared": 54502,
+    "median_change": -0.3,
+    "median_absolute": 0.4,
+    "p90_absolute": 1,
+    "same_quarter": 0.979
+   },
+   "NL": {
+    "journals": 1711,
+    "population": 54760,
+    "compared": 54760,
+    "median_change": 0.5,
+    "median_absolute": 0.5,
+    "p90_absolute": 1.4,
+    "same_quarter": 0.975
+   }
+  },
+  "largest_publishers": {
+   "publisher_1": {
+    "journals": 2123,
+    "population": 54348,
+    "compared": 54348,
+    "median_change": 0.5,
+    "median_absolute": 0.5,
+    "p90_absolute": 3.2,
+    "same_quarter": 0.959
+   },
+   "publisher_2": {
+    "journals": 1497,
+    "population": 54974,
+    "compared": 54974,
+    "median_change": 0.6,
+    "median_absolute": 0.6,
+    "p90_absolute": 1.5,
+    "same_quarter": 0.971
+   },
+   "publisher_3": {
+    "journals": 1493,
+    "population": 54978,
+    "compared": 54978,
+    "median_change": 0.4,
+    "median_absolute": 0.4,
+    "p90_absolute": 1.6,
+    "same_quarter": 0.974
+   }
+  },
+  "not_in_english": {
+   "journals": 15780,
+   "population": 40691,
+   "compared": 40691,
+   "median_change": -4.8,
+   "median_absolute": 4.8,
+   "p90_absolute": 9,
+   "same_quarter": 0.818
+  },
+  "not_core_collection": {
+   "journals": 0,
+   "population": 56471,
+   "compared": 56471,
+   "median_change": 0,
+   "median_absolute": 0,
+   "p90_absolute": 0,
+   "same_quarter": 1
+  }
+ },
+ "without_lowest_quarter": {
+  "population": 42359,
+  "compared": 42359,
+  "median_change": -12.5,
+  "median_absolute": 12.5,
+  "p90_absolute": 22.5,
+  "same_quarter": 0.5
+ },
+ "left_out_for_subject": {
+  "kept": {
+   "journals": 56471,
+   "median_value": 0.267,
+   "median_items": 85
+  },
+  "subject_unknown": {
+   "journals": 30,
+   "median_value": 0.116,
+   "median_items": 29.5
+  },
+  "no_single_category": {
+   "journals": 9039,
+   "median_value": 0.155,
+   "median_items": 59
+  },
+  "subject_uncertain": {
+   "journals": 23959,
+   "median_value": 0.21,
+   "median_items": 70
+  }
+ },
+ "left_out_for_data": {
+  "too_few_items": {
+   "journals": 13861,
+   "median_value": 0,
+   "median_items": 5
+  },
+  "citations_not_observable": {
+   "journals": 14921,
+   "median_value": 0.00335,
+   "median_items": 51
+  },
+  "inventory_incomplete": {
+   "journals": 255,
+   "median_value": 0.315,
+   "median_items": 152
+  }
+ },
+ "inclusion": {
+  "region": {
+   "South-East Asia": {
+    "active": 27759,
+    "in_benchmark": 0.418,
+    "few_items": 0.0652,
+    "not_observable": 0.201,
+    "subject": 0.315
+   },
+   "Northern, Southern and Western Europe": {
+    "active": 23041,
+    "in_benchmark": 0.59,
+    "few_items": 0.068,
+    "not_observable": 0.0666,
+    "subject": 0.272
+   },
+   "North America": {
+    "active": 14450,
+    "in_benchmark": 0.516,
+    "few_items": 0.162,
+    "not_observable": 0.0574,
+    "subject": 0.262
+   },
+   "unknown": {
+    "active": 12089,
+    "in_benchmark": 0.373,
+    "few_items": 0.246,
+    "not_observable": 0.079,
+    "subject": 0.301
+   },
+   "Latin America and Caribbean": {
+    "active": 10037,
+    "in_benchmark": 0.437,
+    "few_items": 0.0693,
+    "not_observable": 0.245,
+    "subject": 0.247
+   },
+   "Eastern Europe": {
+    "active": 9418,
+    "in_benchmark": 0.607,
+    "few_items": 0.0513,
+    "not_observable": 0.0559,
+    "subject": 0.282
+   },
+   "South Asia": {
+    "active": 7157,
+    "in_benchmark": 0.421,
+    "few_items": 0.159,
+    "not_observable": 0.154,
+    "subject": 0.264
+   },
+   "East Asia": {
+    "active": 5960,
+    "in_benchmark": 0.376,
+    "few_items": 0.312,
+    "not_observable": 0.112,
+    "subject": 0.199
+   },
+   "West Asia": {
+    "active": 3679,
+    "in_benchmark": 0.514,
+    "few_items": 0.084,
+    "not_observable": 0.0902,
+    "subject": 0.31
+   },
+   "Africa": {
+    "active": 3659,
+    "in_benchmark": 0.379,
+    "few_items": 0.15,
+    "not_observable": 0.212,
+    "subject": 0.256
+   },
+   "Oceania": {
+    "active": 895,
+    "in_benchmark": 0.54,
+    "few_items": 0.191,
+    "not_observable": 0.038,
+    "subject": 0.23
+   }
+  },
+  "language": {
+   "en": {
+    "active": 80470,
+    "in_benchmark": 0.5,
+    "few_items": 0.116,
+    "not_observable": 0.0987,
+    "subject": 0.282
+   },
+   "id": {
+    "active": 10351,
+    "in_benchmark": 0.44,
+    "few_items": 0.0619,
+    "not_observable": 0.108,
+    "subject": 0.389
+   },
+   "es": {
+    "active": 6714,
+    "in_benchmark": 0.444,
+    "few_items": 0.0792,
+    "not_observable": 0.239,
+    "subject": 0.236
+   },
+   "pt": {
+    "active": 4707,
+    "in_benchmark": 0.441,
+    "few_items": 0.0741,
+    "not_observable": 0.243,
+    "subject": 0.24
+   },
+   "fr": {
+    "active": 1986,
+    "in_benchmark": 0.537,
+    "few_items": 0.0821,
+    "not_observable": 0.0921,
+    "subject": 0.288
+   },
+   "tr": {
+    "active": 1658,
+    "in_benchmark": 0.51,
+    "few_items": 0.079,
+    "not_observable": 0.0838,
+    "subject": 0.328
+   },
+   "ja": {
+    "active": 1550,
+    "in_benchmark": 0.0258,
+    "few_items": 0.665,
+    "not_observable": 0.288,
+    "subject": 0.0213
+   },
+   "de": {
+    "active": 1474,
+    "in_benchmark": 0.555,
+    "few_items": 0.102,
+    "not_observable": 0.128,
+    "subject": 0.215
+   },
+   "unknown": {
+    "active": 1428,
+    "in_benchmark": 0.306,
+    "few_items": 0.412,
+    "not_observable": 0.0182,
+    "subject": 0.263
+   },
+   "ru": {
+    "active": 1252,
+    "in_benchmark": 0.509,
+    "few_items": 0.0791,
+    "not_observable": 0.102,
+    "subject": 0.308
+   },
+   "ar": {
+    "active": 1024,
+    "in_benchmark": 0.535,
+    "few_items": 0.0664,
+    "not_observable": 0.146,
+    "subject": 0.248
+   },
+   "th": {
+    "active": 858,
+    "in_benchmark": 0.00816,
+    "few_items": 0.0291,
+    "not_observable": 0.945,
+    "subject": 0.0175
+   },
+   "pl": {
+    "active": 658,
+    "in_benchmark": 0.55,
+    "few_items": 0.076,
+    "not_observable": 0.0988,
+    "subject": 0.275
+   },
+   "uk": {
+    "active": 637,
+    "in_benchmark": 0.603,
+    "few_items": 0.0377,
+    "not_observable": 0.105,
+    "subject": 0.246
+   },
+   "zh": {
+    "active": 501,
+    "in_benchmark": 0.277,
+    "few_items": 0.399,
+    "not_observable": 0.132,
+    "subject": 0.192
+   }
+  },
+  "doi": {
+   "Crossref": {
+    "active": 99557,
+    "in_benchmark": 0.562,
+    "few_items": 0.0849,
+    "not_observable": 0.022,
+    "subject": 0.328
+   },
+   "mostly without DOI": {
+    "active": 12983,
+    "in_benchmark": 0.00208,
+    "few_items": 0.274,
+    "not_observable": 0.721,
+    "subject": 0.00262
+   },
+   "other agency": {
+    "active": 5827,
+    "in_benchmark": 0.0836,
+    "few_items": 0.327,
+    "not_observable": 0.539,
+    "subject": 0.0503
+   }
+  },
+  "publisher_journals": {
+   "1": {
+    "active": 16183,
+    "in_benchmark": 0.483,
+    "few_items": 0.116,
+    "not_observable": 0.108,
+    "subject": 0.291
+   },
+   "10 to 99": {
+    "active": 41574,
+    "in_benchmark": 0.485,
+    "few_items": 0.112,
+    "not_observable": 0.114,
+    "subject": 0.287
+   },
+   "2 to 9": {
+    "active": 26121,
+    "in_benchmark": 0.43,
+    "few_items": 0.118,
+    "not_observable": 0.148,
+    "subject": 0.302
+   },
+   "100 to 999": {
+    "active": 16965,
+    "in_benchmark": 0.565,
+    "few_items": 0.0897,
+    "not_observable": 0.0496,
+    "subject": 0.293
+   },
+   "1,000 or more": {
+    "active": 11103,
+    "in_benchmark": 0.668,
+    "few_items": 0.0204,
+    "not_observable": 0.00369,
+    "subject": 0.304
+   },
+   "unknown": {
+    "active": 6655,
+    "in_benchmark": 0.0365,
+    "few_items": 0.382,
+    "not_observable": 0.554,
+    "subject": 0.0275
+   }
+  },
+  "domain": {
+   "P5": {
+    "active": 41778,
+    "in_benchmark": 0.549,
+    "few_items": 0.0989,
+    "not_observable": 0.157,
+    "subject": 0.194
+   },
+   "P3": {
+    "active": 22560,
+    "in_benchmark": 0.541,
+    "few_items": 0.127,
+    "not_observable": 0.0939,
+    "subject": 0.235
+   },
+   "P6": {
+    "active": 17622,
+    "in_benchmark": 0.547,
+    "few_items": 0.0951,
+    "not_observable": 0.14,
+    "subject": 0.215
+   },
+   "none": {
+    "active": 13506,
+    "in_benchmark": 0,
+    "few_items": 0.177,
+    "not_observable": 0.15,
+    "subject": 0.671
+   },
+   "P1": {
+    "active": 11599,
+    "in_benchmark": 0.535,
+    "few_items": 0.127,
+    "not_observable": 0.0674,
+    "subject": 0.268
+   },
+   "P2": {
+    "active": 7538,
+    "in_benchmark": 0.463,
+    "few_items": 0.128,
+    "not_observable": 0.072,
+    "subject": 0.333
+   },
+   "P4": {
+    "active": 3998,
+    "in_benchmark": 0.494,
+    "few_items": 0.107,
+    "not_observable": 0.11,
+    "subject": 0.287
+   }
+  },
+  "region_with_50_items_mostly_with_doi": {
+   "all other journals": {
+    "active": 55600,
+    "in_benchmark": 0.301,
+    "few_items": 0.25,
+    "not_observable": 0.216,
+    "subject": 0.232
+   },
+   "Northern, Southern and Western Europe": {
+    "active": 16472,
+    "in_benchmark": 0.673,
+    "few_items": 0,
+    "not_observable": 0.0291,
+    "subject": 0.294
+   },
+   "South-East Asia": {
+    "active": 12286,
+    "in_benchmark": 0.523,
+    "few_items": 0,
+    "not_observable": 0.108,
+    "subject": 0.368
+   },
+   "North America": {
+    "active": 8340,
+    "in_benchmark": 0.68,
+    "few_items": 0,
+    "not_observable": 0.00911,
+    "subject": 0.305
+   },
+   "Eastern Europe": {
+    "active": 6888,
+    "in_benchmark": 0.678,
+    "few_items": 0,
+    "not_observable": 0.0234,
+    "subject": 0.295
+   },
+   "Latin America and Caribbean": {
+    "active": 5187,
+    "in_benchmark": 0.626,
+    "few_items": 0,
+    "not_observable": 0.0671,
+    "subject": 0.305
+   },
+   "unknown": {
+    "active": 3674,
+    "in_benchmark": 0.606,
+    "few_items": 0,
+    "not_observable": 0.0318,
+    "subject": 0.361
+   },
+   "South Asia": {
+    "active": 3069,
+    "in_benchmark": 0.622,
+    "few_items": 0,
+    "not_observable": 0.0499,
+    "subject": 0.324
+   },
+   "East Asia": {
+    "active": 2591,
+    "in_benchmark": 0.668,
+    "few_items": 0,
+    "not_observable": 0.00618,
+    "subject": 0.323
+   },
+   "West Asia": {
+    "active": 2188,
+    "in_benchmark": 0.622,
+    "few_items": 0,
+    "not_observable": 0.0279,
+    "subject": 0.347
+   },
+   "Africa": {
+    "active": 1548,
+    "in_benchmark": 0.579,
+    "few_items": 0,
+    "not_observable": 0.0891,
+    "subject": 0.328
+   }
+  }
+ },
+ "against_published_2026": {
+  "before": 50983,
+  "stayed": 27439,
+  "stayed_other_category": 7772,
+  "left": {
+   "subject_uncertain": 10570,
+   "no_single_category": 2120,
+   "no_items_in_window": 701,
+   "too_few_items": 412,
+   "identity_shared": 32,
+   "inventory_incomplete": 161,
+   "identity_conflict": 39,
+   "citations_not_observable": 1626,
+   "not_in_sources": 6,
+   "mostly_other_paper_types": 84,
+   "subject_unknown": 4,
+   "no_comparison_group": 1
+  },
+  "gone": 13,
+  "merged": 3,
+  "joined": 21260
+ },
+ "curated_list_as_population": {
+  "journals": 2679,
+  "median_percentile_within_it_of_journals_in_the_global": {
+   "20-30": {
+    "journals": 19,
+    "percentile": 5.7
+   },
+   "40-50": {
+    "journals": 46,
+    "percentile": 8.7
+   },
+   "60-70": {
+    "journals": 253,
+    "percentile": 22.8
+   },
+   "80-90": {
+    "journals": 622,
+    "percentile": 53.5
+   }
+  }
+ },
+ "core_collection": {
+  "operator": {
+   "no_items_in_window": 13,
+   "not_in_sources": 1
+  },
+  "partner": {
+   "citations_not_observable": 2,
+   "no_items_in_window": 1
+  },
+  "others": {
+   "no_items_in_window": 15
+  }
+ }
+}

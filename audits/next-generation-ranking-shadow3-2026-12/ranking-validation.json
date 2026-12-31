@@ -1,0 +1,1078 @@
+{
+ "ranking_sha256": "13063397eb8e23c255125c55bfa5d8d6dc08bbf8be96471fcbce0ef7bee039ab",
+ "recount": {
+  "journals": 56432,
+  "other_percentile": 0,
+  "other_quartile": 0
+ },
+ "from_published": {
+  "ranked_in_both": 35188,
+  "ranked_before_position_only_now": 12690,
+  "of_these_with_a_quartile": 6460,
+  "same_category": 27431,
+  "whole_change": {
+   "journals": 35188,
+   "rank_correlation": 0.858,
+   "median_change": 1.9,
+   "median_shift": 7.1,
+   "p90_shift": 25.9,
+   "same_quartile": 0.647,
+   "two_or_more_quartiles": 0.04,
+   "with_zone": 30198,
+   "same_zone": 0.72,
+   "quartiles": {
+    "Q1": {
+     "Q1": 8014,
+     "Q2": 1238,
+     "Q3": 138,
+     "Q4": 18
+    },
+    "Q2": {
+     "Q1": 2095,
+     "Q2": 5234,
+     "Q3": 1609,
+     "Q4": 205
+    },
+    "Q3": {
+     "Q1": 410,
+     "Q2": 2397,
+     "Q3": 4425,
+     "Q4": 1369
+    },
+    "Q4": {
+     "Q1": 88,
+     "Q2": 536,
+     "Q3": 2326,
+     "Q4": 5086
+    }
+   },
+   "zones": {
+    "1": {
+     "1": 1279,
+     "2": 451,
+     "3": 22,
+     "4": 0
+    },
+    "2": {
+     "1": 665,
+     "2": 3430,
+     "3": 1011,
+     "4": 39
+    },
+    "3": {
+     "1": 92,
+     "2": 1698,
+     "3": 6375,
+     "4": 1599
+    },
+    "4": {
+     "1": 11,
+     "2": 202,
+     "3": 2658,
+     "4": 10666
+    }
+   }
+  },
+  "whole_change_same_category": {
+   "journals": 27431,
+   "rank_correlation": 0.868,
+   "median_change": 1.5,
+   "median_shift": 6.6,
+   "p90_shift": 24.9,
+   "same_quartile": 0.66,
+   "two_or_more_quartiles": 0.035,
+   "with_zone": 23536,
+   "same_zone": 0.735
+  },
+  "step_1_only_journals_in_both": {
+   "journals": 35188,
+   "rank_correlation": 0.996,
+   "median_change": -0.9,
+   "median_shift": 1,
+   "p90_shift": 5.7,
+   "same_quartile": 0.926,
+   "two_or_more_quartiles": 0,
+   "with_zone": 30198,
+   "same_zone": 0.943
+  },
+  "step_2_new_indicator": {
+   "journals": 35188,
+   "rank_correlation": 0.882,
+   "median_change": -0.5,
+   "median_shift": 5.8,
+   "p90_shift": 23.3,
+   "same_quartile": 0.689,
+   "two_or_more_quartiles": 0.03,
+   "with_zone": 30198,
+   "same_zone": 0.777,
+   "quartiles": {
+    "Q1": {
+     "Q1": 7300,
+     "Q2": 1356,
+     "Q3": 127,
+     "Q4": 19
+    },
+    "Q2": {
+     "Q1": 1208,
+     "Q2": 5442,
+     "Q3": 1920,
+     "Q4": 229
+    },
+    "Q3": {
+     "Q1": 231,
+     "Q2": 1629,
+     "Q3": 4947,
+     "Q4": 1989
+    },
+    "Q4": {
+     "Q1": 64,
+     "Q2": 371,
+     "Q3": 1802,
+     "Q4": 6554
+    }
+   },
+   "zones": {
+    "1": {
+     "1": 1176,
+     "2": 430,
+     "3": 25,
+     "4": 2
+    },
+    "2": {
+     "1": 362,
+     "2": 3345,
+     "3": 1046,
+     "4": 47
+    },
+    "3": {
+     "1": 65,
+     "2": 943,
+     "3": 6510,
+     "4": 1893
+    },
+    "4": {
+     "1": 11,
+     "2": 103,
+     "3": 1794,
+     "4": 12446
+    }
+   }
+  },
+  "step_3_new_category": {
+   "journals": 35188,
+   "rank_correlation": 0.985,
+   "median_change": 0.4,
+   "median_shift": 1.1,
+   "p90_shift": 7.7,
+   "same_quartile": 0.899,
+   "two_or_more_quartiles": 0.001,
+   "with_zone": 30198,
+   "same_zone": 0.921,
+   "quartiles": {
+    "Q1": {
+     "Q1": 8270,
+     "Q2": 524,
+     "Q3": 9,
+     "Q4": 0
+    },
+    "Q2": {
+     "Q1": 510,
+     "Q2": 7595,
+     "Q3": 687,
+     "Q4": 6
+    },
+    "Q3": {
+     "Q1": 19,
+     "Q2": 680,
+     "Q3": 7543,
+     "Q4": 554
+    },
+    "Q4": {
+     "Q1": 0,
+     "Q2": 4,
+     "Q3": 554,
+     "Q4": 8233
+    }
+   },
+   "zones": {
+    "1": {
+     "1": 1437,
+     "2": 176,
+     "3": 1,
+     "4": 0
+    },
+    "2": {
+     "1": 175,
+     "2": 4227,
+     "3": 417,
+     "4": 2
+    },
+    "3": {
+     "1": 0,
+     "2": 414,
+     "3": 8365,
+     "4": 596
+    },
+    "4": {
+     "1": 0,
+     "2": 5,
+     "3": 597,
+     "4": 13786
+    }
+   }
+  },
+  "step_4_whole_population": {
+   "journals": 35188,
+   "rank_correlation": 0.995,
+   "median_change": 4.6,
+   "median_shift": 4.6,
+   "p90_shift": 9.1,
+   "same_quartile": 0.82,
+   "two_or_more_quartiles": 0,
+   "with_zone": 30198,
+   "same_zone": 0.87
+  }
+ },
+ "time": {
+  "windows": {
+   "a": {
+    "items": [
+     2021,
+     2023
+    ],
+    "citing": [
+     2021,
+     2024
+    ]
+   },
+   "b": {
+    "items": [
+     2022,
+     2024
+    ],
+    "citing": [
+     2022,
+     2025
+    ]
+   },
+   "c": {
+    "items": [
+     2021,
+     2022
+    ],
+    "citing": [
+     2021,
+     2023
+    ]
+   },
+   "d": {
+    "items": [
+     2023,
+     2024
+    ],
+    "citing": [
+     2023,
+     2025
+    ]
+   }
+  },
+  "one_year_apart_three_year_windows": {
+   "journals": 50827,
+   "rank_correlation": 0.939,
+   "median_change": -0.3,
+   "median_shift": 4,
+   "p90_shift": 15.6,
+   "same_quartile": 0.773,
+   "two_or_more_quartiles": 0.011,
+   "with_zone": 45690,
+   "same_zone": 0.844,
+   "quartiles": {
+    "Q1": {
+     "Q1": 11160,
+     "Q2": 1462,
+     "Q3": 72,
+     "Q4": 15
+    },
+    "Q2": {
+     "Q1": 1420,
+     "Q2": 9063,
+     "Q3": 2115,
+     "Q4": 114
+    },
+    "Q3": {
+     "Q1": 96,
+     "Q2": 1981,
+     "Q3": 8566,
+     "Q4": 2059
+    },
+    "Q4": {
+     "Q1": 33,
+     "Q2": 206,
+     "Q3": 1949,
+     "Q4": 10516
+    }
+   },
+   "zones": {
+    "1": {
+     "1": 1965,
+     "2": 390,
+     "3": 15,
+     "4": 2
+    },
+    "2": {
+     "1": 398,
+     "2": 5551,
+     "3": 1139,
+     "4": 21
+    },
+    "3": {
+     "1": 16,
+     "2": 1112,
+     "3": 10837,
+     "4": 1965
+    },
+    "4": {
+     "1": 5,
+     "2": 54,
+     "3": 2001,
+     "4": 20219
+    }
+   }
+  },
+  "two_years_apart_no_publication_in_common": {
+   "journals": 44177,
+   "rank_correlation": 0.819,
+   "median_change": 0.1,
+   "median_shift": 7.9,
+   "p90_shift": 29.1,
+   "same_quartile": 0.62,
+   "two_or_more_quartiles": 0.055,
+   "with_zone": 40478,
+   "same_zone": 0.722,
+   "quartiles": {
+    "Q1": {
+     "Q1": 8530,
+     "Q2": 1904,
+     "Q3": 474,
+     "Q4": 141
+    },
+    "Q2": {
+     "Q1": 2067,
+     "Q2": 5897,
+     "Q3": 2356,
+     "Q4": 725
+    },
+    "Q3": {
+     "Q1": 350,
+     "Q2": 2626,
+     "Q3": 5429,
+     "Q4": 2641
+    },
+    "Q4": {
+     "Q1": 102,
+     "Q2": 618,
+     "Q3": 2785,
+     "Q4": 7532
+    }
+   },
+   "zones": {
+    "1": {
+     "1": 1368,
+     "2": 567,
+     "3": 112,
+     "4": 22
+    },
+    "2": {
+     "1": 622,
+     "2": 3761,
+     "3": 1542,
+     "4": 276
+    },
+    "3": {
+     "1": 77,
+     "2": 1689,
+     "3": 7528,
+     "4": 2990
+    },
+    "4": {
+     "1": 22,
+     "2": 203,
+     "3": 3141,
+     "4": 16558
+    }
+   }
+  },
+  "same_two_years_cut_in_half": {
+   "journals": 41915,
+   "rank_correlation": 0.879,
+   "median_change": 0,
+   "median_shift": 6,
+   "p90_shift": 23.3,
+   "same_quartile": 0.688,
+   "two_or_more_quartiles": 0.03,
+   "with_zone": 37829,
+   "same_zone": 0.782,
+   "quartiles": {
+    "Q1": {
+     "Q1": 8674,
+     "Q2": 1561,
+     "Q3": 204,
+     "Q4": 42
+    },
+    "Q2": {
+     "Q1": 1567,
+     "Q2": 6556,
+     "Q3": 1973,
+     "Q4": 387
+    },
+    "Q3": {
+     "Q1": 197,
+     "Q2": 1982,
+     "Q3": 5931,
+     "Q4": 2367
+    },
+    "Q4": {
+     "Q1": 43,
+     "Q2": 383,
+     "Q3": 2372,
+     "Q4": 7676
+    }
+   },
+   "zones": {
+    "1": {
+     "1": 1459,
+     "2": 470,
+     "3": 34,
+     "4": 10
+    },
+    "2": {
+     "1": 473,
+     "2": 4035,
+     "3": 1283,
+     "4": 101
+    },
+    "3": {
+     "1": 45,
+     "2": 1257,
+     "3": 8037,
+     "4": 2222
+    },
+    "4": {
+     "1": 5,
+     "2": 96,
+     "3": 2234,
+     "4": 16068
+    }
+   }
+  },
+  "from_200_items": {
+   "one_year_apart": {
+    "journals": 12920,
+    "rank_correlation": 0.98,
+    "median_change": 0,
+    "median_shift": 2.3,
+    "p90_shift": 8.5,
+    "same_quartile": 0.871,
+    "two_or_more_quartiles": 0.002,
+    "with_zone": 12006,
+    "same_zone": 0.904
+   },
+   "two_years_apart": {
+    "journals": 12730,
+    "rank_correlation": 0.932,
+    "median_change": 0,
+    "median_shift": 4.7,
+    "p90_shift": 16.7,
+    "same_quartile": 0.763,
+    "two_or_more_quartiles": 0.014,
+    "with_zone": 11835,
+    "same_zone": 0.813
+   },
+   "cut_in_half": {
+    "journals": 12891,
+    "rank_correlation": 0.962,
+    "median_change": 0,
+    "median_shift": 3.4,
+    "p90_shift": 12.4,
+    "same_quartile": 0.816,
+    "two_or_more_quartiles": 0.004,
+    "with_zone": 11954,
+    "same_zone": 0.863
+   }
+  }
+ },
+ "resampling": {
+  "draws": 200,
+  "by_items": {
+   "10 to 19": {
+    "journals": 3970,
+    "median_range": 27.377,
+    "quartile_held_in_90_percent": 0.4,
+    "quartile_held_in_under_half": 0.112
+   },
+   "20 to 49": {
+    "journals": 12733,
+    "median_range": 23.11,
+    "quartile_held_in_90_percent": 0.359,
+    "quartile_held_in_under_half": 0.052
+   },
+   "50 to 199": {
+    "journals": 26736,
+    "median_range": 14.783,
+    "quartile_held_in_90_percent": 0.536,
+    "quartile_held_in_under_half": 0.029
+   },
+   "200 to 999": {
+    "journals": 10966,
+    "median_range": 6.446,
+    "quartile_held_in_90_percent": 0.795,
+    "quartile_held_in_under_half": 0.017
+   },
+   "1,000 or more": {
+    "journals": 2027,
+    "median_range": 2.55,
+    "quartile_held_in_90_percent": 0.92,
+    "quartile_held_in_under_half": 0.007
+   }
+  },
+  "all": {
+   "journals": 56432,
+   "median_range": 14.031,
+   "quartile_held_in_90_percent": 0.55,
+   "quartile_held_in_under_half": 0.037
+  },
+  "by_quartile": {
+   "Q1": {
+    "journals": 14110,
+    "quartile_held_in_90_percent": 0.774
+   },
+   "Q2": {
+    "journals": 14115,
+    "quartile_held_in_90_percent": 0.424
+   },
+   "Q3": {
+    "journals": 14103,
+    "quartile_held_in_90_percent": 0.327
+   },
+   "Q4": {
+    "journals": 14104,
+    "quartile_held_in_90_percent": 0.677
+   }
+  },
+  "zone_reached_even_at_the_lower_end": {
+   "1": {
+    "1": 1687,
+    "2": 847,
+    "3": 12,
+    "4": 4
+   },
+   "2": {
+    "1": 0,
+    "2": 5011,
+    "3": 2563,
+    "4": 43
+   },
+   "3": {
+    "1": 0,
+    "2": 0,
+    "3": 9667,
+    "4": 4970
+   },
+   "4": {
+    "1": 0,
+    "2": 0,
+    "3": 0,
+    "4": 21844
+   }
+  },
+  "zone_1_by_items": {
+   "20 to 49": {
+    "journals": 10602,
+    "in_zone_1": 0.019,
+    "still_zone_1_at_the_lower_end": 0.007
+   },
+   "50 to 199": {
+    "journals": 24024,
+    "in_zone_1": 0.04,
+    "still_zone_1_at_the_lower_end": 0.022
+   },
+   "200 to 999": {
+    "journals": 10085,
+    "in_zone_1": 0.103,
+    "still_zone_1_at_the_lower_end": 0.076
+   },
+   "1,000 or more": {
+    "journals": 1937,
+    "in_zone_1": 0.183,
+    "still_zone_1_at_the_lower_end": 0.161
+   }
+  }
+ },
+ "ties": {
+  "tied": 2719,
+  "tied_without_citations": 1993,
+  "best_rank_of_the_group": {
+   "journals": 56432,
+   "rank_correlation": 1,
+   "median_change": 0,
+   "median_shift": 0,
+   "p90_shift": 0,
+   "same_quartile": 1,
+   "two_or_more_quartiles": 0,
+   "with_zone": 46648,
+   "same_zone": 1
+  },
+  "worst_rank_of_the_group": {
+   "journals": 56432,
+   "rank_correlation": 1,
+   "median_change": 0,
+   "median_shift": 0,
+   "p90_shift": 0,
+   "same_quartile": 1,
+   "two_or_more_quartiles": 0,
+   "with_zone": 46648,
+   "same_zone": 1
+  },
+  "largest_share_without_citations": {
+   "category": "P6.01",
+   "journals": 1745,
+   "without_citations": 138,
+   "share": 0.079
+  }
+ },
+ "population": {
+  "standard_only": {
+   "journals": 46648,
+   "rank_correlation": 0.999,
+   "median_change": -2.5,
+   "median_shift": 2.5,
+   "p90_shift": 3.8,
+   "same_quartile": 0.915,
+   "two_or_more_quartiles": 0,
+   "with_zone": 46648,
+   "same_zone": 0.945
+  },
+  "medium_subjects_too": {
+   "journals": 56432,
+   "rank_correlation": 0.999,
+   "median_change": 0.6,
+   "median_shift": 0.8,
+   "p90_shift": 2.3,
+   "same_quartile": 0.962,
+   "two_or_more_quartiles": 0,
+   "with_zone": 46648,
+   "same_zone": 0.97
+  },
+  "every_leading_category_too": {
+   "journals": 56432,
+   "rank_correlation": 0.999,
+   "median_change": 0.9,
+   "median_shift": 1.1,
+   "p90_shift": 3.1,
+   "same_quartile": 0.949,
+   "two_or_more_quartiles": 0,
+   "with_zone": 46648,
+   "same_zone": 0.96
+  },
+  "without_United States": {
+   "journals": 49595,
+   "rank_correlation": 0.999,
+   "median_change": 1.3,
+   "median_shift": 1.3,
+   "p90_shift": 3.6,
+   "same_quartile": 0.939,
+   "two_or_more_quartiles": 0,
+   "with_zone": 40878,
+   "same_zone": 0.947
+  },
+  "without_United Kingdom": {
+   "journals": 51480,
+   "rank_correlation": 0.999,
+   "median_change": 2,
+   "median_shift": 2,
+   "p90_shift": 4.7,
+   "same_quartile": 0.914,
+   "two_or_more_quartiles": 0,
+   "with_zone": 42231,
+   "same_zone": 0.915
+  },
+  "without_Indonesia": {
+   "journals": 45710,
+   "rank_correlation": 0.993,
+   "median_change": -0.1,
+   "median_shift": 1.1,
+   "p90_shift": 6.5,
+   "same_quartile": 0.91,
+   "two_or_more_quartiles": 0,
+   "with_zone": 38033,
+   "same_zone": 0.926
+  },
+  "random_half": {
+   "journals": 28417,
+   "rank_correlation": 0.999,
+   "median_change": -0.1,
+   "median_shift": 0.4,
+   "p90_shift": 1.5,
+   "same_quartile": 0.976,
+   "two_or_more_quartiles": 0,
+   "with_zone": 23422,
+   "same_zone": 0.982
+  },
+  "category_size": {
+   "20": {
+    "draws": 5100,
+    "median_shift": 5.303,
+    "p90_shift": 14.416,
+    "same_quartile": 0.776,
+    "same_zone": 0.814
+   },
+   "30": {
+    "draws": 5100,
+    "median_shift": 4.329,
+    "p90_shift": 11.997,
+    "same_quartile": 0.803,
+    "same_zone": 0.836
+   },
+   "50": {
+    "draws": 5100,
+    "median_shift": 3.539,
+    "p90_shift": 9.608,
+    "same_quartile": 0.842,
+    "same_zone": 0.868
+   },
+   "100": {
+    "draws": 5100,
+    "median_shift": 2.343,
+    "p90_shift": 6.705,
+    "same_quartile": 0.896,
+    "same_zone": 0.911
+   },
+   "200": {
+    "draws": 5100,
+    "median_shift": 1.74,
+    "p90_shift": 4.809,
+    "same_quartile": 0.921,
+    "same_zone": 0.94
+   }
+  }
+ },
+ "coverage_and_self_citations": {
+  "unseen_cited_like_the_seen": {
+   "journals": 56432,
+   "rank_correlation": 1,
+   "median_change": -0.1,
+   "median_shift": 0.2,
+   "p90_shift": 0.5,
+   "same_quartile": 0.989,
+   "two_or_more_quartiles": 0,
+   "with_zone": 46648,
+   "same_zone": 0.995
+  },
+  "those_under_90_percent": {
+   "journals": 1719,
+   "rank_correlation": 0.997,
+   "median_change": 3.3,
+   "median_shift": 3.3,
+   "p90_shift": 6.5,
+   "same_quartile": 0.882,
+   "two_or_more_quartiles": 0,
+   "with_zone": 0,
+   "same_zone": null
+  },
+  "without_self_citations": {
+   "journals": 56432,
+   "rank_correlation": 0.989,
+   "median_change": 0.8,
+   "median_shift": 1.4,
+   "p90_shift": 3.9,
+   "same_quartile": 0.921,
+   "two_or_more_quartiles": 0.002,
+   "with_zone": 46648,
+   "same_zone": 0.944,
+   "quartiles": {
+    "Q1": {
+     "Q1": 13506,
+     "Q2": 554,
+     "Q3": 36,
+     "Q4": 14
+    },
+    "Q2": {
+     "Q1": 603,
+     "Q2": 12673,
+     "Q3": 767,
+     "Q4": 72
+    },
+    "Q3": {
+     "Q1": 0,
+     "Q2": 888,
+     "Q3": 12499,
+     "Q4": 716
+    },
+    "Q4": {
+     "Q1": 0,
+     "Q2": 0,
+     "Q3": 802,
+     "Q4": 13302
+    }
+   },
+   "zones": {
+    "1": {
+     "1": 2398,
+     "2": 144,
+     "3": 5,
+     "4": 3
+    },
+    "2": {
+     "1": 152,
+     "2": 7031,
+     "3": 421,
+     "4": 13
+    },
+    "3": {
+     "1": 0,
+     "2": 433,
+     "3": 13491,
+     "4": 713
+    },
+    "4": {
+     "1": 0,
+     "2": 0,
+     "3": 714,
+     "4": 21130
+    }
+   }
+  }
+ },
+ "subject": {
+  "positions": {
+   "medium": {
+    "journals": 15507,
+    "with_a_quartile": 0.548,
+    "at_80_percent": 0.682,
+    "at_all": 0.197
+   },
+   "low": {
+    "journals": 8452,
+    "with_a_quartile": 0.522,
+    "at_80_percent": 0.65,
+    "at_all": 0.178
+   },
+   "no single category": {
+    "journals": 9039,
+    "with_a_quartile": 0.393,
+    "at_80_percent": 0.543,
+    "at_all": 0.129
+   }
+  },
+  "quartiles_of_positions": {
+   "Q1": 4196,
+   "Q2": 2672,
+   "Q3": 2478,
+   "Q4": 7119,
+   "none": 16533
+  },
+  "spread_between_categories": {
+   "median": 8.145,
+   "p90": 18.75
+  },
+  "members_in_their_second_category": {
+   "journals": 8914,
+   "rank_correlation": 0.956,
+   "median_change": -0.3,
+   "median_shift": 5.3,
+   "p90_shift": 13.2,
+   "same_quartile": 0.754,
+   "two_or_more_quartiles": 0.002,
+   "with_zone": 7299,
+   "same_zone": 0.821
+  }
+ },
+ "registration_agency": {
+  "without_citations": {
+   "Crossref": {
+    "journals": 55917,
+    "share": 0.034
+   },
+   "other agency": {
+    "journals": 485,
+    "share": 0.153
+   }
+  },
+  "items": [
+   {
+    "agency": "Crossref",
+    "items": 20634599,
+    "cited": 0.622,
+    "known_from_openalex_alone": 0.109
+   },
+   {
+    "agency": "other agency",
+    "items": 564055,
+    "cited": 0.119,
+    "known_from_openalex_alone": 0.796
+   }
+  ],
+  "against_crossref_journals_of_same_country_language_category_and_size": {
+   "journals": 244,
+   "median_difference": -15.79,
+   "mean_difference": -12.875
+  }
+ },
+ "groups": {
+  "region": {
+   "Northern, Southern and Western Europe": {
+    "journals": 13584,
+    "Q1": 0.428,
+    "Q4": 0.162
+   },
+   "South-East Asia": {
+    "journals": 11589,
+    "Q1": 0.217,
+    "Q4": 0.193
+   },
+   "North America": {
+    "journals": 7449,
+    "Q1": 0.395,
+    "Q4": 0.154
+   },
+   "Eastern Europe": {
+    "journals": 5719,
+    "Q1": 0.087,
+    "Q4": 0.306
+   },
+   "unknown": {
+    "journals": 4510,
+    "Q1": 0.116,
+    "Q4": 0.488
+   },
+   "Latin America and Caribbean": {
+    "journals": 4387,
+    "Q1": 0.073,
+    "Q4": 0.378
+   },
+   "South Asia": {
+    "journals": 3014,
+    "Q1": 0.089,
+    "Q4": 0.324
+   },
+   "East Asia": {
+    "journals": 2235,
+    "Q1": 0.218,
+    "Q4": 0.395
+   },
+   "West Asia": {
+    "journals": 1891,
+    "Q1": 0.195,
+    "Q4": 0.169
+   },
+   "Africa": {
+    "journals": 1387,
+    "Q1": 0.112,
+    "Q4": 0.425
+   }
+  },
+  "items": {
+   "50 to 199": {
+    "journals": 26736,
+    "Q1": 0.234,
+    "Q4": 0.221
+   },
+   "20 to 49": {
+    "journals": 12733,
+    "Q1": 0.146,
+    "Q4": 0.346
+   },
+   "200 to 999": {
+    "journals": 10966,
+    "Q1": 0.393,
+    "Q4": 0.159
+   },
+   "10 to 19": {
+    "journals": 3970,
+    "Q1": 0.114,
+    "Q4": 0.472
+   },
+   "1,000 or more": {
+    "journals": 2027,
+    "Q1": 0.608,
+    "Q4": 0.084
+   }
+  },
+  "doi": {
+   "Crossref": {
+    "journals": 55917,
+    "Q1": 0.252,
+    "Q4": 0.247
+   }
+  },
+  "language": {
+   "en": {
+    "journals": 40220,
+    "Q1": 0.315,
+    "Q4": 0.191
+   },
+   "id": {
+    "journals": 4558,
+    "Q1": 0.161,
+    "Q4": 0.221
+   },
+   "es": {
+    "journals": 2983,
+    "Q1": 0.106,
+    "Q4": 0.277
+   },
+   "pt": {
+    "journals": 2074,
+    "Q1": 0.027,
+    "Q4": 0.514
+   },
+   "fr": {
+    "journals": 1065,
+    "Q1": 0.034,
+    "Q4": 0.471
+   },
+   "tr": {
+    "journals": 845,
+    "Q1": 0.236,
+    "Q4": 0.043
+   },
+   "de": {
+    "journals": 818,
+    "Q1": 0.029,
+    "Q4": 0.584
+   },
+   "ru": {
+    "journals": 636,
+    "Q1": 0.03,
+    "Q4": 0.599
+   },
+   "ar": {
+    "journals": 548,
+    "Q1": 0.005,
+    "Q4": 0.918
+   }
+  },
+  "core_collection": {
+   "operator": {
+    "not_ranked": 14
+   },
+   "partner": {
+    "not_ranked": 3
+   },
+   "others": {
+    "not_ranked": 15
+   }
+  },
+  "without_core_collection": {
+   "journals": 56432,
+   "rank_correlation": 1,
+   "median_change": 0,
+   "median_shift": 0,
+   "p90_shift": 0,
+   "same_quartile": 1,
+   "two_or_more_quartiles": 0,
+   "with_zone": 46648,
+   "same_zone": 1
+  }
+ }
+}

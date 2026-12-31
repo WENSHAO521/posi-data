@@ -1,0 +1,318 @@
+{
+ "before": {
+  "ranking": "CITATION-RANK-2.0-shadow.1",
+  "zones": "POSI-ZONES-2.0",
+  "indicator": "PNCI-2.0-shadow.2",
+  "benchmark": "GLOBAL-BENCHMARK-1.0-shadow.1",
+  "graph": "GRAPH-0.1",
+  "inventory": "INVENTORY-0.1",
+  "subjects": "PSC-CROSSWALK-1.0-shadow",
+  "taxonomy": "PSC 1.0.0"
+ },
+ "after": {
+  "ranking": "CITATION-RANK-2.0-shadow.1",
+  "zones": "POSI-ZONES-2.0",
+  "indicator": "PNCI-2.0-shadow.3",
+  "benchmark": "GLOBAL-BENCHMARK-1.0-shadow.1",
+  "graph": "GRAPH-0.1",
+  "inventory": "INVENTORY-0.1",
+  "subjects": "PSC-CROSSWALK-1.0-shadow",
+  "taxonomy": "PSC 1.0.0"
+ },
+ "ranked": {
+  "before": 56432,
+  "after": 56432,
+  "in_both": 56432,
+  "joined": 0
+ },
+ "by_kind": {
+  "crossref": {
+   "ranked_before": 55956,
+   "ranked_after": 55956,
+   "without_citation_before": 0.034,
+   "without_citation_after": 0.034,
+   "provisional_after": 0.168,
+   "provisional_as_citations_come_from_one_source": 0.01,
+   "stay": {
+    "journals": 55956,
+    "median_shift": 0,
+    "p05": -0.064,
+    "p95": 0.04,
+    "same_quartile": 0.999,
+    "same_zone": 0.999
+   }
+  },
+  "other": {
+   "ranked_before": 421,
+   "ranked_after": 421,
+   "without_citation_before": 0.162,
+   "without_citation_after": 0.162,
+   "provisional_after": 0.836,
+   "provisional_as_citations_come_from_one_source": 0.083,
+   "stay": {
+    "journals": 421,
+    "median_shift": 0,
+    "p05": -0.013,
+    "p95": 0.032,
+    "same_quartile": 1,
+    "same_zone": 1
+   }
+  },
+  "datacite": {
+   "ranked_before": 9,
+   "ranked_after": 9,
+   "without_citation_before": 0,
+   "without_citation_after": 0,
+   "provisional_after": 1,
+   "provisional_as_citations_come_from_one_source": 0,
+   "stay": {
+    "journals": 9
+   }
+  },
+  "unregistered": {
+   "ranked_before": 15,
+   "ranked_after": 15,
+   "without_citation_before": 0,
+   "without_citation_after": 0,
+   "provisional_after": 0.933,
+   "provisional_as_citations_come_from_one_source": 0,
+   "stay": {
+    "journals": 15
+   }
+  },
+  "unknown": {
+   "ranked_before": 0,
+   "ranked_after": 0,
+   "without_citation_before": null,
+   "without_citation_after": null,
+   "provisional_after": null,
+   "provisional_as_citations_come_from_one_source": null,
+   "stay": {
+    "journals": 0
+   }
+  },
+  "no DOI": {
+   "ranked_before": 28,
+   "ranked_after": 28,
+   "without_citation_before": 0,
+   "without_citation_after": 0,
+   "provisional_after": 0.821,
+   "provisional_as_citations_come_from_one_source": 0.107,
+   "stay": {
+    "journals": 28,
+    "median_shift": 0.006,
+    "p05": -0.029,
+    "p95": 0.149,
+    "same_quartile": 1,
+    "same_zone": 1
+   }
+  },
+  "mixed": {
+   "ranked_before": 3,
+   "ranked_after": 3,
+   "without_citation_before": 0.333,
+   "without_citation_after": 0.333,
+   "provisional_after": 1,
+   "provisional_as_citations_come_from_one_source": 0,
+   "stay": {
+    "journals": 3
+   }
+  }
+ },
+ "gap_to_comparable_crossref_journals": {
+  "before": {
+   "other": {
+    "journals": 190,
+    "median": -17.44,
+    "mean": -16.406
+   },
+   "no DOI": {
+    "journals": 20,
+    "median": 20.641,
+    "mean": 14.685
+   }
+  },
+  "before_if_seen_as_well_as_crossref": {
+   "other": {
+    "journals": 190,
+    "median": -16.331,
+    "mean": -13.084
+   },
+   "no DOI": {
+    "journals": 20,
+    "median": 20.641,
+    "mean": 14.685
+   }
+  },
+  "after": {
+   "other": {
+    "journals": 190,
+    "median": -17.438,
+    "mean": -16.409
+   },
+   "no DOI": {
+    "journals": 20,
+    "median": 20.932,
+    "mean": 14.735
+   }
+  }
+ },
+ "journals_in_both": {
+  "journals": 56432,
+  "rank_correlation": 1,
+  "median_change": 0,
+  "median_shift": 0,
+  "p90_shift": 0.1,
+  "same_quartile": 0.999,
+  "two_or_more_quartiles": 0,
+  "with_zone": 46647,
+  "same_zone": 0.999
+ },
+ "movement": {
+  "own_value_by_1_percent": 375,
+  "over_a_fifth_of_a_point": 661,
+  "over_1_point": 81,
+  "over_5_points": 12,
+  "over_10_points": 4,
+  "largest_rise": 16.09,
+  "largest_fall": -2.376,
+  "other_quartile": {
+   "journals": 58,
+   "better": 30,
+   "worse": 28,
+   "own_value_by_under_1_percent": 46
+  },
+  "other_zone": 41
+ },
+ "positions": {
+  "before": 32998,
+  "after": 32998,
+  "in_both": 32998,
+  "with_quartile": [
+   16460,
+   16465
+  ],
+  "same": 32936,
+  "quartile_gained": 33,
+  "quartile_lost": 28,
+  "other_quartile": 1
+ },
+ "by_share_of_items_taken_back": {
+  "none": {
+   "journals": 54173,
+   "median_change": 0,
+   "rose_over_1_point": 9,
+   "rose_over_5_points": 0,
+   "fell_over_1_point": 13,
+   "quartiles_after": {
+    "Q1": 12544,
+    "Q2": 13596,
+    "Q3": 13960,
+    "Q4": 14073
+   }
+  },
+  "under_1_percent": {
+   "journals": 1945,
+   "median_change": 0,
+   "rose_over_1_point": 5,
+   "rose_over_5_points": 0,
+   "fell_over_1_point": 0,
+   "quartiles_after": {
+    "Q1": 1387,
+    "Q2": 429,
+    "Q3": 107,
+    "Q4": 22
+   }
+  },
+  "1_to_5_percent": {
+   "journals": 251,
+   "median_change": 0.012,
+   "rose_over_1_point": 16,
+   "rose_over_5_points": 1,
+   "fell_over_1_point": 2,
+   "quartiles_after": {
+    "Q1": 143,
+    "Q2": 68,
+    "Q3": 32,
+    "Q4": 8
+   }
+  },
+  "5_percent_or_more": {
+   "journals": 63,
+   "median_change": 1.279,
+   "rose_over_1_point": 36,
+   "rose_over_5_points": 11,
+   "fell_over_1_point": 0,
+   "quartiles_after": {
+    "Q1": 36,
+    "Q2": 22,
+    "Q3": 4,
+    "Q4": 1
+   }
+  }
+ },
+ "quartiles_of_those_that_leave": {
+  "Q1": 0,
+  "Q2": 0,
+  "Q3": 0,
+  "Q4": 0
+ },
+ "leave_for": {},
+ "benchmark_by_region": {
+  "South Asia": {
+   "active": 7157,
+   "before": 0.421,
+   "after": 0.421
+  },
+  "North America": {
+   "active": 14450,
+   "before": 0.516,
+   "after": 0.516
+  },
+  "Latin America and Caribbean": {
+   "active": 10037,
+   "before": 0.437,
+   "after": 0.437
+  },
+  "Northern, Southern and Western Europe": {
+   "active": 23041,
+   "before": 0.59,
+   "after": 0.59
+  },
+  "Oceania": {
+   "active": 895,
+   "before": 0.54,
+   "after": 0.54
+  },
+  "Eastern Europe": {
+   "active": 9418,
+   "before": 0.607,
+   "after": 0.607
+  },
+  "East Asia": {
+   "active": 5960,
+   "before": 0.376,
+   "after": 0.376
+  },
+  "unknown": {
+   "active": 12089,
+   "before": 0.373,
+   "after": 0.373
+  },
+  "South-East Asia": {
+   "active": 27759,
+   "before": 0.418,
+   "after": 0.418
+  },
+  "Africa": {
+   "active": 3659,
+   "before": 0.379,
+   "after": 0.379
+  },
+  "West Asia": {
+   "active": 3679,
+   "before": 0.514,
+   "after": 0.514
+  }
+ }
+}

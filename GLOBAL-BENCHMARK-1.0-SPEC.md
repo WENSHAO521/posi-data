@@ -8,7 +8,8 @@ edition of December 2027.
 Version: `GLOBAL-BENCHMARK-1.0-shadow.1`. Implementation: posi-engine
 `src/benchmark/`, `scripts/benchmark/`. First snapshot:
 [benchmarks/GB-2025-shadow.1](./benchmarks/GB-2025-shadow.1/manifest.json), replaced by
-[GB-2025-shadow.2](./benchmarks/GB-2025-shadow.2/manifest.json).
+[GB-2025-shadow.2](./benchmarks/GB-2025-shadow.2/manifest.json) and then by
+[GB-2025-shadow.3](./benchmarks/GB-2025-shadow.3/manifest.json), the current one.
 Evidence: [audits/next-generation-phase-4b-2026-12](./audits/next-generation-phase-4b-2026-12/README.md).
 
 ## 1. What it is for
