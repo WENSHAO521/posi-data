@@ -23,6 +23,18 @@ in force.
   edition, and its stability.
 - `governance/methodologies.json`: registered as experimental.
 
+## 2026-12-31 — Signals of unusual citation as shadow
+
+**No change to any published value.** No metric reads the signals and no journal
+is named.
+
+### Added
+- `CITATION-INTEGRITY-1.0-SPEC.md`: self-citation, one concentrated source,
+  reciprocal citation and sudden rises, as reasons for a person to look.
+- `audits/next-generation-phase-5b-2026-12/`: the first run for 2023 to 2025,
+  compared with impact factors withheld elsewhere.
+- `governance/methodologies.json`: registered as experimental.
+
 ## 2026-12-31 — Global benchmark population as shadow
 
 **No change to any published value.** The Citation Ranking keeps the cohort rule
