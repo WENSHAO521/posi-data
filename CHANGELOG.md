@@ -10,6 +10,18 @@ whether two PCI values across years were computed the same way." This file
 existing at all is itself new — no top-level CHANGELOG previously existed
 despite PJR-SPEC.md referencing one since v1.0.
 
+## 2026-12-31 — Subject classification 1.0 as shadow
+
+**No change to any published value.** PSC-CROSSWALK-0.3 and PSC 1.0 stay in
+force; `taxonomy/psc/current.json` is unchanged.
+
+### Added
+- PSC-CROSSWALK.md § 6: PSC-CROSSWALK-1.0 (shadow). Topics mapped by id,
+  disciplines, publication subjects, weights for several subjects, a rule for
+  moves between editions, reviews with evidence. Thresholds differ from 0.3.
+- `taxonomy/psc/v1.1-draft.json`: 130 draft level 3 disciplines.
+- `audits/subject-classification-2026-12/`: the run on the December corpus.
+
 ## 2026-12-31 — Journal lineage registry
 
 **No version change.** No formula, weight, threshold, id or published value

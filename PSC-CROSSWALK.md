@@ -1,5 +1,9 @@
 # PSC Classification Methodology v0.1 (implemented, journal-level only)
 
+> **PSC-CROSSWALK-1.0 (shadow, 2026-12-31):** described in § 6. It is
+> calculated beside 0.3 and changes nothing that is published. Sections 1-5
+> describe 0.3, which remains in force.
+
 > **PSC-CROSSWALK-0.3 (2026-09-27):** the concentration gate in § 3 is
 > raised from a 15% share to a 35% share **and** a 1.5× lead over the
 > runner-up category, and a fifth state, `multidisciplinary`, is added for
@@ -141,3 +145,50 @@ Only two of the six `psc_confidence` values are rank-eligible:
 enter a ranking peer cohort — a `medium`/`low`/`unclassified` guess
 should not silently determine which peer group a journal is ranked
 against.
+
+## 6. PSC-CROSSWALK-1.0 (shadow)
+
+A candidate for the December 2027 edition. It takes effect only through a
+pull request that says so; until then 0.3 decides every published category.
+Evidence: [audits/subject-classification-2026-12](./audits/subject-classification-2026-12/README.md).
+
+**Levels.** Domain (1), category (2) and discipline (3) are PSC codes;
+[`taxonomy/psc/v1.1-draft.json`](./taxonomy/psc/v1.1-draft.json) adds 130
+disciplines under the unchanged levels 1 and 2. Below them are OpenAlex's 4,516
+topics.
+
+**Crosswalk.** Each topic is mapped to one PSC code by its OpenAlex id, in
+posi-engine `src/subjects/openalex-topics.csv`. 60 topics too mixed for a
+subject map to none. Names and subfields are not used, so a renamed or moved
+topic keeps its code until POSI changes the file. A topic missing from the file
+is counted as unknown; above 10% the journal is left unclassified.
+
+**Journals.** Topic counts are added up by category and divided by the total
+of the topics that have one.
+
+| Result | Share of the leading category | Lead over the next | Publications |
+|---|---|---|---|
+| `high` | at least 50% | at least 2 times | at least 20 |
+| `medium` | at least 40% | at least 1.25 times | at least 10 |
+| `low` | at least 35% | any | any |
+| no single category | below 35% | | |
+
+A journal with no single category is `domain_general` when one domain holds at
+least 60%, otherwise `multidisciplinary`. A discipline is given when it holds
+at least half of the primary category.
+
+**More than one subject.** Up to two further categories with at least 20% are
+listed. Weights add up to 1, so a journal or publication is counted once.
+
+**Publications.** The same rules for categories, weights and disciplines
+apply to a publication's own topics, weighted by OpenAlex's score.
+
+**Between editions.** A journal moves only when its new category holds at
+least 1.5 times the share of the old one. Every move, and every move held back,
+is recorded with its cause; a replaced OpenAlex classifier is named as such and
+not reported as a change in the journal.
+
+**Review.** A person may set a category (`verified`) with a name, date,
+reason and a link to the evidence. A title, a publisher or a better rank is not
+evidence. Later runs do not overwrite it; if they disagree, the journal is
+queued for review. The same rules apply to every publisher, Panorama included.

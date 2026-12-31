@@ -1,0 +1,1134 @@
+{
+  "version": "1.1.0-draft",
+  "released": null,
+  "basis": "Levels 1-2 follow the OECD Frascati Manual 2015 Fields of Research and Development (FORD) classification. Level 3 and subsequent POSI extensions are developed and governed independently by POSI, proposed and reviewed via GitHub pull request against this file — see ../../CONTRIBUTING.md.",
+  "note": "Draft, used by the shadow classification PSC-CROSSWALK-1.0 only; current.json still names v1.0. Levels 1 and 2 are those of v1.0, unchanged. The 130 level 3 disciplines are POSI's own subdivision, not taken from an OECD list. Topics below level 3 are OpenAlex topics, listed with their PSC code in posi-engine src/subjects/openalex-topics.csv.",
+  "categories": [
+    {
+      "code": "P1",
+      "name": "Natural Sciences",
+      "level": 1,
+      "parent": null,
+      "basis": "OECD Frascati Manual FORD"
+    },
+    {
+      "code": "P1.01",
+      "name": "Mathematics",
+      "level": 2,
+      "parent": "P1",
+      "basis": "OECD Frascati Manual FORD"
+    },
+    {
+      "code": "P1.01.01",
+      "name": "Pure Mathematics",
+      "level": 3,
+      "parent": "P1.01"
+    },
+    {
+      "code": "P1.01.02",
+      "name": "Applied and Computational Mathematics",
+      "level": 3,
+      "parent": "P1.01"
+    },
+    {
+      "code": "P1.01.03",
+      "name": "Statistics and Probability",
+      "level": 3,
+      "parent": "P1.01"
+    },
+    {
+      "code": "P1.02",
+      "name": "Computer and Information Sciences",
+      "level": 2,
+      "parent": "P1",
+      "basis": "OECD Frascati Manual FORD"
+    },
+    {
+      "code": "P1.02.01",
+      "name": "Artificial Intelligence and Computer Vision",
+      "level": 3,
+      "parent": "P1.02"
+    },
+    {
+      "code": "P1.02.02",
+      "name": "Computer Systems, Networks and Software",
+      "level": 3,
+      "parent": "P1.02"
+    },
+    {
+      "code": "P1.02.03",
+      "name": "Theory of Computation",
+      "level": 3,
+      "parent": "P1.02"
+    },
+    {
+      "code": "P1.02.04",
+      "name": "Information Systems and Human-Computer Interaction",
+      "level": 3,
+      "parent": "P1.02"
+    },
+    {
+      "code": "P1.02.05",
+      "name": "Bioinformatics",
+      "level": 3,
+      "parent": "P1.02"
+    },
+    {
+      "code": "P1.03",
+      "name": "Physical Sciences",
+      "level": 2,
+      "parent": "P1",
+      "basis": "OECD Frascati Manual FORD"
+    },
+    {
+      "code": "P1.03.01",
+      "name": "Astronomy and Astrophysics",
+      "level": 3,
+      "parent": "P1.03"
+    },
+    {
+      "code": "P1.03.02",
+      "name": "Condensed Matter Physics",
+      "level": 3,
+      "parent": "P1.03"
+    },
+    {
+      "code": "P1.03.03",
+      "name": "Nuclear and Particle Physics",
+      "level": 3,
+      "parent": "P1.03"
+    },
+    {
+      "code": "P1.03.04",
+      "name": "Atomic, Molecular and Optical Physics",
+      "level": 3,
+      "parent": "P1.03"
+    },
+    {
+      "code": "P1.03.05",
+      "name": "Statistical and Nonlinear Physics",
+      "level": 3,
+      "parent": "P1.03"
+    },
+    {
+      "code": "P1.04",
+      "name": "Chemical Sciences",
+      "level": 2,
+      "parent": "P1",
+      "basis": "OECD Frascati Manual FORD"
+    },
+    {
+      "code": "P1.04.01",
+      "name": "Analytical Chemistry",
+      "level": 3,
+      "parent": "P1.04"
+    },
+    {
+      "code": "P1.04.02",
+      "name": "Inorganic Chemistry",
+      "level": 3,
+      "parent": "P1.04"
+    },
+    {
+      "code": "P1.04.03",
+      "name": "Organic Chemistry",
+      "level": 3,
+      "parent": "P1.04"
+    },
+    {
+      "code": "P1.04.04",
+      "name": "Physical Chemistry",
+      "level": 3,
+      "parent": "P1.04"
+    },
+    {
+      "code": "P1.04.05",
+      "name": "Polymer Science",
+      "level": 3,
+      "parent": "P1.04"
+    },
+    {
+      "code": "P1.05",
+      "name": "Earth and Related Environmental Sciences",
+      "level": 2,
+      "parent": "P1",
+      "basis": "OECD Frascati Manual FORD"
+    },
+    {
+      "code": "P1.05.01",
+      "name": "Geology, Geochemistry and Geophysics",
+      "level": 3,
+      "parent": "P1.05"
+    },
+    {
+      "code": "P1.05.02",
+      "name": "Atmospheric and Climate Science",
+      "level": 3,
+      "parent": "P1.05"
+    },
+    {
+      "code": "P1.05.03",
+      "name": "Oceanography",
+      "level": 3,
+      "parent": "P1.05"
+    },
+    {
+      "code": "P1.05.04",
+      "name": "Hydrology and Water Resources",
+      "level": 3,
+      "parent": "P1.05"
+    },
+    {
+      "code": "P1.05.05",
+      "name": "Palaeontology",
+      "level": 3,
+      "parent": "P1.05"
+    },
+    {
+      "code": "P1.05.06",
+      "name": "Environmental Sciences",
+      "level": 3,
+      "parent": "P1.05"
+    },
+    {
+      "code": "P1.06",
+      "name": "Biological Sciences",
+      "level": 2,
+      "parent": "P1",
+      "basis": "OECD Frascati Manual FORD"
+    },
+    {
+      "code": "P1.06.01",
+      "name": "Biochemistry and Molecular Biology",
+      "level": 3,
+      "parent": "P1.06"
+    },
+    {
+      "code": "P1.06.02",
+      "name": "Cell and Developmental Biology",
+      "level": 3,
+      "parent": "P1.06"
+    },
+    {
+      "code": "P1.06.03",
+      "name": "Genetics and Evolution",
+      "level": 3,
+      "parent": "P1.06"
+    },
+    {
+      "code": "P1.06.04",
+      "name": "Microbiology and Virology",
+      "level": 3,
+      "parent": "P1.06"
+    },
+    {
+      "code": "P1.06.05",
+      "name": "Plant Sciences and Botany",
+      "level": 3,
+      "parent": "P1.06"
+    },
+    {
+      "code": "P1.06.06",
+      "name": "Zoology and Entomology",
+      "level": 3,
+      "parent": "P1.06"
+    },
+    {
+      "code": "P1.06.07",
+      "name": "Ecology and Biodiversity",
+      "level": 3,
+      "parent": "P1.06"
+    },
+    {
+      "code": "P1.06.08",
+      "name": "Biophysics",
+      "level": 3,
+      "parent": "P1.06"
+    },
+    {
+      "code": "P1.07",
+      "name": "Other Natural Sciences",
+      "level": 2,
+      "parent": "P1",
+      "basis": "OECD Frascati Manual FORD"
+    },
+    {
+      "code": "P2",
+      "name": "Engineering and Technology",
+      "level": 1,
+      "parent": null,
+      "basis": "OECD Frascati Manual FORD"
+    },
+    {
+      "code": "P2.01",
+      "name": "Civil Engineering",
+      "level": 2,
+      "parent": "P2",
+      "basis": "OECD Frascati Manual FORD"
+    },
+    {
+      "code": "P2.01.01",
+      "name": "Structural and Construction Engineering",
+      "level": 3,
+      "parent": "P2.01"
+    },
+    {
+      "code": "P2.01.02",
+      "name": "Transport Engineering",
+      "level": 3,
+      "parent": "P2.01"
+    },
+    {
+      "code": "P2.02",
+      "name": "Electrical, Electronic and Information Engineering",
+      "level": 2,
+      "parent": "P2",
+      "basis": "OECD Frascati Manual FORD"
+    },
+    {
+      "code": "P2.02.01",
+      "name": "Electrical and Electronic Engineering",
+      "level": 3,
+      "parent": "P2.02"
+    },
+    {
+      "code": "P2.02.02",
+      "name": "Automation, Control and Robotics",
+      "level": 3,
+      "parent": "P2.02"
+    },
+    {
+      "code": "P2.02.03",
+      "name": "Telecommunications",
+      "level": 3,
+      "parent": "P2.02"
+    },
+    {
+      "code": "P2.02.04",
+      "name": "Computer Hardware and Architecture",
+      "level": 3,
+      "parent": "P2.02"
+    },
+    {
+      "code": "P2.03",
+      "name": "Mechanical Engineering",
+      "level": 2,
+      "parent": "P2",
+      "basis": "OECD Frascati Manual FORD"
+    },
+    {
+      "code": "P2.03.01",
+      "name": "Mechanical Engineering and Applied Mechanics",
+      "level": 3,
+      "parent": "P2.03"
+    },
+    {
+      "code": "P2.03.02",
+      "name": "Thermodynamics and Fluid Engineering",
+      "level": 3,
+      "parent": "P2.03"
+    },
+    {
+      "code": "P2.03.03",
+      "name": "Aerospace Engineering",
+      "level": 3,
+      "parent": "P2.03"
+    },
+    {
+      "code": "P2.03.04",
+      "name": "Automotive Engineering",
+      "level": 3,
+      "parent": "P2.03"
+    },
+    {
+      "code": "P2.03.05",
+      "name": "Nuclear Engineering",
+      "level": 3,
+      "parent": "P2.03"
+    },
+    {
+      "code": "P2.03.06",
+      "name": "Reliability and Safety Engineering",
+      "level": 3,
+      "parent": "P2.03"
+    },
+    {
+      "code": "P2.04",
+      "name": "Chemical Engineering",
+      "level": 2,
+      "parent": "P2",
+      "basis": "OECD Frascati Manual FORD"
+    },
+    {
+      "code": "P2.05",
+      "name": "Materials Engineering",
+      "level": 2,
+      "parent": "P2",
+      "basis": "OECD Frascati Manual FORD"
+    },
+    {
+      "code": "P2.05.01",
+      "name": "Metals and Metallurgy",
+      "level": 3,
+      "parent": "P2.05"
+    },
+    {
+      "code": "P2.05.02",
+      "name": "Ceramics and Composites",
+      "level": 3,
+      "parent": "P2.05"
+    },
+    {
+      "code": "P2.05.03",
+      "name": "Paper, Wood and Textiles",
+      "level": 3,
+      "parent": "P2.05"
+    },
+    {
+      "code": "P2.05.04",
+      "name": "Electronic and Functional Materials",
+      "level": 3,
+      "parent": "P2.05"
+    },
+    {
+      "code": "P2.05.05",
+      "name": "Coatings and Films",
+      "level": 3,
+      "parent": "P2.05"
+    },
+    {
+      "code": "P2.06",
+      "name": "Medical Engineering",
+      "level": 2,
+      "parent": "P2",
+      "basis": "OECD Frascati Manual FORD"
+    },
+    {
+      "code": "P2.06.01",
+      "name": "Biomedical Engineering",
+      "level": 3,
+      "parent": "P2.06"
+    },
+    {
+      "code": "P2.06.02",
+      "name": "Medical Laboratory Technology",
+      "level": 3,
+      "parent": "P2.06"
+    },
+    {
+      "code": "P2.07",
+      "name": "Environmental Engineering",
+      "level": 2,
+      "parent": "P2",
+      "basis": "OECD Frascati Manual FORD"
+    },
+    {
+      "code": "P2.07.01",
+      "name": "Environmental and Sanitary Engineering",
+      "level": 3,
+      "parent": "P2.07"
+    },
+    {
+      "code": "P2.07.02",
+      "name": "Energy and Fuels",
+      "level": 3,
+      "parent": "P2.07"
+    },
+    {
+      "code": "P2.07.03",
+      "name": "Geotechnical and Mining Engineering",
+      "level": 3,
+      "parent": "P2.07"
+    },
+    {
+      "code": "P2.07.04",
+      "name": "Marine and Ocean Engineering",
+      "level": 3,
+      "parent": "P2.07"
+    },
+    {
+      "code": "P2.07.05",
+      "name": "Remote Sensing and Geomatics",
+      "level": 3,
+      "parent": "P2.07"
+    },
+    {
+      "code": "P2.08",
+      "name": "Environmental Biotechnology",
+      "level": 2,
+      "parent": "P2",
+      "basis": "OECD Frascati Manual FORD"
+    },
+    {
+      "code": "P2.09",
+      "name": "Industrial Biotechnology",
+      "level": 2,
+      "parent": "P2",
+      "basis": "OECD Frascati Manual FORD"
+    },
+    {
+      "code": "P2.10",
+      "name": "Nanotechnology",
+      "level": 2,
+      "parent": "P2",
+      "basis": "OECD Frascati Manual FORD"
+    },
+    {
+      "code": "P2.11",
+      "name": "Other Engineering and Technologies",
+      "level": 2,
+      "parent": "P2",
+      "basis": "OECD Frascati Manual FORD"
+    },
+    {
+      "code": "P2.11.01",
+      "name": "Food Science and Technology",
+      "level": 3,
+      "parent": "P2.11"
+    },
+    {
+      "code": "P2.11.02",
+      "name": "Industrial and Manufacturing Engineering",
+      "level": 3,
+      "parent": "P2.11"
+    },
+    {
+      "code": "P3",
+      "name": "Medical and Health Sciences",
+      "level": 1,
+      "parent": null,
+      "basis": "OECD Frascati Manual FORD"
+    },
+    {
+      "code": "P3.01",
+      "name": "Basic Medicine",
+      "level": 2,
+      "parent": "P3",
+      "basis": "OECD Frascati Manual FORD"
+    },
+    {
+      "code": "P3.01.01",
+      "name": "Anatomy and Pathology",
+      "level": 3,
+      "parent": "P3.01"
+    },
+    {
+      "code": "P3.01.02",
+      "name": "Human Genetics",
+      "level": 3,
+      "parent": "P3.01"
+    },
+    {
+      "code": "P3.01.03",
+      "name": "Immunology",
+      "level": 3,
+      "parent": "P3.01"
+    },
+    {
+      "code": "P3.01.04",
+      "name": "Neurosciences",
+      "level": 3,
+      "parent": "P3.01"
+    },
+    {
+      "code": "P3.01.05",
+      "name": "Pharmacology and Toxicology",
+      "level": 3,
+      "parent": "P3.01"
+    },
+    {
+      "code": "P3.01.06",
+      "name": "Physiology",
+      "level": 3,
+      "parent": "P3.01"
+    },
+    {
+      "code": "P3.02",
+      "name": "Clinical Medicine",
+      "level": 2,
+      "parent": "P3",
+      "basis": "OECD Frascati Manual FORD"
+    },
+    {
+      "code": "P3.02.01",
+      "name": "Cardiovascular Medicine",
+      "level": 3,
+      "parent": "P3.02"
+    },
+    {
+      "code": "P3.02.02",
+      "name": "Oncology",
+      "level": 3,
+      "parent": "P3.02"
+    },
+    {
+      "code": "P3.02.03",
+      "name": "Surgery",
+      "level": 3,
+      "parent": "P3.02"
+    },
+    {
+      "code": "P3.02.04",
+      "name": "Clinical Neurology",
+      "level": 3,
+      "parent": "P3.02"
+    },
+    {
+      "code": "P3.02.05",
+      "name": "Psychiatry",
+      "level": 3,
+      "parent": "P3.02"
+    },
+    {
+      "code": "P3.02.06",
+      "name": "Paediatrics",
+      "level": 3,
+      "parent": "P3.02"
+    },
+    {
+      "code": "P3.02.07",
+      "name": "Obstetrics, Gynaecology and Reproductive Medicine",
+      "level": 3,
+      "parent": "P3.02"
+    },
+    {
+      "code": "P3.02.08",
+      "name": "Respiratory Medicine",
+      "level": 3,
+      "parent": "P3.02"
+    },
+    {
+      "code": "P3.02.09",
+      "name": "Endocrinology and Metabolism",
+      "level": 3,
+      "parent": "P3.02"
+    },
+    {
+      "code": "P3.02.10",
+      "name": "Gastroenterology and Hepatology",
+      "level": 3,
+      "parent": "P3.02"
+    },
+    {
+      "code": "P3.02.11",
+      "name": "Nephrology and Urology",
+      "level": 3,
+      "parent": "P3.02"
+    },
+    {
+      "code": "P3.02.12",
+      "name": "Orthopaedics and Rheumatology",
+      "level": 3,
+      "parent": "P3.02"
+    },
+    {
+      "code": "P3.02.13",
+      "name": "Dermatology",
+      "level": 3,
+      "parent": "P3.02"
+    },
+    {
+      "code": "P3.02.14",
+      "name": "Ophthalmology",
+      "level": 3,
+      "parent": "P3.02"
+    },
+    {
+      "code": "P3.02.15",
+      "name": "Otorhinolaryngology",
+      "level": 3,
+      "parent": "P3.02"
+    },
+    {
+      "code": "P3.02.16",
+      "name": "Haematology",
+      "level": 3,
+      "parent": "P3.02"
+    },
+    {
+      "code": "P3.02.17",
+      "name": "Radiology and Medical Imaging",
+      "level": 3,
+      "parent": "P3.02"
+    },
+    {
+      "code": "P3.02.18",
+      "name": "Anaesthesiology, Critical Care and Emergency Medicine",
+      "level": 3,
+      "parent": "P3.02"
+    },
+    {
+      "code": "P3.02.19",
+      "name": "Dentistry",
+      "level": 3,
+      "parent": "P3.02"
+    },
+    {
+      "code": "P3.02.20",
+      "name": "General, Internal and Geriatric Medicine",
+      "level": 3,
+      "parent": "P3.02"
+    },
+    {
+      "code": "P3.02.21",
+      "name": "Complementary and Traditional Medicine",
+      "level": 3,
+      "parent": "P3.02"
+    },
+    {
+      "code": "P3.03",
+      "name": "Health Sciences",
+      "level": 2,
+      "parent": "P3",
+      "aliases": [
+        "Public Health",
+        "Population Health"
+      ],
+      "basis": "OECD Frascati Manual FORD"
+    },
+    {
+      "code": "P3.03.01",
+      "name": "Public Health and Epidemiology",
+      "level": 3,
+      "parent": "P3.03"
+    },
+    {
+      "code": "P3.03.02",
+      "name": "Nursing",
+      "level": 3,
+      "parent": "P3.03"
+    },
+    {
+      "code": "P3.03.03",
+      "name": "Nutrition and Dietetics",
+      "level": 3,
+      "parent": "P3.03"
+    },
+    {
+      "code": "P3.03.04",
+      "name": "Health Services and Policy",
+      "level": 3,
+      "parent": "P3.03"
+    },
+    {
+      "code": "P3.03.05",
+      "name": "Infectious Diseases, Tropical Medicine and Parasitology",
+      "level": 3,
+      "parent": "P3.03"
+    },
+    {
+      "code": "P3.03.06",
+      "name": "Sport Sciences and Rehabilitation",
+      "level": 3,
+      "parent": "P3.03"
+    },
+    {
+      "code": "P3.03.07",
+      "name": "Occupational Health",
+      "level": 3,
+      "parent": "P3.03"
+    },
+    {
+      "code": "P3.03.08",
+      "name": "Medical Ethics and Education",
+      "level": 3,
+      "parent": "P3.03"
+    },
+    {
+      "code": "P3.04",
+      "name": "Health Biotechnology",
+      "level": 2,
+      "parent": "P3",
+      "basis": "OECD Frascati Manual FORD"
+    },
+    {
+      "code": "P3.05",
+      "name": "Other Medical Sciences",
+      "level": 2,
+      "parent": "P3",
+      "basis": "OECD Frascati Manual FORD"
+    },
+    {
+      "code": "P3.05.01",
+      "name": "Forensic Science",
+      "level": 3,
+      "parent": "P3.05"
+    },
+    {
+      "code": "P4",
+      "name": "Agricultural and Veterinary Sciences",
+      "level": 1,
+      "parent": null,
+      "basis": "OECD Frascati Manual FORD"
+    },
+    {
+      "code": "P4.01",
+      "name": "Agriculture, Forestry and Fisheries",
+      "level": 2,
+      "parent": "P4",
+      "basis": "OECD Frascati Manual FORD"
+    },
+    {
+      "code": "P4.01.01",
+      "name": "Agronomy and Plant Protection",
+      "level": 3,
+      "parent": "P4.01"
+    },
+    {
+      "code": "P4.01.02",
+      "name": "Horticulture",
+      "level": 3,
+      "parent": "P4.01"
+    },
+    {
+      "code": "P4.01.03",
+      "name": "Soil Science",
+      "level": 3,
+      "parent": "P4.01"
+    },
+    {
+      "code": "P4.01.04",
+      "name": "Forestry",
+      "level": 3,
+      "parent": "P4.01"
+    },
+    {
+      "code": "P4.01.05",
+      "name": "Fisheries and Aquaculture",
+      "level": 3,
+      "parent": "P4.01"
+    },
+    {
+      "code": "P4.02",
+      "name": "Animal and Dairy Science",
+      "level": 2,
+      "parent": "P4",
+      "basis": "OECD Frascati Manual FORD"
+    },
+    {
+      "code": "P4.03",
+      "name": "Veterinary Science",
+      "level": 2,
+      "parent": "P4",
+      "basis": "OECD Frascati Manual FORD"
+    },
+    {
+      "code": "P4.04",
+      "name": "Agricultural Biotechnology",
+      "level": 2,
+      "parent": "P4",
+      "basis": "OECD Frascati Manual FORD"
+    },
+    {
+      "code": "P4.05",
+      "name": "Other Agricultural Sciences",
+      "level": 2,
+      "parent": "P4",
+      "basis": "OECD Frascati Manual FORD"
+    },
+    {
+      "code": "P5",
+      "name": "Social Sciences",
+      "level": 1,
+      "parent": null,
+      "basis": "OECD Frascati Manual FORD"
+    },
+    {
+      "code": "P5.01",
+      "name": "Psychology",
+      "level": 2,
+      "parent": "P5",
+      "basis": "OECD Frascati Manual FORD"
+    },
+    {
+      "code": "P5.01.01",
+      "name": "Clinical and Counselling Psychology",
+      "level": 3,
+      "parent": "P5.01"
+    },
+    {
+      "code": "P5.01.02",
+      "name": "Cognitive and Experimental Psychology",
+      "level": 3,
+      "parent": "P5.01"
+    },
+    {
+      "code": "P5.01.03",
+      "name": "Developmental and Educational Psychology",
+      "level": 3,
+      "parent": "P5.01"
+    },
+    {
+      "code": "P5.01.04",
+      "name": "Social and Applied Psychology",
+      "level": 3,
+      "parent": "P5.01"
+    },
+    {
+      "code": "P5.02",
+      "name": "Economics and Business",
+      "level": 2,
+      "parent": "P5",
+      "basis": "OECD Frascati Manual FORD"
+    },
+    {
+      "code": "P5.02.01",
+      "name": "Economics and Econometrics",
+      "level": 3,
+      "parent": "P5.02"
+    },
+    {
+      "code": "P5.02.02",
+      "name": "Finance and Accounting",
+      "level": 3,
+      "parent": "P5.02"
+    },
+    {
+      "code": "P5.02.03",
+      "name": "Business and Management",
+      "level": 3,
+      "parent": "P5.02"
+    },
+    {
+      "code": "P5.02.04",
+      "name": "Operations and Decision Sciences",
+      "level": 3,
+      "parent": "P5.02"
+    },
+    {
+      "code": "P5.03",
+      "name": "Educational Sciences",
+      "level": 2,
+      "parent": "P5",
+      "basis": "OECD Frascati Manual FORD"
+    },
+    {
+      "code": "P5.04",
+      "name": "Sociology",
+      "level": 2,
+      "parent": "P5",
+      "basis": "OECD Frascati Manual FORD"
+    },
+    {
+      "code": "P5.04.01",
+      "name": "Sociology and Social Issues",
+      "level": 3,
+      "parent": "P5.04"
+    },
+    {
+      "code": "P5.04.02",
+      "name": "Anthropology and Ethnology",
+      "level": 3,
+      "parent": "P5.04"
+    },
+    {
+      "code": "P5.04.03",
+      "name": "Demography",
+      "level": 3,
+      "parent": "P5.04"
+    },
+    {
+      "code": "P5.04.04",
+      "name": "Gender Studies",
+      "level": 3,
+      "parent": "P5.04"
+    },
+    {
+      "code": "P5.05",
+      "name": "Law",
+      "level": 2,
+      "parent": "P5",
+      "basis": "OECD Frascati Manual FORD"
+    },
+    {
+      "code": "P5.05.01",
+      "name": "Law",
+      "level": 3,
+      "parent": "P5.05"
+    },
+    {
+      "code": "P5.05.02",
+      "name": "Criminology",
+      "level": 3,
+      "parent": "P5.05"
+    },
+    {
+      "code": "P5.06",
+      "name": "Political Science",
+      "level": 2,
+      "parent": "P5",
+      "basis": "OECD Frascati Manual FORD"
+    },
+    {
+      "code": "P5.06.01",
+      "name": "Political Science and International Relations",
+      "level": 3,
+      "parent": "P5.06"
+    },
+    {
+      "code": "P5.06.02",
+      "name": "Public Administration",
+      "level": 3,
+      "parent": "P5.06"
+    },
+    {
+      "code": "P5.07",
+      "name": "Social and Economic Geography",
+      "level": 2,
+      "parent": "P5",
+      "basis": "OECD Frascati Manual FORD"
+    },
+    {
+      "code": "P5.07.01",
+      "name": "Human Geography and Development",
+      "level": 3,
+      "parent": "P5.07"
+    },
+    {
+      "code": "P5.07.02",
+      "name": "Urban and Regional Planning",
+      "level": 3,
+      "parent": "P5.07"
+    },
+    {
+      "code": "P5.07.03",
+      "name": "Transport and Tourism Studies",
+      "level": 3,
+      "parent": "P5.07"
+    },
+    {
+      "code": "P5.08",
+      "name": "Media and Communications",
+      "level": 2,
+      "parent": "P5",
+      "basis": "OECD Frascati Manual FORD"
+    },
+    {
+      "code": "P5.08.01",
+      "name": "Media and Communication",
+      "level": 3,
+      "parent": "P5.08"
+    },
+    {
+      "code": "P5.08.02",
+      "name": "Library and Information Science",
+      "level": 3,
+      "parent": "P5.08"
+    },
+    {
+      "code": "P5.09",
+      "name": "Other Social Sciences",
+      "level": 2,
+      "parent": "P5",
+      "basis": "OECD Frascati Manual FORD"
+    },
+    {
+      "code": "P6",
+      "name": "Humanities and the Arts",
+      "level": 1,
+      "parent": null,
+      "basis": "OECD Frascati Manual FORD"
+    },
+    {
+      "code": "P6.01",
+      "name": "History and Archaeology",
+      "level": 2,
+      "parent": "P6",
+      "basis": "OECD Frascati Manual FORD"
+    },
+    {
+      "code": "P6.01.01",
+      "name": "History",
+      "level": 3,
+      "parent": "P6.01"
+    },
+    {
+      "code": "P6.01.02",
+      "name": "Archaeology",
+      "level": 3,
+      "parent": "P6.01"
+    },
+    {
+      "code": "P6.02",
+      "name": "Languages and Literature",
+      "level": 2,
+      "parent": "P6",
+      "basis": "OECD Frascati Manual FORD"
+    },
+    {
+      "code": "P6.02.01",
+      "name": "Languages and Linguistics",
+      "level": 3,
+      "parent": "P6.02"
+    },
+    {
+      "code": "P6.02.02",
+      "name": "Literature",
+      "level": 3,
+      "parent": "P6.02"
+    },
+    {
+      "code": "P6.03",
+      "name": "Philosophy, Ethics and Religion",
+      "level": 2,
+      "parent": "P6",
+      "basis": "OECD Frascati Manual FORD"
+    },
+    {
+      "code": "P6.03.01",
+      "name": "Philosophy and Ethics",
+      "level": 3,
+      "parent": "P6.03"
+    },
+    {
+      "code": "P6.03.02",
+      "name": "Religion and Theology",
+      "level": 3,
+      "parent": "P6.03"
+    },
+    {
+      "code": "P6.03.03",
+      "name": "History and Philosophy of Science",
+      "level": 3,
+      "parent": "P6.03"
+    },
+    {
+      "code": "P6.04",
+      "name": "Arts",
+      "level": 2,
+      "parent": "P6",
+      "aliases": [
+        "Fine Arts",
+        "Performing Arts",
+        "Music",
+        "Art History"
+      ],
+      "basis": "OECD Frascati Manual FORD"
+    },
+    {
+      "code": "P6.04.01",
+      "name": "Visual Arts and Design",
+      "level": 3,
+      "parent": "P6.04"
+    },
+    {
+      "code": "P6.04.02",
+      "name": "Music and Performing Arts",
+      "level": 3,
+      "parent": "P6.04"
+    },
+    {
+      "code": "P6.04.03",
+      "name": "Architecture",
+      "level": 3,
+      "parent": "P6.04"
+    },
+    {
+      "code": "P6.05",
+      "name": "Other Humanities",
+      "level": 2,
+      "parent": "P6",
+      "basis": "OECD Frascati Manual FORD"
+    }
+  ]
+}
