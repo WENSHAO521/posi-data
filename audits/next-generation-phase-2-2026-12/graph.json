@@ -36,9 +36,9 @@
       "files": 94,
       "relations_all_years": 2556381540,
       "relations_read": 1166806672,
-      "citing_outside_years": 191935524,
+      "citing_outside_years": 191935763,
       "citing_unresolved": 40511090,
-      "cited_unresolved": 5168552,
+      "cited_unresolved": 5168551,
       "self_loops": 123852
     }
   },
@@ -48,13 +48,13 @@
     "omids_naming_several_works": 240953
   },
   "relations": {
-    "relations": 1302092216,
-    "openalex_only": 378285003,
-    "opencitations_only": 171578865,
-    "both": 752228348,
-    "from_records": 237969935,
+    "relations": 1302035602,
+    "openalex_only": 378228627,
+    "opencitations_only": 171578863,
+    "both": 752228112,
+    "from_records": 237913593,
     "from_records_opencitations_only": 156805402,
     "reported_openalex": 1130948920,
-    "reported_opencitations": 929067654
+    "reported_opencitations": 929067416
   }
 }

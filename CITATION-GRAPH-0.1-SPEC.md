@@ -24,7 +24,10 @@ both processed it, not two independent observations.
 
 One row per work and journal: a work belongs to the journal of its primary
 location in OpenAlex or, when that is not a journal, to the first journal among
-its other locations (`held_elsewhere`). Two records with one DOI are one work.
+its other locations (`held_elsewhere`). A source the POSI corpus lists as a
+journal is one whatever type OpenAlex gives it (proceedings, book series, a
+preprint server with an ISSN); it holds the works whose primary location it is
+and that no other journal holds. Two records with one DOI are one work.
 Counts by journal and year:
 
 | Field | Meaning |
@@ -45,7 +48,8 @@ Missing a DOI removes nothing. Types that are not counted are listed by name in
 - One relation per pair (citing work, cited work), however many sources report
   it. Totals of different sources are never added.
 - Relations of citing works published in the years of the edition, whatever the
-  age of the cited work. The citing year is OpenAlex's.
+  age of the cited work. The citing year is OpenAlex's, taken from the record that
+  is kept when two share a DOI.
 - `src` holds the sources as bits: 1 OpenAlex, 2 OpenCitations, 3 both.
 - A repeated reference counts once. A work citing itself is dropped.
 - An OpenCitations record is joined to a work by DOI, then by OpenAlex number. A
@@ -92,6 +96,9 @@ For a journal, `NOT_INDEXED` means that no source places a work in it,
 `NOT_APPLICABLE` that it has works but none in the years looked at,
 `INSUFFICIENT_DATA` that none of those is eligible, and `SOURCE_UNAVAILABLE` that
 a source did not answer. None of them is a zero.
+
+`distribution` gives how many works of a journal share each count, by year, type,
+subfield and state. A count of 0 is a measured zero only in `OBSERVED_ZERO`.
 
 Every coverage ratio is stored with its numerator and denominator. **Citation
 observability** is works in `OBSERVED_POSITIVE` or `OBSERVED_ZERO` over eligible

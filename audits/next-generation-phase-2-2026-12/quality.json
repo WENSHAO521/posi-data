@@ -6,103 +6,103 @@
   ],
   "corpus": 192330,
   "journal_states": {
-    "OBSERVED_POSITIVE": 104052,
-    "NOT_INDEXED": 26244,
-    "NOT_APPLICABLE": 35668,
+    "OBSERVED_POSITIVE": 104111,
+    "NOT_INDEXED": 26004,
+    "NOT_APPLICABLE": 35758,
     "NOT_OBSERVABLE": 7758,
-    "INSUFFICIENT_DATA": 2836,
-    "OBSERVED_ZERO": 15772
+    "INSUFFICIENT_DATA": 2918,
+    "OBSERVED_ZERO": 15781
   },
   "coverage_bands": {
-    "high": 106656,
-    "insufficient": 13471,
-    "limited": 3234,
+    "high": 106720,
+    "insufficient": 13473,
+    "limited": 3236,
     "standard": 4221
   },
   "work_states": {
-    "OBSERVED_POSITIVE": 14355243,
-    "OBSERVED_ZERO": 13340390,
-    "NOT_APPLICABLE": 2886447,
-    "UNRESOLVED_IDENTITY": 1587774,
-    "NOT_OBSERVABLE": 279376,
-    "PENDING_VERIFICATION": 203911
+    "OBSERVED_POSITIVE": 14362441,
+    "OBSERVED_ZERO": 13349153,
+    "NOT_APPLICABLE": 3589521,
+    "UNRESOLVED_IDENTITY": 1589189,
+    "NOT_OBSERVABLE": 279438,
+    "PENDING_VERIFICATION": 203940
   },
   "by_doi": [
     {
       "kind": "crossref",
-      "works": 26998751,
-      "cited": 14256129,
-      "citations": 157759404
+      "works": 27014643,
+      "cited": 14263255,
+      "citations": 157783716
     },
     {
       "kind": "none",
-      "works": 1929481,
-      "cited": 54091,
-      "citations": 174369
+      "works": 1931031,
+      "cited": 54164,
+      "citations": 174502
     },
     {
       "kind": "other_agency_or_unlisted",
-      "works": 838462,
-      "cited": 71057,
-      "citations": 354105
+      "works": 838487,
+      "cited": 71059,
+      "citations": 354099
     }
   ],
   "by_language": [
     {
       "language": "en",
-      "works": 23463541,
-      "cited": 13371552,
-      "no_doi": 997369,
-      "observable": 22363366
+      "works": 23478884,
+      "cited": 13378475,
+      "no_doi": 998586,
+      "observable": 22377533
     },
     {
       "language": "unknown",
-      "works": 901139,
-      "cited": 10763,
-      "no_doi": 52686,
-      "observable": 840963
+      "works": 902416,
+      "cited": 10769,
+      "no_doi": 53002,
+      "observable": 841924
     },
     {
       "language": "id",
-      "works": 874732,
-      "cited": 298060,
-      "no_doi": 63877,
-      "observable": 812036
+      "works": 874903,
+      "cited": 298121,
+      "no_doi": 63888,
+      "observable": 812199
     },
     {
       "language": "es",
-      "works": 806130,
-      "cited": 175974,
+      "works": 806259,
+      "cited": 176025,
       "no_doi": 189756,
-      "observable": 615426
+      "observable": 615555
     },
     {
       "language": "pt",
-      "works": 783516,
-      "cited": 140722,
-      "no_doi": 154122,
-      "observable": 626834
+      "works": 783855,
+      "cited": 140847,
+      "no_doi": 154124,
+      "observable": 627170
     },
     {
       "language": "de",
-      "works": 472563,
+      "works": 472581,
       "cited": 48999,
       "no_doi": 9542,
-      "observable": 451269
+      "observable": 451287
     },
     {
       "language": "fr",
-      "works": 384452,
-      "cited": 55309,
-      "no_doi": 16177,
-      "observable": 360720
+      "works": 384485,
+      "cited": 55315,
+      "no_doi": 16179,
+      "observable": 360751
     },
     {
       "language": "ru",
-      "works": 381726,
-      "cited": 53802,
+      "works": 381817,
+      "cited": 53827,
       "no_doi": 56834,
-      "observable": 323965
+      "observable": 324056
     },
     {
       "language": "ar",
@@ -113,10 +113,10 @@
     },
     {
       "language": "uk",
-      "works": 212850,
+      "works": 212851,
       "cited": 34044,
       "no_doi": 35996,
-      "observable": 176319
+      "observable": 176320
     },
     {
       "language": "tr",
@@ -148,10 +148,10 @@
     },
     {
       "language": "pl",
-      "works": 85653,
-      "cited": 14632,
+      "works": 85654,
+      "cited": 14633,
       "no_doi": 5140,
-      "observable": 80102
+      "observable": 80103
     },
     {
       "language": "vi",
@@ -162,10 +162,10 @@
     },
     {
       "language": "it",
-      "works": 63003,
-      "cited": 5885,
+      "works": 63062,
+      "cited": 5887,
       "no_doi": 10147,
-      "observable": 52365
+      "observable": 52424
     },
     {
       "language": "uz",
@@ -288,10 +288,10 @@
     },
     {
       "language": "ms",
-      "works": 7328,
-      "cited": 2911,
-      "no_doi": 872,
-      "observable": 6733
+      "works": 7333,
+      "cited": 2912,
+      "no_doi": 874,
+      "observable": 6737
     },
     {
       "language": "ro",
@@ -332,17 +332,17 @@
   "by_country": {
     "US": {
       "journals": 13657,
-      "eligible": 5294133,
-      "observable": 5141235,
+      "eligible": 5294128,
+      "observable": 5141230,
       "no_doi": 122717,
-      "crossref_doi": 5141630
+      "crossref_doi": 5141625
     },
     "GB": {
       "journals": 7936,
-      "eligible": 4388855,
-      "observable": 4352697,
+      "eligible": 4388854,
+      "observable": 4352696,
       "no_doi": 12303,
-      "crossref_doi": 4365365
+      "crossref_doi": 4365364
     },
     "ID": {
       "journals": 26616,
@@ -366,18 +366,18 @@
       "crossref_doi": 1999910
     },
     "unknown": {
-      "journals": 15535,
-      "eligible": 1296584,
-      "observable": 1221589,
-      "no_doi": 68602,
-      "crossref_doi": 1176147
+      "journals": 15603,
+      "eligible": 1314061,
+      "observable": 1237559,
+      "no_doi": 70152,
+      "crossref_doi": 1192048
     },
     "DE": {
       "journals": 2772,
-      "eligible": 1275255,
+      "eligible": 1275254,
       "observable": 1235609,
       "no_doi": 24751,
-      "crossref_doi": 1195360
+      "crossref_doi": 1195359
     },
     "IN": {
       "journals": 4151,
@@ -409,10 +409,10 @@
     },
     "FR": {
       "journals": 1718,
-      "eligible": 404966,
-      "observable": 394214,
+      "eligible": 404965,
+      "observable": 394213,
       "no_doi": 4112,
-      "crossref_doi": 393965
+      "crossref_doi": 393964
     },
     "TR": {
       "journals": 2473,
@@ -479,17 +479,17 @@
     },
     "IT": {
       "journals": 1160,
-      "eligible": 212882,
-      "observable": 194867,
+      "eligible": 212881,
+      "observable": 194866,
       "no_doi": 17123,
       "crossref_doi": 154266
     },
     "CA": {
       "journals": 1182,
-      "eligible": 192107,
-      "observable": 183925,
+      "eligible": 192106,
+      "observable": 183924,
       "no_doi": 7352,
-      "crossref_doi": 179539
+      "crossref_doi": 179538
     },
     "TH": {
       "journals": 1215,
