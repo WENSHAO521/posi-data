@@ -10,6 +10,11 @@ whether two PCI values across years were computed the same way." This file
 existing at all is itself new — no top-level CHANGELOG previously existed
 despite PJR-SPEC.md referencing one since v1.0.
 
+## 2026-12-31 — Subject classification 1.0 run on publications
+
+**No change to any published value.** Shadow results for 168.6 million
+publications, added to `audits/subject-classification-2026-12/`.
+
 ## 2026-12-31 — PQF 2.0 as shadow
 
 **No change to any published value.** PQF 1.0 stays in force.

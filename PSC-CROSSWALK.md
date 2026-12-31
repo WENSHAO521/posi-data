@@ -182,6 +182,9 @@ listed. Weights add up to 1, so a journal or publication is counted once.
 
 **Publications.** The same rules for categories, weights and disciplines
 apply to a publication's own topics, weighted by OpenAlex's score.
+Publications since 2021 are also added up by journal, each counted once, to
+find journals whose recent subject differs from the one over all years. That
+result does not set the category.
 
 **Between editions.** A journal moves only when its new category holds at
 least 1.5 times the share of the old one. Every move, and every move held back,

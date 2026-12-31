@@ -16,14 +16,14 @@
       "shadow_agrees": 0.941
     },
     "shadow_medium": {
-      "journals": 1591,
-      "published_agrees": 0.569,
-      "shadow_agrees": 0.706
+      "journals": 1592,
+      "published_agrees": 0.57,
+      "shadow_agrees": 0.707
     },
     "shadow_low": {
-      "journals": 834,
-      "published_agrees": 0.559,
-      "shadow_agrees": 0.637
+      "journals": 833,
+      "published_agrees": 0.558,
+      "shadow_agrees": 0.636
     },
     "high_in_both_different": {
       "journals": 900,
@@ -38,9 +38,9 @@
       "shadow_agrees": 0.822
     },
     "shadow_high": {
-      "journals": 6677,
+      "journals": 6679,
       "published_agrees": 0.805,
-      "shadow_agrees": 0.91
+      "shadow_agrees": 0.909
     },
     "high_in_both_different": {
       "journals": 877,
@@ -48,18 +48,18 @@
       "shadow_agrees": 0.794
     },
     "high_in_both_same": {
-      "journals": 4860,
+      "journals": 4862,
       "published_agrees": 0.943,
       "shadow_agrees": 0.943
     },
     "shadow_medium": {
-      "journals": 1504,
-      "published_agrees": 0.592,
+      "journals": 1505,
+      "published_agrees": 0.591,
       "shadow_agrees": 0.727
     },
     "shadow_low": {
-      "journals": 856,
-      "published_agrees": 0.569,
+      "journals": 853,
+      "published_agrees": 0.57,
       "shadow_agrees": 0.623
     }
   }
