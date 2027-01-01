@@ -192,7 +192,8 @@
         "Not independently reviewed.",
         "Citation has 35 points but decides far more than 35% of the differences between journals; the share is still to be decided.",
         "Journals whose works have no DOI seldom have a PNCI and stay with AJR-E.",
-        "One metric year only."
+        "One metric year only.",
+        "Inherits the missing citations of PNCI-2.0 in South-East Asia."
       ],
       "spec": "AJR-2.0-SPEC.md",
       "implementation": "src/ajr2/",
@@ -258,7 +259,8 @@
         "Works without a DOI are rarely seen as cited, so few journals in Thai, Japanese or Korean get a value.",
         "Journals whose DOIs are mostly unregistered or registered at DataCite seldom get a value.",
         "Some citations of books are attributed to their reviews; journals with most citations from one source are marked provisional.",
-        "Conference papers are not counted, which is still to be decided."
+        "Conference papers are not counted, which is still to be decided.",
+        "About half of the citations to journals in Indonesian and to English-language journals in South-East Asia are missing, because the citing articles have no reference list in the sources."
       ],
       "spec": "CITATION-INDICATORS-2.0-SPEC.md",
       "implementation": "src/indicators/",
@@ -292,7 +294,8 @@
         "The per-item citation counts of the 2026 edition were not kept, so it cannot be reproduced exactly.",
         "The field is the journal's, not the article's.",
         "Journals registered mainly outside Crossref are under-covered.",
-        "No confidence interval is published."
+        "No confidence interval is published.",
+        "Most citations to journals in Indonesian, and to English-language journals in South-East Asia, are missing, because the citing articles have no reference list at Crossref. Their values and ranks are too low by an unknown amount."
       ],
       "spec": "PNCI-1.0-SPEC.md",
       "implementation": "src/pnci.mjs",
@@ -329,7 +332,8 @@
         "Some citations of books are attributed to their reviews; journals with most citations from one source are marked provisional.",
         "Conference papers are not counted, which is still to be decided.",
         "The interval given holds the true mean less often than 95% in small journals.",
-        "Publication subjects have not been checked by a person."
+        "Publication subjects have not been checked by a person.",
+        "About half of the citations to journals in Indonesian and to English-language journals in South-East Asia are missing, because the citing articles have no reference list in the sources."
       ],
       "spec": "CITATION-INDICATORS-2.0-SPEC.md",
       "implementation": "src/indicators/",
@@ -397,7 +401,8 @@
         "Journals whose DOIs are mostly unregistered or registered at DataCite seldom get a value.",
         "Some citations of books are attributed to their reviews; journals with most citations from one source are marked provisional.",
         "Conference papers are not counted, which is still to be decided.",
-        "Its window differs from PCS-1.0; the two are not comparable."
+        "Its window differs from PCS-1.0; the two are not comparable.",
+        "About half of the citations to journals in Indonesian and to English-language journals in South-East Asia are missing, because the citing articles have no reference list in the sources."
       ],
       "spec": "CITATION-INDICATORS-2.0-SPEC.md",
       "implementation": "src/indicators/",
@@ -429,7 +434,8 @@
       "publication_rules": "One edition a year. A published edition is never recomputed in place.",
       "known_limitations": [
         "Inherits the coverage limits of PNCI.",
-        "Depends on the subject classification, whose categories are not yet stable."
+        "Depends on the subject classification, whose categories are not yet stable.",
+        "Journals in Indonesian and English-language journals in South-East Asia stand lower than all their citations would place them (see PNCI)."
       ],
       "spec": "POSI-EVAL-1.0-SPEC.md § 5-10",
       "implementation": "src/citation-ranking.mjs",
@@ -593,7 +599,8 @@
         "Journals whose DOIs are registered at agencies other than Crossref and DataCite stand about 17 percentile points lower than comparable journals; measured missing citations explain only a small part.",
         "For 45% of ranked journals the quartile does not hold in nine of ten redraws of their publications.",
         "A journal with many retracted items can rank high: citations made before a retraction count, and the rank does not show it.",
-        "Zones cut the same percentile as quartiles and add no information."
+        "Zones cut the same percentile as quartiles and add no information.",
+        "Inherits the missing citations of PNCI-2.0: a fifth of the ranked journals, in Indonesian or in English from South-East Asia, stand too low."
       ],
       "spec": "CITATION-RANK-2.0-SPEC.md",
       "implementation": "src/ranking2/",
@@ -717,7 +724,8 @@
         "Not independently reviewed; the share of justified flags is unknown.",
         "Journals in languages with few journals, and in physics, are flagged more often for ordinary reasons.",
         "Citing journals without visible reference lists cannot be seen.",
-        "A pattern inside a large journal is too small a share to be flagged."
+        "A pattern inside a large journal is too small a share to be flagged.",
+        "Journals in languages with few journals are flagged up to seven times as often as others of their field and size."
       ],
       "spec": "CITATION-INTEGRITY-1.0-SPEC.md",
       "implementation": "src/integrity/",

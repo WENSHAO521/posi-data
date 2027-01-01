@@ -1,0 +1,1916 @@
+{
+ "citation_ranking": {
+  "journals": 35188,
+  "rank_correlation": 0.869,
+  "median_change": -0.4,
+  "median_shift": 6.8,
+  "p90_shift": 24.5,
+  "same_quartile": 0.661,
+  "two_or_more_quartiles": 0.033,
+  "with_zone": 35188,
+  "same_zone": 0.756,
+  "dimensions": {
+   "region": {
+    "between_groups": {
+     "old": 0.174,
+     "new": 0.143
+    },
+    "groups": {
+     "Northern, Southern and Western Europe": {
+      "journals": 9806,
+      "old": 63.3,
+      "new": 61.7,
+      "change": -1.6,
+      "change_range_95": [
+       -2.8,
+       -0.8
+      ]
+     },
+     "South-East Asia": {
+      "journals": 6703,
+      "old": 37.5,
+      "new": 47.7,
+      "change": 10.2,
+      "change_range_95": [
+       9.4,
+       10.9
+      ]
+     },
+     "North America": {
+      "journals": 5438,
+      "old": 61.5,
+      "new": 59.4,
+      "change": -2.2,
+      "change_range_95": [
+       -3.3,
+       -1.4
+      ]
+     },
+     "Eastern Europe": {
+      "journals": 2928,
+      "old": 39.7,
+      "new": 37.6,
+      "change": -2.1,
+      "change_range_95": [
+       -2.7,
+       -1.6
+      ]
+     },
+     "Latin America and Caribbean": {
+      "journals": 2627,
+      "old": 34.8,
+      "new": 31.7,
+      "change": -3.1,
+      "change_range_95": [
+       -3.7,
+       -2.5
+      ]
+     },
+     "unknown": {
+      "journals": 2096,
+      "old": 37.4,
+      "new": 34.7,
+      "change": -2.7,
+      "change_range_95": [
+       -3.6,
+       -1.9
+      ]
+     },
+     "South Asia": {
+      "journals": 2026,
+      "old": 40.3,
+      "new": 37,
+      "change": -3.2,
+      "change_range_95": [
+       -4.2,
+       -2.5
+      ]
+     },
+     "East Asia": {
+      "journals": 1342,
+      "old": 50.8,
+      "new": 47.6,
+      "change": -3.2,
+      "change_range_95": [
+       -3.9,
+       -2.7
+      ]
+     },
+     "West Asia": {
+      "journals": 1117,
+      "old": 54.5,
+      "new": 49,
+      "change": -5.5,
+      "change_range_95": [
+       -6.2,
+       -4.7
+      ]
+     },
+     "Africa": {
+      "journals": 673,
+      "old": 45.3,
+      "new": 41.1,
+      "change": -4.2,
+      "change_range_95": [
+       -6.4,
+       -2.6
+      ]
+     },
+     "Oceania": {
+      "journals": 364,
+      "old": 64.1,
+      "new": 61.7,
+      "change": -2.4,
+      "change_range_95": [
+       -5.1,
+       -0.6
+      ]
+     },
+     "Central Asia": {
+      "journals": 68,
+      "old": 27.2,
+      "new": 24.1,
+      "change": -3,
+      "change_range_95": [
+       -6.9,
+       0.5
+      ]
+     }
+    }
+   },
+   "country": {
+    "between_groups": {
+     "old": 0.245,
+     "new": 0.21
+    },
+    "groups": {
+     "ID": {
+      "journals": 6145,
+      "old": 36.2,
+      "new": 47.7,
+      "change": 11.5,
+      "change_range_95": [
+       10.8,
+       12.1
+      ]
+     },
+     "US": {
+      "journals": 5060,
+      "old": 62,
+      "new": 60.1,
+      "change": -1.9,
+      "change_range_95": [
+       -3.1,
+       -1
+      ]
+     },
+     "GB": {
+      "journals": 3829,
+      "old": 73.8,
+      "new": 72.3,
+      "change": -1.5,
+      "change_range_95": [
+       -4.3,
+       -0.2
+      ]
+     },
+     "other": {
+      "journals": 2705,
+      "old": 42.9,
+      "new": 40,
+      "change": -3,
+      "change_range_95": [
+       -3.6,
+       -2.4
+      ]
+     },
+     "unknown": {
+      "journals": 2096,
+      "old": 37.4,
+      "new": 34.7,
+      "change": -2.7,
+      "change_range_95": [
+       -3.6,
+       -1.9
+      ]
+     },
+     "BR": {
+      "journals": 1424,
+      "old": 31.5,
+      "new": 27.6,
+      "change": -3.9,
+      "change_range_95": [
+       -4.7,
+       -3.2
+      ]
+     },
+     "NL": {
+      "journals": 1402,
+      "old": 71.1,
+      "new": 70.1,
+      "change": -1,
+      "change_range_95": [
+       -3.5,
+       -0.2
+      ]
+     },
+     "IN": {
+      "journals": 1211,
+      "old": 39.9,
+      "new": 36.1,
+      "change": -3.8,
+      "change_range_95": [
+       -5.2,
+       -2.7
+      ]
+     },
+     "DE": {
+      "journals": 1131,
+      "old": 55.4,
+      "new": 52.3,
+      "change": -3.1,
+      "change_range_95": [
+       -5.1,
+       -2.2
+      ]
+     },
+     "RU": {
+      "journals": 870,
+      "old": 37,
+      "new": 35.2,
+      "change": -1.8,
+      "change_range_95": [
+       -2.5,
+       -1
+      ]
+     },
+     "TR": {
+      "journals": 810,
+      "old": 59.2,
+      "new": 52.4,
+      "change": -6.7,
+      "change_range_95": [
+       -7.7,
+       -5.8
+      ]
+     },
+     "ES": {
+      "journals": 794,
+      "old": 48.2,
+      "new": 48.8,
+      "change": 0.5,
+      "change_range_95": [
+       -0.9,
+       1.7
+      ]
+     },
+     "PL": {
+      "journals": 639,
+      "old": 45.4,
+      "new": 43.4,
+      "change": -1.9,
+      "change_range_95": [
+       -3,
+       -0.9
+      ]
+     },
+     "CH": {
+      "journals": 629,
+      "old": 75.2,
+      "new": 73.4,
+      "change": -1.8,
+      "change_range_95": [
+       -3.5,
+       -0.3
+      ]
+     },
+     "UA": {
+      "journals": 574,
+      "old": 37.3,
+      "new": 36.4,
+      "change": -0.9,
+      "change_range_95": [
+       -1.9,
+       0.1
+      ]
+     },
+     "FR": {
+      "journals": 542,
+      "old": 41.1,
+      "new": 37.3,
+      "change": -3.9,
+      "change_range_95": [
+       -6.1,
+       -2
+      ]
+     },
+     "KR": {
+      "journals": 498,
+      "old": 45.6,
+      "new": 42.4,
+      "change": -3.2,
+      "change_range_95": [
+       -4,
+       -2.1
+      ]
+     },
+     "JP": {
+      "journals": 416,
+      "old": 40.7,
+      "new": 36.9,
+      "change": -3.7,
+      "change_range_95": [
+       -5.1,
+       -2.7
+      ]
+     },
+     "CA": {
+      "journals": 378,
+      "old": 54.7,
+      "new": 49.1,
+      "change": -5.7,
+      "change_range_95": [
+       -7.4,
+       -3.7
+      ]
+     },
+     "PK": {
+      "journals": 323,
+      "old": 45.6,
+      "new": 41.1,
+      "change": -4.5,
+      "change_range_95": [
+       -6.3,
+       -2.8
+      ]
+     },
+     "RO": {
+      "journals": 311,
+      "old": 38.5,
+      "new": 37.4,
+      "change": -1.1,
+      "change_range_95": [
+       -2.8,
+       0.8
+      ]
+     },
+     "IT": {
+      "journals": 285,
+      "old": 47.9,
+      "new": 47.1,
+      "change": -0.8,
+      "change_range_95": [
+       -2.2,
+       1.2
+      ]
+     },
+     "CO": {
+      "journals": 276,
+      "old": 44.9,
+      "new": 42.3,
+      "change": -2.7,
+      "change_range_95": [
+       -4.5,
+       -0.9
+      ]
+     },
+     "CN": {
+      "journals": 256,
+      "old": 75.6,
+      "new": 73.1,
+      "change": -2.5,
+      "change_range_95": [
+       -3.5,
+       -1
+      ]
+     },
+     "MX": {
+      "journals": 242,
+      "old": 36.2,
+      "new": 34.4,
+      "change": -1.9,
+      "change_range_95": [
+       -3.6,
+       -0.1
+      ]
+     },
+     "EG": {
+      "journals": 237,
+      "old": 36,
+      "new": 36.2,
+      "change": 0.2,
+      "change_range_95": [
+       -2.4,
+       1.1
+      ]
+     },
+     "AU": {
+      "journals": 234,
+      "old": 65.1,
+      "new": 62.5,
+      "change": -2.5,
+      "change_range_95": [
+       -5.5,
+       -1.2
+      ]
+     },
+     "IR": {
+      "journals": 207,
+      "old": 41.7,
+      "new": 40.1,
+      "change": -1.6,
+      "change_range_95": [
+       -3.3,
+       0.2
+      ]
+     },
+     "SG": {
+      "journals": 205,
+      "old": 61.7,
+      "new": 56.5,
+      "change": -5.1,
+      "change_range_95": [
+       -7.3,
+       -3.5
+      ]
+     },
+     "MY": {
+      "journals": 204,
+      "old": 51,
+      "new": 47.8,
+      "change": -3.1,
+      "change_range_95": [
+       -5.5,
+       -0.4
+      ]
+     },
+     "RS": {
+      "journals": 180,
+      "old": 48.6,
+      "new": 46.6,
+      "change": -2.1,
+      "change_range_95": [
+       -4.7,
+       -0.1
+      ]
+     },
+     "AR": {
+      "journals": 176,
+      "old": 30.6,
+      "new": 31,
+      "change": 0.4,
+      "change_range_95": [
+       -2.4,
+       2.7
+      ]
+     },
+     "ZA": {
+      "journals": 171,
+      "old": 60.1,
+      "new": 56,
+      "change": -4.1,
+      "change_range_95": [
+       -7,
+       -1.3
+      ]
+     },
+     "HU": {
+      "journals": 161,
+      "old": 43.1,
+      "new": 38.1,
+      "change": -5,
+      "change_range_95": [
+       -9.1,
+       -1.9
+      ]
+     },
+     "CZ": {
+      "journals": 155,
+      "old": 46.5,
+      "new": 40.6,
+      "change": -5.8,
+      "change_range_95": [
+       -8,
+       -3.6
+      ]
+     },
+     "CL": {
+      "journals": 140,
+      "old": 43.9,
+      "new": 43.2,
+      "change": -0.6,
+      "change_range_95": [
+       -3.3,
+       2.2
+      ]
+     },
+     "HR": {
+      "journals": 140,
+      "old": 37.8,
+      "new": 38.7,
+      "change": 0.9,
+      "change_range_95": [
+       -1.9,
+       3.6
+      ]
+     },
+     "PE": {
+      "journals": 132,
+      "old": 39.3,
+      "new": 36,
+      "change": -3.3,
+      "change_range_95": [
+       -5.7,
+       -0.6
+      ]
+     }
+    }
+   },
+   "language": {
+    "between_groups": {
+     "old": 0.132,
+     "new": 0.119
+    },
+    "groups": {
+     "en": {
+      "journals": 27054,
+      "old": 55.2,
+      "new": 54.6,
+      "change": -0.6,
+      "change_range_95": [
+       -1.1,
+       -0.3
+      ]
+     },
+     "id": {
+      "journals": 2523,
+      "old": 30.3,
+      "new": 44.6,
+      "change": 14.4,
+      "change_range_95": [
+       13.5,
+       15.3
+      ]
+     },
+     "es": {
+      "journals": 1741,
+      "old": 39.5,
+      "new": 38.6,
+      "change": -0.8,
+      "change_range_95": [
+       -1.7,
+       0
+      ]
+     },
+     "pt": {
+      "journals": 1267,
+      "old": 27.2,
+      "new": 22.7,
+      "change": -4.5,
+      "change_range_95": [
+       -5.3,
+       -3.7
+      ]
+     },
+     "de": {
+      "journals": 531,
+      "old": 29.4,
+      "new": 23.8,
+      "change": -5.6,
+      "change_range_95": [
+       -8.6,
+       -3.8
+      ]
+     },
+     "fr": {
+      "journals": 525,
+      "old": 33.9,
+      "new": 27.9,
+      "change": -6.1,
+      "change_range_95": [
+       -7.9,
+       -4.2
+      ]
+     },
+     "other": {
+      "journals": 431,
+      "old": 22.4,
+      "new": 22.4,
+      "change": 0,
+      "change_range_95": [
+       -1.5,
+       1.6
+      ]
+     },
+     "tr": {
+      "journals": 416,
+      "old": 64.6,
+      "new": 55.8,
+      "change": -8.7,
+      "change_range_95": [
+       -9.7,
+       -7.7
+      ]
+     },
+     "unknown": {
+      "journals": 162,
+      "old": 13.5,
+      "new": 3.6,
+      "change": -9.8,
+      "change_range_95": [
+       -12.9,
+       -7.2
+      ]
+     },
+     "pl": {
+      "journals": 158,
+      "old": 33.2,
+      "new": 30.8,
+      "change": -2.4,
+      "change_range_95": [
+       -4.3,
+       -0.4
+      ]
+     },
+     "ru": {
+      "journals": 151,
+      "old": 24,
+      "new": 23.6,
+      "change": -0.4,
+      "change_range_95": [
+       -2.5,
+       2.1
+      ]
+     },
+     "hu": {
+      "journals": 88,
+      "old": 35,
+      "new": 25.6,
+      "change": -9.4,
+      "change_range_95": [
+       -13.4,
+       -4.5
+      ]
+     },
+     "it": {
+      "journals": 74,
+      "old": 19.2,
+      "new": 16.1,
+      "change": -3.1,
+      "change_range_95": [
+       -5.1,
+       0.4
+      ]
+     },
+     "uk": {
+      "journals": 37,
+      "old": 25.9,
+      "new": 24.8,
+      "change": -1.1,
+      "change_range_95": [
+       -7.1,
+       4.1
+      ]
+     },
+     "ar": {
+      "journals": 30,
+      "old": 11.6,
+      "new": 9.8,
+      "change": -1.8,
+      "change_range_95": [
+       -3.8,
+       -0.1
+      ]
+     }
+    }
+   },
+   "publisher_journals": {
+    "between_groups": {
+     "old": 0.204,
+     "new": 0.196
+    },
+    "groups": {
+     "1": {
+      "journals": 4413,
+      "old": 39.8,
+      "new": 37.4,
+      "change": -2.4,
+      "change_range_95": [
+       -2.8,
+       -2
+      ]
+     },
+     "10 to 99": {
+      "journals": 11965,
+      "old": 42,
+      "new": 43.7,
+      "change": 1.8,
+      "change_range_95": [
+       1.2,
+       2.3
+      ]
+     },
+     "100 to 999": {
+      "journals": 6493,
+      "old": 55.2,
+      "new": 54.4,
+      "change": -0.8,
+      "change_range_95": [
+       -2.6,
+       0.7
+      ]
+     },
+     "1,000 or more": {
+      "journals": 6173,
+      "old": 75.9,
+      "new": 75.3,
+      "change": -0.5,
+      "change_range_95": [
+       -1.1,
+       -0.1
+      ]
+     },
+     "2 to 9": {
+      "journals": 6133,
+      "old": 41.5,
+      "new": 41.1,
+      "change": -0.4,
+      "change_range_95": [
+       -0.8,
+       0.1
+      ]
+     },
+     "unknown": {
+      "journals": 11,
+      "old": 20.9,
+      "new": 20.4,
+      "change": -0.5,
+      "change_range_95": [
+       -9.8,
+       8.6
+      ]
+     }
+    }
+   },
+   "items": {
+    "between_groups": {
+     "old": 0.106,
+     "new": 0.104
+    },
+    "groups": {
+     "50 to 199": {
+      "journals": 17847,
+      "old": 47.7,
+      "new": 48.1,
+      "change": 0.4,
+      "change_range_95": [
+       0.1,
+       0.9
+      ]
+     },
+     "200 to 999": {
+      "journals": 8091,
+      "old": 61.2,
+      "new": 60.7,
+      "change": -0.6,
+      "change_range_95": [
+       -1,
+       -0.2
+      ]
+     },
+     "20 to 49": {
+      "journals": 6642,
+      "old": 38.4,
+      "new": 38.4,
+      "change": 0,
+      "change_range_95": [
+       -0.7,
+       0.5
+      ]
+     },
+     "1,000 or more": {
+      "journals": 1741,
+      "old": 72.9,
+      "new": 72.8,
+      "change": -0.1,
+      "change_range_95": [
+       -0.5,
+       0.6
+      ]
+     },
+     "10 to 19": {
+      "journals": 867,
+      "old": 35.9,
+      "new": 32.7,
+      "change": -3.2,
+      "change_range_95": [
+       -4.6,
+       -1.7
+      ]
+     }
+    }
+   },
+   "age": {
+    "between_groups": {
+     "old": 0.074,
+     "new": 0.049
+    },
+    "groups": {
+     "10 to 19": {
+      "journals": 9168,
+      "old": 49.7,
+      "new": 48.2,
+      "change": -1.5,
+      "change_range_95": [
+       -2.2,
+       -0.9
+      ]
+     },
+     "20 to 49": {
+      "journals": 8903,
+      "old": 59.2,
+      "new": 57.4,
+      "change": -1.8,
+      "change_range_95": [
+       -2.4,
+       -1.4
+      ]
+     },
+     "5 to 9": {
+      "journals": 8070,
+      "old": 40.6,
+      "new": 43.3,
+      "change": 2.7,
+      "change_range_95": [
+       2,
+       3.3
+      ]
+     },
+     "under 5": {
+      "journals": 5026,
+      "old": 41.6,
+      "new": 43.4,
+      "change": 1.8,
+      "change_range_95": [
+       1.1,
+       2.6
+      ]
+     },
+     "50 or more": {
+      "journals": 4021,
+      "old": 59.7,
+      "new": 59.4,
+      "change": -0.3,
+      "change_range_95": [
+       -0.9,
+       0.3
+      ]
+     }
+    }
+   },
+   "access": {
+    "between_groups": {
+     "old": 0.067,
+     "new": 0.045
+    },
+    "groups": {
+     "not known as open access": {
+      "journals": 15972,
+      "old": 52.6,
+      "new": 51.4,
+      "change": -1.2,
+      "change_range_95": [
+       -1.8,
+       -0.7
+      ]
+     },
+     "open access, not in DOAJ": {
+      "journals": 10404,
+      "old": 39,
+      "new": 41.4,
+      "change": 2.4,
+      "change_range_95": [
+       1.7,
+       3
+      ]
+     },
+     "in DOAJ": {
+      "journals": 8812,
+      "old": 58.3,
+      "new": 57.6,
+      "change": -0.7,
+      "change_range_95": [
+       -1.1,
+       -0.3
+      ]
+     }
+    }
+   },
+   "doi": {
+    "between_groups": {
+     "old": 0,
+     "new": 0
+    },
+    "groups": {
+     "Crossref": {
+      "journals": 35173,
+      "old": 50,
+      "new": 50,
+      "change": 0,
+      "change_range_95": [
+       -0.4,
+       0.4
+      ]
+     },
+     "other agency": {
+      "journals": 9,
+      "old": 31.1,
+      "new": 52,
+      "change": 21,
+      "change_range_95": [
+       7.4,
+       33.5
+      ]
+     },
+     "mostly without DOI": {
+      "journals": 5,
+      "old": 56.2,
+      "new": 57.9,
+      "change": 1.7,
+      "change_range_95": [
+       -4.6,
+       22
+      ]
+     },
+     "mixed": {
+      "journals": 1,
+      "old": 80.8,
+      "new": 77.1,
+      "change": -3.7,
+      "change_range_95": [
+       -3.7,
+       -3.7
+      ]
+     }
+    }
+   }
+  }
+ },
+ "pcs": {
+  "journals": 34594,
+  "rank_correlation": 0.893,
+  "median_change": -0.4,
+  "median_shift": 5.9,
+  "p90_shift": 22.3,
+  "same_quartile": 0.691,
+  "two_or_more_quartiles": 0.024,
+  "with_zone": 34594,
+  "same_zone": 0.783,
+  "dimensions": {
+   "region": {
+    "between_groups": {
+     "old": 0.177,
+     "new": 0.142
+    },
+    "groups": {
+     "Northern, Southern and Western Europe": {
+      "journals": 9543,
+      "old": 63.5,
+      "new": 61.8,
+      "change": -1.7,
+      "change_range_95": [
+       -2.6,
+       -1
+      ]
+     },
+     "South-East Asia": {
+      "journals": 6527,
+      "old": 37.2,
+      "new": 47,
+      "change": 9.8,
+      "change_range_95": [
+       9.2,
+       10.5
+      ]
+     },
+     "North America": {
+      "journals": 5347,
+      "old": 61.7,
+      "new": 59.6,
+      "change": -2.1,
+      "change_range_95": [
+       -2.9,
+       -1.3
+      ]
+     },
+     "Eastern Europe": {
+      "journals": 2918,
+      "old": 40.2,
+      "new": 38.7,
+      "change": -1.5,
+      "change_range_95": [
+       -1.9,
+       -1
+      ]
+     },
+     "Latin America and Caribbean": {
+      "journals": 2613,
+      "old": 36,
+      "new": 33.1,
+      "change": -3,
+      "change_range_95": [
+       -3.5,
+       -2.4
+      ]
+     },
+     "unknown": {
+      "journals": 2085,
+      "old": 35.5,
+      "new": 32.6,
+      "change": -2.8,
+      "change_range_95": [
+       -3.4,
+       -2
+      ]
+     },
+     "South Asia": {
+      "journals": 2012,
+      "old": 40.6,
+      "new": 37.6,
+      "change": -3,
+      "change_range_95": [
+       -3.8,
+       -2.2
+      ]
+     },
+     "East Asia": {
+      "journals": 1324,
+      "old": 50.4,
+      "new": 48,
+      "change": -2.4,
+      "change_range_95": [
+       -2.9,
+       -2
+      ]
+     },
+     "West Asia": {
+      "journals": 1121,
+      "old": 54.6,
+      "new": 49.6,
+      "change": -5,
+      "change_range_95": [
+       -5.7,
+       -4.2
+      ]
+     },
+     "Africa": {
+      "journals": 673,
+      "old": 45.2,
+      "new": 40.7,
+      "change": -4.5,
+      "change_range_95": [
+       -6.7,
+       -2.3
+      ]
+     },
+     "Oceania": {
+      "journals": 364,
+      "old": 64.2,
+      "new": 61.6,
+      "change": -2.6,
+      "change_range_95": [
+       -4.9,
+       -0.9
+      ]
+     },
+     "Central Asia": {
+      "journals": 67,
+      "old": 25.4,
+      "new": 24.5,
+      "change": -1,
+      "change_range_95": [
+       -4.3,
+       2.2
+      ]
+     }
+    }
+   },
+   "country": {
+    "between_groups": {
+     "old": 0.246,
+     "new": 0.206
+    },
+    "groups": {
+     "ID": {
+      "journals": 5972,
+      "old": 35.8,
+      "new": 47,
+      "change": 11.1,
+      "change_range_95": [
+       10.6,
+       11.8
+      ]
+     },
+     "US": {
+      "journals": 4971,
+      "old": 62.2,
+      "new": 60.4,
+      "change": -1.8,
+      "change_range_95": [
+       -2.6,
+       -1.1
+      ]
+     },
+     "GB": {
+      "journals": 3733,
+      "old": 74.3,
+      "new": 72.6,
+      "change": -1.7,
+      "change_range_95": [
+       -3.8,
+       -0.4
+      ]
+     },
+     "other": {
+      "journals": 2684,
+      "old": 42.8,
+      "new": 40.2,
+      "change": -2.6,
+      "change_range_95": [
+       -3.1,
+       -2.1
+      ]
+     },
+     "unknown": {
+      "journals": 2085,
+      "old": 35.5,
+      "new": 32.6,
+      "change": -2.8,
+      "change_range_95": [
+       -3.4,
+       -2
+      ]
+     },
+     "BR": {
+      "journals": 1414,
+      "old": 33,
+      "new": 29.6,
+      "change": -3.4,
+      "change_range_95": [
+       -4.1,
+       -2.8
+      ]
+     },
+     "NL": {
+      "journals": 1291,
+      "old": 70.7,
+      "new": 70,
+      "change": -0.8,
+      "change_range_95": [
+       -2.1,
+       -0.2
+      ]
+     },
+     "IN": {
+      "journals": 1208,
+      "old": 40.1,
+      "new": 36.2,
+      "change": -3.8,
+      "change_range_95": [
+       -5.1,
+       -2.8
+      ]
+     },
+     "DE": {
+      "journals": 1124,
+      "old": 56.2,
+      "new": 52.9,
+      "change": -3.3,
+      "change_range_95": [
+       -4.7,
+       -2.4
+      ]
+     },
+     "RU": {
+      "journals": 870,
+      "old": 37.8,
+      "new": 37,
+      "change": -0.9,
+      "change_range_95": [
+       -1.8,
+       -0.2
+      ]
+     },
+     "TR": {
+      "journals": 814,
+      "old": 59.6,
+      "new": 53.5,
+      "change": -6.2,
+      "change_range_95": [
+       -7,
+       -5.1
+      ]
+     },
+     "ES": {
+      "journals": 787,
+      "old": 48.5,
+      "new": 49.2,
+      "change": 0.7,
+      "change_range_95": [
+       -0.4,
+       1.7
+      ]
+     },
+     "PL": {
+      "journals": 638,
+      "old": 46.3,
+      "new": 44.1,
+      "change": -2.2,
+      "change_range_95": [
+       -3.3,
+       -1.1
+      ]
+     },
+     "CH": {
+      "journals": 606,
+      "old": 74.4,
+      "new": 72.2,
+      "change": -2.2,
+      "change_range_95": [
+       -3.3,
+       -1.2
+      ]
+     },
+     "UA": {
+      "journals": 571,
+      "old": 36.4,
+      "new": 36.7,
+      "change": 0.3,
+      "change_range_95": [
+       -0.6,
+       1.4
+      ]
+     },
+     "FR": {
+      "journals": 531,
+      "old": 42.1,
+      "new": 37.3,
+      "change": -4.9,
+      "change_range_95": [
+       -6.9,
+       -2.9
+      ]
+     },
+     "KR": {
+      "journals": 500,
+      "old": 46.2,
+      "new": 44,
+      "change": -2.2,
+      "change_range_95": [
+       -2.8,
+       -1.5
+      ]
+     },
+     "JP": {
+      "journals": 414,
+      "old": 41.3,
+      "new": 38.2,
+      "change": -3,
+      "change_range_95": [
+       -3.8,
+       -2.2
+      ]
+     },
+     "CA": {
+      "journals": 376,
+      "old": 55.3,
+      "new": 49.4,
+      "change": -5.9,
+      "change_range_95": [
+       -7.8,
+       -4.3
+      ]
+     },
+     "PK": {
+      "journals": 315,
+      "old": 45.4,
+      "new": 41.7,
+      "change": -3.7,
+      "change_range_95": [
+       -5.1,
+       -2.2
+      ]
+     },
+     "RO": {
+      "journals": 310,
+      "old": 38.4,
+      "new": 37,
+      "change": -1.4,
+      "change_range_95": [
+       -2.7,
+       -0.1
+      ]
+     },
+     "IT": {
+      "journals": 285,
+      "old": 48.6,
+      "new": 47.9,
+      "change": -0.7,
+      "change_range_95": [
+       -2,
+       1.1
+      ]
+     },
+     "CO": {
+      "journals": 274,
+      "old": 46.7,
+      "new": 43.1,
+      "change": -3.6,
+      "change_range_95": [
+       -5.3,
+       -2
+      ]
+     },
+     "MX": {
+      "journals": 242,
+      "old": 37.4,
+      "new": 34.1,
+      "change": -3.3,
+      "change_range_95": [
+       -5.4,
+       -1.9
+      ]
+     },
+     "CN": {
+      "journals": 239,
+      "old": 73.6,
+      "new": 70.9,
+      "change": -2.6,
+      "change_range_95": [
+       -3.9,
+       -1.8
+      ]
+     },
+     "EG": {
+      "journals": 237,
+      "old": 36.8,
+      "new": 36.8,
+      "change": 0,
+      "change_range_95": [
+       -3.6,
+       1.4
+      ]
+     },
+     "AU": {
+      "journals": 232,
+      "old": 65.5,
+      "new": 62.5,
+      "change": -3,
+      "change_range_95": [
+       -5.1,
+       -1.1
+      ]
+     },
+     "IR": {
+      "journals": 208,
+      "old": 44.4,
+      "new": 45.8,
+      "change": 1.3,
+      "change_range_95": [
+       -0.8,
+       3
+      ]
+     },
+     "MY": {
+      "journals": 205,
+      "old": 50.7,
+      "new": 47.6,
+      "change": -3.1,
+      "change_range_95": [
+       -5.1,
+       -1
+      ]
+     },
+     "SG": {
+      "journals": 204,
+      "old": 61.7,
+      "new": 57.6,
+      "change": -4.2,
+      "change_range_95": [
+       -5.4,
+       -2.8
+      ]
+     },
+     "RS": {
+      "journals": 180,
+      "old": 49.6,
+      "new": 48,
+      "change": -1.6,
+      "change_range_95": [
+       -3.4,
+       0.5
+      ]
+     },
+     "AR": {
+      "journals": 175,
+      "old": 32.1,
+      "new": 31.6,
+      "change": -0.5,
+      "change_range_95": [
+       -2.9,
+       1.9
+      ]
+     },
+     "ZA": {
+      "journals": 174,
+      "old": 60.7,
+      "new": 55.6,
+      "change": -5,
+      "change_range_95": [
+       -8,
+       -2.6
+      ]
+     },
+     "HU": {
+      "journals": 158,
+      "old": 44.3,
+      "new": 40,
+      "change": -4.3,
+      "change_range_95": [
+       -7.9,
+       -1
+      ]
+     },
+     "CZ": {
+      "journals": 155,
+      "old": 47.7,
+      "new": 42.9,
+      "change": -4.8,
+      "change_range_95": [
+       -6.8,
+       -2.8
+      ]
+     },
+     "CL": {
+      "journals": 141,
+      "old": 43.9,
+      "new": 44.2,
+      "change": 0.3,
+      "change_range_95": [
+       -2.6,
+       2.8
+      ]
+     },
+     "HR": {
+      "journals": 140,
+      "old": 39.1,
+      "new": 40.4,
+      "change": 1.2,
+      "change_range_95": [
+       -1.2,
+       3.9
+      ]
+     },
+     "PE": {
+      "journals": 131,
+      "old": 40.2,
+      "new": 38.2,
+      "change": -2,
+      "change_range_95": [
+       -4.7,
+       0.6
+      ]
+     }
+    }
+   },
+   "language": {
+    "between_groups": {
+     "old": 0.126,
+     "new": 0.111
+    },
+    "groups": {
+     "en": {
+      "journals": 26577,
+      "old": 55,
+      "new": 54.4,
+      "change": -0.6,
+      "change_range_95": [
+       -0.9,
+       -0.2
+      ]
+     },
+     "id": {
+      "journals": 2435,
+      "old": 30.6,
+      "new": 44.8,
+      "change": 14.3,
+      "change_range_95": [
+       13.6,
+       15
+      ]
+     },
+     "es": {
+      "journals": 1732,
+      "old": 40.2,
+      "new": 39,
+      "change": -1.2,
+      "change_range_95": [
+       -1.9,
+       -0.5
+      ]
+     },
+     "pt": {
+      "journals": 1257,
+      "old": 28.6,
+      "new": 24.6,
+      "change": -4,
+      "change_range_95": [
+       -4.7,
+       -3.3
+      ]
+     },
+     "de": {
+      "journals": 532,
+      "old": 29.9,
+      "new": 24.4,
+      "change": -5.5,
+      "change_range_95": [
+       -7.9,
+       -3.9
+      ]
+     },
+     "fr": {
+      "journals": 517,
+      "old": 35.4,
+      "new": 28.6,
+      "change": -6.8,
+      "change_range_95": [
+       -8.3,
+       -5.1
+      ]
+     },
+     "other": {
+      "journals": 430,
+      "old": 23,
+      "new": 23.2,
+      "change": 0.2,
+      "change_range_95": [
+       -0.9,
+       1.7
+      ]
+     },
+     "tr": {
+      "journals": 419,
+      "old": 64.9,
+      "new": 56,
+      "change": -9,
+      "change_range_95": [
+       -9.9,
+       -7.9
+      ]
+     },
+     "unknown": {
+      "journals": 162,
+      "old": 9.9,
+      "new": 4.2,
+      "change": -5.7,
+      "change_range_95": [
+       -7.4,
+       -4.1
+      ]
+     },
+     "pl": {
+      "journals": 157,
+      "old": 34,
+      "new": 30.9,
+      "change": -3.1,
+      "change_range_95": [
+       -4.7,
+       -1.4
+      ]
+     },
+     "ru": {
+      "journals": 150,
+      "old": 23.5,
+      "new": 23.5,
+      "change": -0.1,
+      "change_range_95": [
+       -2.1,
+       1.5
+      ]
+     },
+     "hu": {
+      "journals": 86,
+      "old": 35.4,
+      "new": 27.2,
+      "change": -8.2,
+      "change_range_95": [
+       -12.6,
+       -3.2
+      ]
+     },
+     "it": {
+      "journals": 73,
+      "old": 18.8,
+      "new": 16.8,
+      "change": -2,
+      "change_range_95": [
+       -4,
+       0.8
+      ]
+     },
+     "uk": {
+      "journals": 37,
+      "old": 24.6,
+      "new": 25.5,
+      "change": 0.8,
+      "change_range_95": [
+       -3.1,
+       5.3
+      ]
+     },
+     "ar": {
+      "journals": 30,
+      "old": 11.9,
+      "new": 11.9,
+      "change": 0,
+      "change_range_95": [
+       -3.7,
+       1.9
+      ]
+     }
+    }
+   },
+   "publisher_journals": {
+    "between_groups": {
+     "old": 0.204,
+     "new": 0.19
+    },
+    "groups": {
+     "1": {
+      "journals": 4415,
+      "old": 40.2,
+      "new": 38.2,
+      "change": -2,
+      "change_range_95": [
+       -2.3,
+       -1.5
+      ]
+     },
+     "10 to 99": {
+      "journals": 11825,
+      "old": 42.1,
+      "new": 43.8,
+      "change": 1.7,
+      "change_range_95": [
+       1.3,
+       2.3
+      ]
+     },
+     "100 to 999": {
+      "journals": 6419,
+      "old": 55.7,
+      "new": 54.8,
+      "change": -0.9,
+      "change_range_95": [
+       -2.2,
+       0.4
+      ]
+     },
+     "2 to 9": {
+      "journals": 6079,
+      "old": 41.2,
+      "new": 41.1,
+      "change": -0.1,
+      "change_range_95": [
+       -0.5,
+       0.3
+      ]
+     },
+     "1,000 or more": {
+      "journals": 5845,
+      "old": 76.3,
+      "new": 75.4,
+      "change": -0.9,
+      "change_range_95": [
+       -1.6,
+       -0.3
+      ]
+     },
+     "unknown": {
+      "journals": 11,
+      "old": 21.2,
+      "new": 18.5,
+      "change": -2.7,
+      "change_range_95": [
+       -9.6,
+       3.3
+      ]
+     }
+    }
+   },
+   "items": {
+    "between_groups": {
+     "old": 0.112,
+     "new": 0.116
+    },
+    "groups": {
+     "50 to 199": {
+      "journals": 17652,
+      "old": 48.1,
+      "new": 48.7,
+      "change": 0.6,
+      "change_range_95": [
+       0.1,
+       1
+      ]
+     },
+     "200 to 999": {
+      "journals": 7908,
+      "old": 61.5,
+      "new": 61.2,
+      "change": -0.4,
+      "change_range_95": [
+       -0.7,
+       -0.1
+      ]
+     },
+     "20 to 49": {
+      "journals": 6574,
+      "old": 37.8,
+      "new": 37.5,
+      "change": -0.3,
+      "change_range_95": [
+       -0.8,
+       0.4
+      ]
+     },
+     "1,000 or more": {
+      "journals": 1603,
+      "old": 73.1,
+      "new": 73,
+      "change": -0.1,
+      "change_range_95": [
+       -0.6,
+       0.6
+      ]
+     },
+     "10 to 19": {
+      "journals": 857,
+      "old": 32.5,
+      "new": 27.4,
+      "change": -5.1,
+      "change_range_95": [
+       -6.3,
+       -4
+      ]
+     }
+    }
+   },
+   "age": {
+    "between_groups": {
+     "old": 0.089,
+     "new": 0.061
+    },
+    "groups": {
+     "10 to 19": {
+      "journals": 9057,
+      "old": 50.5,
+      "new": 49.5,
+      "change": -1,
+      "change_range_95": [
+       -1.6,
+       -0.4
+      ]
+     },
+     "20 to 49": {
+      "journals": 8780,
+      "old": 59.8,
+      "new": 58,
+      "change": -1.8,
+      "change_range_95": [
+       -2.2,
+       -1.5
+      ]
+     },
+     "5 to 9": {
+      "journals": 7956,
+      "old": 40.9,
+      "new": 44,
+      "change": 3.1,
+      "change_range_95": [
+       2.5,
+       3.7
+      ]
+     },
+     "under 5": {
+      "journals": 4918,
+      "old": 38.3,
+      "new": 39.2,
+      "change": 0.8,
+      "change_range_95": [
+       0.3,
+       1.5
+      ]
+     },
+     "50 or more": {
+      "journals": 3883,
+      "old": 60,
+      "new": 59.2,
+      "change": -0.8,
+      "change_range_95": [
+       -1.2,
+       -0.3
+      ]
+     }
+    }
+   },
+   "access": {
+    "between_groups": {
+     "old": 0.064,
+     "new": 0.042
+    },
+    "groups": {
+     "not known as open access": {
+      "journals": 15665,
+      "old": 52.4,
+      "new": 51.2,
+      "change": -1.2,
+      "change_range_95": [
+       -1.6,
+       -0.7
+      ]
+     },
+     "open access, not in DOAJ": {
+      "journals": 10248,
+      "old": 39.3,
+      "new": 41.7,
+      "change": 2.4,
+      "change_range_95": [
+       1.9,
+       3
+      ]
+     },
+     "in DOAJ": {
+      "journals": 8681,
+      "old": 58.2,
+      "new": 57.6,
+      "change": -0.6,
+      "change_range_95": [
+       -1,
+       -0.2
+      ]
+     }
+    }
+   },
+   "doi": {
+    "between_groups": {
+     "old": 0,
+     "new": 0
+    },
+    "groups": {
+     "Crossref": {
+      "journals": 34579,
+      "old": 50,
+      "new": 50,
+      "change": 0,
+      "change_range_95": [
+       -0.3,
+       0.4
+      ]
+     },
+     "other agency": {
+      "journals": 9,
+      "old": 33.3,
+      "new": 36,
+      "change": 2.7,
+      "change_range_95": [
+       -4.7,
+       13.6
+      ]
+     },
+     "mostly without DOI": {
+      "journals": 5,
+      "old": 54.4,
+      "new": 52.8,
+      "change": -1.6,
+      "change_range_95": [
+       -9.4,
+       19.2
+      ]
+     },
+     "mixed": {
+      "journals": 1,
+      "old": 77,
+      "new": 76.7,
+      "change": -0.2,
+      "change_range_95": [
+       -0.2,
+       -0.2
+      ]
+     }
+    }
+   }
+  }
+ }
+}

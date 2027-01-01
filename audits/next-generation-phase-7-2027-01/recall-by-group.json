@@ -1,0 +1,1422 @@
+{
+ "measured_at": "2027-01-01",
+ "metric_year": 2025,
+ "window": {
+  "items": [
+   2021,
+   2024
+  ],
+  "citing": [
+   2021,
+   2025
+  ]
+ },
+ "source": "Semantic Scholar API",
+ "items": "articles and reviews with a Crossref DOI in benchmark journals",
+ "by_language": {
+  "de": {
+   "journals": 418,
+   "items": 700,
+   "items_known": 653,
+   "known": 213,
+   "relations": 190,
+   "found": 164,
+   "found_in_opencitations": 156,
+   "with_references": 179,
+   "with_references_found": 164,
+   "openalex_only": 26,
+   "openalex_only_confirmed": 5,
+   "others": 118,
+   "others_confirmed": 95,
+   "recall": 0.863,
+   "recall_range_95": [
+    0.786,
+    0.921
+   ],
+   "recall_with_references": 0.916,
+   "recall_opencitations_alone": 0.821,
+   "citing_article_has_references": 0.942,
+   "citing_article_in_the_inventory": 0.892,
+   "only_openalex": 0.181,
+   "known_to_the_source_too": {
+    "only_openalex": 0.192,
+    "others": 0.805
+   }
+  },
+  "en, Africa": {
+   "journals": 457,
+   "items": 700,
+   "items_known": 671,
+   "known": 970,
+   "relations": 834,
+   "found": 648,
+   "found_in_opencitations": 513,
+   "with_references": 696,
+   "with_references_found": 622,
+   "openalex_only": 152,
+   "openalex_only_confirmed": 91,
+   "others": 356,
+   "others_confirmed": 281,
+   "recall": 0.777,
+   "recall_range_95": [
+    0.726,
+    0.82
+   ],
+   "recall_with_references": 0.894,
+   "recall_opencitations_alone": 0.615,
+   "citing_article_has_references": 0.835,
+   "citing_article_in_the_inventory": 0.86,
+   "only_openalex": 0.299,
+   "known_to_the_source_too": {
+    "only_openalex": 0.599,
+    "others": 0.789
+   }
+  },
+  "en, Central Asia": {
+   "journals": 119,
+   "items": 595,
+   "items_known": 580,
+   "known": 249,
+   "relations": 218,
+   "found": 172,
+   "found_in_opencitations": 133,
+   "with_references": 188,
+   "with_references_found": 172,
+   "openalex_only": 56,
+   "openalex_only_confirmed": 21,
+   "others": 114,
+   "others_confirmed": 70,
+   "recall": 0.789,
+   "recall_range_95": [
+    0.71,
+    0.859
+   ],
+   "recall_with_references": 0.915,
+   "recall_opencitations_alone": 0.61,
+   "citing_article_has_references": 0.862,
+   "citing_article_in_the_inventory": 0.876,
+   "only_openalex": 0.329,
+   "known_to_the_source_too": {
+    "only_openalex": 0.375,
+    "others": 0.614
+   }
+  },
+  "en, East Asia": {
+   "journals": 543,
+   "items": 700,
+   "items_known": 679,
+   "known": 1754,
+   "relations": 1584,
+   "found": 1441,
+   "found_in_opencitations": 1308,
+   "with_references": 1469,
+   "with_references_found": 1414,
+   "openalex_only": 122,
+   "openalex_only_confirmed": 75,
+   "others": 811,
+   "others_confirmed": 689,
+   "recall": 0.91,
+   "recall_range_95": [
+    0.884,
+    0.934
+   ],
+   "recall_with_references": 0.963,
+   "recall_opencitations_alone": 0.826,
+   "citing_article_has_references": 0.927,
+   "citing_article_in_the_inventory": 0.903,
+   "only_openalex": 0.131,
+   "known_to_the_source_too": {
+    "only_openalex": 0.615,
+    "others": 0.85
+   }
+  },
+  "en, Eastern Europe": {
+   "journals": 626,
+   "items": 700,
+   "items_known": 684,
+   "known": 735,
+   "relations": 677,
+   "found": 601,
+   "found_in_opencitations": 532,
+   "with_references": 614,
+   "with_references_found": 585,
+   "openalex_only": 98,
+   "openalex_only_confirmed": 37,
+   "others": 413,
+   "others_confirmed": 315,
+   "recall": 0.888,
+   "recall_range_95": [
+    0.859,
+    0.913
+   ],
+   "recall_with_references": 0.953,
+   "recall_opencitations_alone": 0.786,
+   "citing_article_has_references": 0.907,
+   "citing_article_in_the_inventory": 0.921,
+   "only_openalex": 0.192,
+   "known_to_the_source_too": {
+    "only_openalex": 0.378,
+    "others": 0.763
+   }
+  },
+  "en, Latin America and Caribbean": {
+   "journals": 371,
+   "items": 700,
+   "items_known": 674,
+   "known": 1178,
+   "relations": 1090,
+   "found": 960,
+   "found_in_opencitations": 828,
+   "with_references": 997,
+   "with_references_found": 944,
+   "openalex_only": 177,
+   "openalex_only_confirmed": 93,
+   "others": 619,
+   "others_confirmed": 480,
+   "recall": 0.881,
+   "recall_range_95": [
+    0.853,
+    0.905
+   ],
+   "recall_with_references": 0.947,
+   "recall_opencitations_alone": 0.76,
+   "citing_article_has_references": 0.915,
+   "citing_article_in_the_inventory": 0.925,
+   "only_openalex": 0.222,
+   "known_to_the_source_too": {
+    "only_openalex": 0.525,
+    "others": 0.775
+   }
+  },
+  "en, North America": {
+   "journals": 635,
+   "items": 700,
+   "items_known": 682,
+   "known": 2386,
+   "relations": 2130,
+   "found": 1902,
+   "found_in_opencitations": 1743,
+   "with_references": 1994,
+   "with_references_found": 1888,
+   "openalex_only": 161,
+   "openalex_only_confirmed": 100,
+   "others": 1173,
+   "others_confirmed": 1002,
+   "recall": 0.893,
+   "recall_range_95": [
+    0.858,
+    0.918
+   ],
+   "recall_with_references": 0.947,
+   "recall_opencitations_alone": 0.818,
+   "citing_article_has_references": 0.936,
+   "citing_article_in_the_inventory": 0.893,
+   "only_openalex": 0.121,
+   "known_to_the_source_too": {
+    "only_openalex": 0.621,
+    "others": 0.854
+   }
+  },
+  "en, Northern, Southern and Western Europe": {
+   "journals": 650,
+   "items": 700,
+   "items_known": 672,
+   "known": 3653,
+   "relations": 3389,
+   "found": 3055,
+   "found_in_opencitations": 2767,
+   "with_references": 3114,
+   "with_references_found": 3005,
+   "openalex_only": 317,
+   "openalex_only_confirmed": 184,
+   "others": 1791,
+   "others_confirmed": 1533,
+   "recall": 0.901,
+   "recall_range_95": [
+    0.878,
+    0.921
+   ],
+   "recall_with_references": 0.965,
+   "recall_opencitations_alone": 0.816,
+   "citing_article_has_references": 0.919,
+   "citing_article_in_the_inventory": 0.928,
+   "only_openalex": 0.15,
+   "known_to_the_source_too": {
+    "only_openalex": 0.58,
+    "others": 0.856
+   }
+  },
+  "en, Oceania": {
+   "journals": 303,
+   "items": 700,
+   "items_known": 680,
+   "known": 2740,
+   "relations": 2546,
+   "found": 2309,
+   "found_in_opencitations": 2096,
+   "with_references": 2383,
+   "with_references_found": 2276,
+   "openalex_only": 273,
+   "openalex_only_confirmed": 156,
+   "others": 1376,
+   "others_confirmed": 1150,
+   "recall": 0.907,
+   "recall_range_95": [
+    0.884,
+    0.925
+   ],
+   "recall_with_references": 0.955,
+   "recall_opencitations_alone": 0.823,
+   "citing_article_has_references": 0.936,
+   "citing_article_in_the_inventory": 0.929,
+   "only_openalex": 0.166,
+   "known_to_the_source_too": {
+    "only_openalex": 0.571,
+    "others": 0.836
+   }
+  },
+  "en, South Asia": {
+   "journals": 597,
+   "items": 700,
+   "items_known": 682,
+   "known": 955,
+   "relations": 873,
+   "found": 710,
+   "found_in_opencitations": 588,
+   "with_references": 731,
+   "with_references_found": 683,
+   "openalex_only": 154,
+   "openalex_only_confirmed": 75,
+   "others": 346,
+   "others_confirmed": 302,
+   "recall": 0.813,
+   "recall_range_95": [
+    0.762,
+    0.862
+   ],
+   "recall_with_references": 0.934,
+   "recall_opencitations_alone": 0.674,
+   "citing_article_has_references": 0.837,
+   "citing_article_in_the_inventory": 0.914,
+   "only_openalex": 0.308,
+   "known_to_the_source_too": {
+    "only_openalex": 0.487,
+    "others": 0.873
+   }
+  },
+  "en, South-East Asia": {
+   "journals": 668,
+   "items": 700,
+   "items_known": 670,
+   "known": 1437,
+   "relations": 1352,
+   "found": 716,
+   "found_in_opencitations": 435,
+   "with_references": 758,
+   "with_references_found": 656,
+   "openalex_only": 497,
+   "openalex_only_confirmed": 229,
+   "others": 374,
+   "others_confirmed": 240,
+   "recall": 0.53,
+   "recall_range_95": [
+    0.464,
+    0.588
+   ],
+   "recall_with_references": 0.865,
+   "recall_opencitations_alone": 0.322,
+   "citing_article_has_references": 0.561,
+   "citing_article_in_the_inventory": 0.941,
+   "only_openalex": 0.571,
+   "known_to_the_source_too": {
+    "only_openalex": 0.461,
+    "others": 0.642
+   }
+  },
+  "en, West Asia": {
+   "journals": 467,
+   "items": 700,
+   "items_known": 678,
+   "known": 1611,
+   "relations": 1434,
+   "found": 1135,
+   "found_in_opencitations": 965,
+   "with_references": 1189,
+   "with_references_found": 1096,
+   "openalex_only": 203,
+   "openalex_only_confirmed": 110,
+   "others": 685,
+   "others_confirmed": 530,
+   "recall": 0.791,
+   "recall_range_95": [
+    0.758,
+    0.828
+   ],
+   "recall_with_references": 0.922,
+   "recall_opencitations_alone": 0.673,
+   "citing_article_has_references": 0.829,
+   "citing_article_in_the_inventory": 0.89,
+   "only_openalex": 0.229,
+   "known_to_the_source_too": {
+    "only_openalex": 0.542,
+    "others": 0.774
+   }
+  },
+  "es": {
+   "journals": 599,
+   "items": 700,
+   "items_known": 680,
+   "known": 472,
+   "relations": 450,
+   "found": 306,
+   "found_in_opencitations": 269,
+   "with_references": 384,
+   "with_references_found": 301,
+   "openalex_only": 80,
+   "openalex_only_confirmed": 21,
+   "others": 267,
+   "others_confirmed": 157,
+   "recall": 0.68,
+   "recall_range_95": [
+    0.558,
+    0.777
+   ],
+   "recall_with_references": 0.784,
+   "recall_opencitations_alone": 0.598,
+   "citing_article_has_references": 0.853,
+   "citing_article_in_the_inventory": 0.953,
+   "only_openalex": 0.231,
+   "known_to_the_source_too": {
+    "only_openalex": 0.263,
+    "others": 0.588
+   }
+  },
+  "fr": {
+   "journals": 489,
+   "items": 700,
+   "items_known": 669,
+   "known": 298,
+   "relations": 278,
+   "found": 214,
+   "found_in_opencitations": 179,
+   "with_references": 243,
+   "with_references_found": 209,
+   "openalex_only": 32,
+   "openalex_only_confirmed": 19,
+   "others": 148,
+   "others_confirmed": 97,
+   "recall": 0.77,
+   "recall_range_95": [
+    0.7,
+    0.828
+   ],
+   "recall_with_references": 0.86,
+   "recall_opencitations_alone": 0.644,
+   "citing_article_has_references": 0.874,
+   "citing_article_in_the_inventory": 0.933,
+   "only_openalex": 0.178,
+   "known_to_the_source_too": {
+    "only_openalex": 0.594,
+    "others": 0.655
+   }
+  },
+  "hr": {
+   "journals": 114,
+   "items": 570,
+   "items_known": 564,
+   "known": 144,
+   "relations": 133,
+   "found": 92,
+   "found_in_opencitations": 70,
+   "with_references": 105,
+   "with_references_found": 89,
+   "openalex_only": 36,
+   "openalex_only_confirmed": 12,
+   "others": 52,
+   "others_confirmed": 43,
+   "recall": 0.692,
+   "recall_range_95": [
+    0.595,
+    0.775
+   ],
+   "recall_with_references": 0.848,
+   "recall_opencitations_alone": 0.526,
+   "citing_article_has_references": 0.789,
+   "citing_article_in_the_inventory": 0.924,
+   "only_openalex": 0.409,
+   "known_to_the_source_too": {
+    "only_openalex": 0.333,
+    "others": 0.827
+   }
+  },
+  "hu": {
+   "journals": 153,
+   "items": 700,
+   "items_known": 680,
+   "known": 232,
+   "relations": 222,
+   "found": 161,
+   "found_in_opencitations": 133,
+   "with_references": 178,
+   "with_references_found": 157,
+   "openalex_only": 66,
+   "openalex_only_confirmed": 19,
+   "others": 153,
+   "others_confirmed": 82,
+   "recall": 0.725,
+   "recall_range_95": [
+    0.648,
+    0.795
+   ],
+   "recall_with_references": 0.882,
+   "recall_opencitations_alone": 0.599,
+   "citing_article_has_references": 0.802,
+   "citing_article_in_the_inventory": 0.957,
+   "only_openalex": 0.301,
+   "known_to_the_source_too": {
+    "only_openalex": 0.288,
+    "others": 0.536
+   }
+  },
+  "id": {
+   "journals": 634,
+   "items": 700,
+   "items_known": 667,
+   "known": 1222,
+   "relations": 1138,
+   "found": 480,
+   "found_in_opencitations": 236,
+   "with_references": 495,
+   "with_references_found": 421,
+   "openalex_only": 427,
+   "openalex_only_confirmed": 206,
+   "others": 249,
+   "others_confirmed": 143,
+   "recall": 0.422,
+   "recall_range_95": [
+    0.383,
+    0.459
+   ],
+   "recall_with_references": 0.851,
+   "recall_opencitations_alone": 0.207,
+   "citing_article_has_references": 0.435,
+   "citing_article_in_the_inventory": 0.931,
+   "only_openalex": 0.632,
+   "known_to_the_source_too": {
+    "only_openalex": 0.482,
+    "others": 0.574
+   }
+  },
+  "it": {
+   "journals": 146,
+   "items": 700,
+   "items_known": 662,
+   "known": 175,
+   "relations": 166,
+   "found": 132,
+   "found_in_opencitations": 100,
+   "with_references": 151,
+   "with_references_found": 130,
+   "openalex_only": 38,
+   "openalex_only_confirmed": 20,
+   "others": 101,
+   "others_confirmed": 63,
+   "recall": 0.795,
+   "recall_range_95": [
+    0.71,
+    0.876
+   ],
+   "recall_with_references": 0.861,
+   "recall_opencitations_alone": 0.602,
+   "citing_article_has_references": 0.91,
+   "citing_article_in_the_inventory": 0.949,
+   "only_openalex": 0.273,
+   "known_to_the_source_too": {
+    "only_openalex": 0.526,
+    "others": 0.624
+   }
+  },
+  "nl": {
+   "journals": 117,
+   "items": 585,
+   "items_known": 555,
+   "known": 88,
+   "relations": 80,
+   "found": 59,
+   "found_in_opencitations": 55,
+   "with_references": 75,
+   "with_references_found": 59,
+   "openalex_only": 10,
+   "openalex_only_confirmed": 2,
+   "others": 51,
+   "others_confirmed": 36,
+   "recall": 0.738,
+   "recall_range_95": [
+    0.563,
+    0.859
+   ],
+   "recall_with_references": 0.787,
+   "recall_opencitations_alone": 0.688,
+   "citing_article_has_references": 0.938,
+   "citing_article_in_the_inventory": 0.909,
+   "only_openalex": 0.164,
+   "known_to_the_source_too": {
+    "only_openalex": 0.2,
+    "others": 0.706
+   }
+  },
+  "pl": {
+   "journals": 281,
+   "items": 700,
+   "items_known": 676,
+   "known": 210,
+   "relations": 205,
+   "found": 166,
+   "found_in_opencitations": 140,
+   "with_references": 176,
+   "with_references_found": 159,
+   "openalex_only": 30,
+   "openalex_only_confirmed": 14,
+   "others": 112,
+   "others_confirmed": 83,
+   "recall": 0.81,
+   "recall_range_95": [
+    0.745,
+    0.866
+   ],
+   "recall_with_references": 0.903,
+   "recall_opencitations_alone": 0.683,
+   "citing_article_has_references": 0.859,
+   "citing_article_in_the_inventory": 0.976,
+   "only_openalex": 0.211,
+   "known_to_the_source_too": {
+    "only_openalex": 0.467,
+    "others": 0.741
+   }
+  },
+  "pt": {
+   "journals": 578,
+   "items": 700,
+   "items_known": 675,
+   "known": 332,
+   "relations": 312,
+   "found": 219,
+   "found_in_opencitations": 189,
+   "with_references": 280,
+   "with_references_found": 217,
+   "openalex_only": 58,
+   "openalex_only_confirmed": 9,
+   "others": 253,
+   "others_confirmed": 119,
+   "recall": 0.702,
+   "recall_range_95": [
+    0.545,
+    0.826
+   ],
+   "recall_with_references": 0.775,
+   "recall_opencitations_alone": 0.606,
+   "citing_article_has_references": 0.897,
+   "citing_article_in_the_inventory": 0.94,
+   "only_openalex": 0.186,
+   "known_to_the_source_too": {
+    "only_openalex": 0.155,
+    "others": 0.47
+   }
+  },
+  "ru": {
+   "journals": 382,
+   "items": 700,
+   "items_known": 667,
+   "known": 161,
+   "relations": 150,
+   "found": 112,
+   "found_in_opencitations": 91,
+   "with_references": 139,
+   "with_references_found": 111,
+   "openalex_only": 48,
+   "openalex_only_confirmed": 7,
+   "others": 102,
+   "others_confirmed": 47,
+   "recall": 0.747,
+   "recall_range_95": [
+    0.578,
+    0.881
+   ],
+   "recall_with_references": 0.799,
+   "recall_opencitations_alone": 0.607,
+   "citing_article_has_references": 0.927,
+   "citing_article_in_the_inventory": 0.932,
+   "only_openalex": 0.32,
+   "known_to_the_source_too": {
+    "only_openalex": 0.146,
+    "others": 0.461
+   }
+  },
+  "tr": {
+   "journals": 439,
+   "items": 700,
+   "items_known": 682,
+   "known": 615,
+   "relations": 600,
+   "found": 558,
+   "found_in_opencitations": 541,
+   "with_references": 577,
+   "with_references_found": 554,
+   "openalex_only": 32,
+   "openalex_only_confirmed": 6,
+   "others": 398,
+   "others_confirmed": 250,
+   "recall": 0.93,
+   "recall_range_95": [
+    0.909,
+    0.949
+   ],
+   "recall_with_references": 0.96,
+   "recall_opencitations_alone": 0.902,
+   "citing_article_has_references": 0.962,
+   "citing_article_in_the_inventory": 0.976,
+   "only_openalex": 0.074,
+   "known_to_the_source_too": {
+    "only_openalex": 0.188,
+    "others": 0.628
+   }
+  },
+  "uk": {
+   "journals": 292,
+   "items": 700,
+   "items_known": 677,
+   "known": 213,
+   "relations": 205,
+   "found": 155,
+   "found_in_opencitations": 130,
+   "with_references": 178,
+   "with_references_found": 153,
+   "openalex_only": 65,
+   "openalex_only_confirmed": 5,
+   "others": 121,
+   "others_confirmed": 77,
+   "recall": 0.756,
+   "recall_range_95": [
+    0.684,
+    0.825
+   ],
+   "recall_with_references": 0.86,
+   "recall_opencitations_alone": 0.634,
+   "citing_article_has_references": 0.868,
+   "citing_article_in_the_inventory": 0.962,
+   "only_openalex": 0.349,
+   "known_to_the_source_too": {
+    "only_openalex": 0.077,
+    "others": 0.636
+   }
+  },
+  "zh": {
+   "journals": 118,
+   "items": 590,
+   "items_known": 567,
+   "known": 360,
+   "relations": 358,
+   "found": 320,
+   "found_in_opencitations": 294,
+   "with_references": 357,
+   "with_references_found": 320,
+   "openalex_only": 23,
+   "openalex_only_confirmed": 20,
+   "others": 291,
+   "others_confirmed": 196,
+   "recall": 0.894,
+   "recall_range_95": [
+    0.681,
+    1
+   ],
+   "recall_with_references": 0.896,
+   "recall_opencitations_alone": 0.821,
+   "citing_article_has_references": 0.997,
+   "citing_article_in_the_inventory": 0.994,
+   "only_openalex": 0.073,
+   "known_to_the_source_too": {
+    "only_openalex": 0.87,
+    "others": 0.674
+   }
+  }
+ },
+ "english_by_publisher_journals": {
+  "1": {
+   "journals": 995,
+   "items": 1520,
+   "items_known": 1474,
+   "known": 2490,
+   "relations": 2238,
+   "found": 1807,
+   "found_in_opencitations": 1558,
+   "with_references": 1914,
+   "with_references_found": 1753,
+   "openalex_only": 379,
+   "openalex_only_confirmed": 169,
+   "others": 1056,
+   "others_confirmed": 868,
+   "recall": 0.807,
+   "recall_range_95": [
+    0.747,
+    0.857
+   ],
+   "recall_with_references": 0.916,
+   "recall_opencitations_alone": 0.696,
+   "citing_article_has_references": 0.855,
+   "citing_article_in_the_inventory": 0.899,
+   "only_openalex": 0.264,
+   "known_to_the_source_too": {
+    "only_openalex": 0.446,
+    "others": 0.822
+   }
+  },
+  "1,000 or more": {
+   "journals": 606,
+   "items": 843,
+   "items_known": 832,
+   "known": 5700,
+   "relations": 5242,
+   "found": 4840,
+   "found_in_opencitations": 4485,
+   "with_references": 4909,
+   "with_references_found": 4757,
+   "openalex_only": 372,
+   "openalex_only_confirmed": 217,
+   "others": 2753,
+   "others_confirmed": 2401,
+   "recall": 0.923,
+   "recall_range_95": [
+    0.909,
+    0.936
+   ],
+   "recall_with_references": 0.969,
+   "recall_opencitations_alone": 0.856,
+   "citing_article_has_references": 0.936,
+   "citing_article_in_the_inventory": 0.92,
+   "only_openalex": 0.119,
+   "known_to_the_source_too": {
+    "only_openalex": 0.583,
+    "others": 0.872
+   }
+  },
+  "10 to 99": {
+   "journals": 1802,
+   "items": 2483,
+   "items_known": 2398,
+   "known": 4327,
+   "relations": 3969,
+   "found": 3073,
+   "found_in_opencitations": 2503,
+   "with_references": 3224,
+   "with_references_found": 2978,
+   "openalex_only": 717,
+   "openalex_only_confirmed": 383,
+   "others": 1791,
+   "others_confirmed": 1416,
+   "recall": 0.774,
+   "recall_range_95": [
+    0.738,
+    0.802
+   ],
+   "recall_with_references": 0.924,
+   "recall_opencitations_alone": 0.631,
+   "citing_article_has_references": 0.812,
+   "citing_article_in_the_inventory": 0.917,
+   "only_openalex": 0.286,
+   "known_to_the_source_too": {
+    "only_openalex": 0.534,
+    "others": 0.791
+   }
+  },
+  "100 to 999": {
+   "journals": 916,
+   "items": 1167,
+   "items_known": 1125,
+   "known": 2681,
+   "relations": 2482,
+   "found": 2132,
+   "found_in_opencitations": 1840,
+   "with_references": 2202,
+   "with_references_found": 2094,
+   "openalex_only": 356,
+   "openalex_only_confirmed": 206,
+   "others": 1308,
+   "others_confirmed": 1014,
+   "recall": 0.859,
+   "recall_range_95": [
+    0.836,
+    0.88
+   ],
+   "recall_with_references": 0.951,
+   "recall_opencitations_alone": 0.741,
+   "citing_article_has_references": 0.887,
+   "citing_article_in_the_inventory": 0.926,
+   "only_openalex": 0.214,
+   "known_to_the_source_too": {
+    "only_openalex": 0.579,
+    "others": 0.775
+   }
+  },
+  "2 to 9": {
+   "journals": 1116,
+   "items": 1581,
+   "items_known": 1522,
+   "known": 2470,
+   "relations": 2196,
+   "found": 1797,
+   "found_in_opencitations": 1522,
+   "with_references": 1884,
+   "with_references_found": 1759,
+   "openalex_only": 386,
+   "openalex_only_confirmed": 196,
+   "others": 1150,
+   "others_confirmed": 893,
+   "recall": 0.818,
+   "recall_range_95": [
+    0.792,
+    0.841
+   ],
+   "recall_with_references": 0.934,
+   "recall_opencitations_alone": 0.693,
+   "citing_article_has_references": 0.858,
+   "citing_article_in_the_inventory": 0.889,
+   "only_openalex": 0.251,
+   "known_to_the_source_too": {
+    "only_openalex": 0.508,
+    "others": 0.777
+   }
+  }
+ },
+ "by_domain": {
+  "P1": {
+   "journals": 847,
+   "items": 1342,
+   "items_known": 1276,
+   "known": 3512,
+   "relations": 3057,
+   "found": 2681,
+   "found_in_opencitations": 2394,
+   "with_references": 2795,
+   "with_references_found": 2647,
+   "openalex_only": 319,
+   "openalex_only_confirmed": 174,
+   "others": 1766,
+   "others_confirmed": 1397,
+   "recall": 0.877,
+   "recall_range_95": [
+    0.849,
+    0.901
+   ],
+   "recall_with_references": 0.947,
+   "recall_opencitations_alone": 0.783,
+   "citing_article_has_references": 0.914,
+   "citing_article_in_the_inventory": 0.87,
+   "only_openalex": 0.153,
+   "known_to_the_source_too": {
+    "only_openalex": 0.545,
+    "others": 0.791
+   }
+  },
+  "P2": {
+   "journals": 502,
+   "items": 781,
+   "items_known": 753,
+   "known": 1338,
+   "relations": 1185,
+   "found": 1044,
+   "found_in_opencitations": 892,
+   "with_references": 1074,
+   "with_references_found": 1022,
+   "openalex_only": 153,
+   "openalex_only_confirmed": 96,
+   "others": 679,
+   "others_confirmed": 476,
+   "recall": 0.881,
+   "recall_range_95": [
+    0.841,
+    0.91
+   ],
+   "recall_with_references": 0.952,
+   "recall_opencitations_alone": 0.753,
+   "citing_article_has_references": 0.906,
+   "citing_article_in_the_inventory": 0.886,
+   "only_openalex": 0.184,
+   "known_to_the_source_too": {
+    "only_openalex": 0.627,
+    "others": 0.701
+   }
+  },
+  "P3": {
+   "journals": 2070,
+   "items": 3294,
+   "items_known": 3179,
+   "known": 5209,
+   "relations": 4980,
+   "found": 4419,
+   "found_in_opencitations": 3923,
+   "with_references": 4620,
+   "with_references_found": 4370,
+   "openalex_only": 619,
+   "openalex_only_confirmed": 326,
+   "others": 2627,
+   "others_confirmed": 2170,
+   "recall": 0.887,
+   "recall_range_95": [
+    0.863,
+    0.907
+   ],
+   "recall_with_references": 0.946,
+   "recall_opencitations_alone": 0.788,
+   "citing_article_has_references": 0.928,
+   "citing_article_in_the_inventory": 0.956,
+   "only_openalex": 0.191,
+   "known_to_the_source_too": {
+    "only_openalex": 0.527,
+    "others": 0.826
+   }
+  },
+  "P4": {
+   "journals": 411,
+   "items": 669,
+   "items_known": 649,
+   "known": 890,
+   "relations": 847,
+   "found": 721,
+   "found_in_opencitations": 596,
+   "with_references": 766,
+   "with_references_found": 712,
+   "openalex_only": 143,
+   "openalex_only_confirmed": 72,
+   "others": 424,
+   "others_confirmed": 341,
+   "recall": 0.851,
+   "recall_range_95": [
+    0.819,
+    0.881
+   ],
+   "recall_with_references": 0.93,
+   "recall_opencitations_alone": 0.704,
+   "citing_article_has_references": 0.904,
+   "citing_article_in_the_inventory": 0.952,
+   "only_openalex": 0.252,
+   "known_to_the_source_too": {
+    "only_openalex": 0.503,
+    "others": 0.804
+   }
+  },
+  "P5": {
+   "journals": 4516,
+   "items": 7601,
+   "items_known": 7319,
+   "known": 9643,
+   "relations": 8869,
+   "found": 6745,
+   "found_in_opencitations": 5670,
+   "with_references": 7120,
+   "with_references_found": 6513,
+   "openalex_only": 1670,
+   "openalex_only_confirmed": 773,
+   "others": 4206,
+   "others_confirmed": 3147,
+   "recall": 0.761,
+   "recall_range_95": [
+    0.735,
+    0.784
+   ],
+   "recall_with_references": 0.915,
+   "recall_opencitations_alone": 0.639,
+   "citing_article_has_references": 0.803,
+   "citing_article_in_the_inventory": 0.92,
+   "only_openalex": 0.284,
+   "known_to_the_source_too": {
+    "only_openalex": 0.463,
+    "others": 0.748
+   }
+  },
+  "P6": {
+   "journals": 2218,
+   "items": 4053,
+   "items_known": 3916,
+   "known": 1843,
+   "relations": 1700,
+   "found": 1193,
+   "found_in_opencitations": 1028,
+   "with_references": 1294,
+   "with_references_found": 1137,
+   "openalex_only": 286,
+   "openalex_only_confirmed": 97,
+   "others": 781,
+   "others_confirmed": 553,
+   "recall": 0.702,
+   "recall_range_95": [
+    0.664,
+    0.732
+   ],
+   "recall_with_references": 0.879,
+   "recall_opencitations_alone": 0.605,
+   "citing_article_has_references": 0.761,
+   "citing_article_in_the_inventory": 0.922,
+   "only_openalex": 0.268,
+   "known_to_the_source_too": {
+    "only_openalex": 0.339,
+    "others": 0.708
+   }
+  }
+ },
+ "by_own_articles_with_references": {
+  "all": {
+   "10% to 50%": {
+    "journals": 2059,
+    "items": 3737,
+    "items_known": 3572,
+    "known": 1737,
+    "relations": 1601,
+    "found": 1086,
+    "found_in_opencitations": 792,
+    "with_references": 1245,
+    "with_references_found": 1057,
+    "openalex_only": 440,
+    "openalex_only_confirmed": 182,
+    "others": 805,
+    "others_confirmed": 466,
+    "recall": 0.678,
+    "recall_range_95": [
+     0.629,
+     0.728
+    ],
+    "recall_with_references": 0.849,
+    "recall_opencitations_alone": 0.495,
+    "citing_article_has_references": 0.778,
+    "citing_article_in_the_inventory": 0.922,
+    "only_openalex": 0.353,
+    "known_to_the_source_too": {
+     "only_openalex": 0.414,
+     "others": 0.579
+    }
+   },
+   "50% to 90%": {
+    "journals": 4062,
+    "items": 6654,
+    "items_known": 6436,
+    "known": 6932,
+    "relations": 6402,
+    "found": 4622,
+    "found_in_opencitations": 3693,
+    "with_references": 4927,
+    "with_references_found": 4432,
+    "openalex_only": 1436,
+    "openalex_only_confirmed": 652,
+    "others": 2826,
+    "others_confirmed": 2070,
+    "recall": 0.722,
+    "recall_range_95": [
+     0.699,
+     0.747
+    ],
+    "recall_with_references": 0.9,
+    "recall_opencitations_alone": 0.577,
+    "citing_article_has_references": 0.77,
+    "citing_article_in_the_inventory": 0.924,
+    "only_openalex": 0.337,
+    "known_to_the_source_too": {
+     "only_openalex": 0.454,
+     "others": 0.732
+    }
+   },
+   "90% or more": {
+    "journals": 2640,
+    "items": 3849,
+    "items_known": 3759,
+    "known": 12857,
+    "relations": 11815,
+    "found": 10583,
+    "found_in_opencitations": 9618,
+    "with_references": 10865,
+    "with_references_found": 10404,
+    "openalex_only": 1144,
+    "openalex_only_confirmed": 633,
+    "others": 6476,
+    "others_confirmed": 5316,
+    "recall": 0.896,
+    "recall_range_95": [
+     0.884,
+     0.905
+    ],
+    "recall_with_references": 0.958,
+    "recall_opencitations_alone": 0.814,
+    "citing_article_has_references": 0.92,
+    "citing_article_in_the_inventory": 0.919,
+    "only_openalex": 0.15,
+    "known_to_the_source_too": {
+     "only_openalex": 0.553,
+     "others": 0.821
+    }
+   },
+   "under 10%": {
+    "journals": 1803,
+    "items": 3500,
+    "items_known": 3325,
+    "known": 909,
+    "relations": 820,
+    "found": 512,
+    "found_in_opencitations": 400,
+    "with_references": 632,
+    "with_references_found": 508,
+    "openalex_only": 170,
+    "openalex_only_confirmed": 71,
+    "others": 376,
+    "others_confirmed": 232,
+    "recall": 0.624,
+    "recall_range_95": [
+     0.532,
+     0.704
+    ],
+    "recall_with_references": 0.804,
+    "recall_opencitations_alone": 0.488,
+    "citing_article_has_references": 0.771,
+    "citing_article_in_the_inventory": 0.902,
+    "only_openalex": 0.311,
+    "known_to_the_source_too": {
+     "only_openalex": 0.418,
+     "others": 0.617
+    }
+   }
+  },
+  "indonesian_and_english_in_south_east_asia": {
+   "10% to 50%": {
+    "journals": 333,
+    "items": 352,
+    "items_known": 332,
+    "known": 461,
+    "relations": 431,
+    "found": 218,
+    "found_in_opencitations": 99,
+    "with_references": 243,
+    "with_references_found": 203,
+    "openalex_only": 225,
+    "openalex_only_confirmed": 94,
+    "others": 105,
+    "others_confirmed": 63,
+    "recall": 0.506,
+    "recall_range_95": [
+     0.423,
+     0.578
+    ],
+    "recall_with_references": 0.835,
+    "recall_opencitations_alone": 0.23,
+    "citing_article_has_references": 0.564,
+    "citing_article_in_the_inventory": 0.935,
+    "only_openalex": 0.682,
+    "known_to_the_source_too": {
+     "only_openalex": 0.418,
+     "others": 0.6
+    }
+   },
+   "50% to 90%": {
+    "journals": 707,
+    "items": 769,
+    "items_known": 737,
+    "known": 1719,
+    "relations": 1608,
+    "found": 756,
+    "found_in_opencitations": 431,
+    "with_references": 780,
+    "with_references_found": 670,
+    "openalex_only": 549,
+    "openalex_only_confirmed": 272,
+    "others": 389,
+    "others_confirmed": 249,
+    "recall": 0.47,
+    "recall_range_95": [
+     0.418,
+     0.521
+    ],
+    "recall_with_references": 0.859,
+    "recall_opencitations_alone": 0.268,
+    "citing_article_has_references": 0.485,
+    "citing_article_in_the_inventory": 0.935,
+    "only_openalex": 0.585,
+    "known_to_the_source_too": {
+     "only_openalex": 0.495,
+     "others": 0.64
+    }
+   },
+   "90% or more": {
+    "journals": 137,
+    "items": 144,
+    "items_known": 141,
+    "known": 311,
+    "relations": 289,
+    "found": 166,
+    "found_in_opencitations": 117,
+    "with_references": 167,
+    "with_references_found": 152,
+    "openalex_only": 84,
+    "openalex_only_confirmed": 39,
+    "others": 108,
+    "others_confirmed": 58,
+    "recall": 0.574,
+    "recall_range_95": [
+     0.463,
+     0.696
+    ],
+    "recall_with_references": 0.91,
+    "recall_opencitations_alone": 0.405,
+    "citing_article_has_references": 0.578,
+    "citing_article_in_the_inventory": 0.929,
+    "only_openalex": 0.438,
+    "known_to_the_source_too": {
+     "only_openalex": 0.464,
+     "others": 0.537
+    }
+   },
+   "under 10%": {
+    "journals": 125,
+    "items": 135,
+    "items_known": 127,
+    "known": 168,
+    "relations": 162,
+    "found": 56,
+    "found_in_opencitations": 24,
+    "with_references": 63,
+    "with_references_found": 52,
+    "openalex_only": 66,
+    "openalex_only_confirmed": 30,
+    "others": 21,
+    "others_confirmed": 13,
+    "recall": 0.346,
+    "recall_range_95": [
+     0.252,
+     0.427
+    ],
+    "recall_with_references": 0.825,
+    "recall_opencitations_alone": 0.148,
+    "citing_article_has_references": 0.389,
+    "citing_article_in_the_inventory": 0.964,
+    "only_openalex": 0.759,
+    "known_to_the_source_too": {
+     "only_openalex": 0.455,
+     "others": 0.619
+    }
+   }
+  },
+  "the_others": {
+   "10% to 50%": {
+    "journals": 1726,
+    "items": 3385,
+    "items_known": 3240,
+    "known": 1276,
+    "relations": 1170,
+    "found": 868,
+    "found_in_opencitations": 693,
+    "with_references": 1002,
+    "with_references_found": 854,
+    "openalex_only": 215,
+    "openalex_only_confirmed": 88,
+    "others": 700,
+    "others_confirmed": 403,
+    "recall": 0.742,
+    "recall_range_95": [
+     0.681,
+     0.799
+    ],
+    "recall_with_references": 0.852,
+    "recall_opencitations_alone": 0.592,
+    "citing_article_has_references": 0.856,
+    "citing_article_in_the_inventory": 0.917,
+    "only_openalex": 0.235,
+    "known_to_the_source_too": {
+     "only_openalex": 0.409,
+     "others": 0.576
+    }
+   },
+   "50% to 90%": {
+    "journals": 3355,
+    "items": 5885,
+    "items_known": 5699,
+    "known": 5213,
+    "relations": 4794,
+    "found": 3866,
+    "found_in_opencitations": 3262,
+    "with_references": 4147,
+    "with_references_found": 3762,
+    "openalex_only": 887,
+    "openalex_only_confirmed": 380,
+    "others": 2437,
+    "others_confirmed": 1821,
+    "recall": 0.806,
+    "recall_range_95": [
+     0.785,
+     0.826
+    ],
+    "recall_with_references": 0.907,
+    "recall_opencitations_alone": 0.68,
+    "citing_article_has_references": 0.865,
+    "citing_article_in_the_inventory": 0.92,
+    "only_openalex": 0.267,
+    "known_to_the_source_too": {
+     "only_openalex": 0.428,
+     "others": 0.747
+    }
+   },
+   "90% or more": {
+    "journals": 2503,
+    "items": 3705,
+    "items_known": 3618,
+    "known": 12546,
+    "relations": 11526,
+    "found": 10417,
+    "found_in_opencitations": 9501,
+    "with_references": 10698,
+    "with_references_found": 10252,
+    "openalex_only": 1060,
+    "openalex_only_confirmed": 594,
+    "others": 6368,
+    "others_confirmed": 5258,
+    "recall": 0.904,
+    "recall_range_95": [
+     0.893,
+     0.914
+    ],
+    "recall_with_references": 0.958,
+    "recall_opencitations_alone": 0.824,
+    "citing_article_has_references": 0.928,
+    "citing_article_in_the_inventory": 0.919,
+    "only_openalex": 0.143,
+    "known_to_the_source_too": {
+     "only_openalex": 0.56,
+     "others": 0.826
+    }
+   },
+   "under 10%": {
+    "journals": 1678,
+    "items": 3365,
+    "items_known": 3198,
+    "known": 741,
+    "relations": 658,
+    "found": 456,
+    "found_in_opencitations": 376,
+    "with_references": 569,
+    "with_references_found": 456,
+    "openalex_only": 104,
+    "openalex_only_confirmed": 41,
+    "others": 355,
+    "others_confirmed": 219,
+    "recall": 0.693,
+    "recall_range_95": [
+     0.597,
+     0.776
+    ],
+    "recall_with_references": 0.801,
+    "recall_opencitations_alone": 0.571,
+    "citing_article_has_references": 0.865,
+    "citing_article_in_the_inventory": 0.888,
+    "only_openalex": 0.227,
+    "known_to_the_source_too": {
+     "only_openalex": 0.394,
+     "others": 0.617
+    }
+   }
+  }
+ }
+}
