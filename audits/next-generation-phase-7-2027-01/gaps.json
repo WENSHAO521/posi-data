@@ -1,0 +1,2696 @@
+{
+ "raw": {
+  "region": {
+   "between_groups": 0.132,
+   "groups": {
+    "Northern, Southern and Western Europe": {
+     "journals": 13584,
+     "mean": 61.8,
+     "range_95": [
+      54.9,
+      66.4
+     ],
+     "Q1": 0.428,
+     "Q4": 0.162,
+     "zone_1": 0.12,
+     "without_citations": 0.019,
+     "quartile_held_in_90_percent": 0.657
+    },
+    "South-East Asia": {
+     "journals": 11589,
+     "mean": 51.2,
+     "range_95": [
+      50.3,
+      52
+     ],
+     "Q1": 0.217,
+     "Q4": 0.193,
+     "zone_1": 0.023,
+     "without_citations": 0.027,
+     "quartile_held_in_90_percent": 0.392
+    },
+    "North America": {
+     "journals": 7449,
+     "mean": 60.4,
+     "range_95": [
+      55,
+      64.9
+     ],
+     "Q1": 0.395,
+     "Q4": 0.154,
+     "zone_1": 0.097,
+     "without_citations": 0.014,
+     "quartile_held_in_90_percent": 0.614
+    },
+    "Eastern Europe": {
+     "journals": 5719,
+     "mean": 40.1,
+     "range_95": [
+      38.5,
+      41.5
+     ],
+     "Q1": 0.087,
+     "Q4": 0.306,
+     "zone_1": 0.006,
+     "without_citations": 0.024,
+     "quartile_held_in_90_percent": 0.547
+    },
+    "unknown": {
+     "journals": 4510,
+     "mean": 33.8,
+     "range_95": [
+      31,
+      36.6
+     ],
+     "Q1": 0.116,
+     "Q4": 0.488,
+     "zone_1": 0.027,
+     "without_citations": 0.125,
+     "quartile_held_in_90_percent": 0.551
+    },
+    "Latin America and Caribbean": {
+     "journals": 4387,
+     "mean": 36.2,
+     "range_95": [
+      35.2,
+      37.3
+     ],
+     "Q1": 0.073,
+     "Q4": 0.378,
+     "zone_1": 0.004,
+     "without_citations": 0.041,
+     "quartile_held_in_90_percent": 0.491
+    },
+    "South Asia": {
+     "journals": 3014,
+     "mean": 39.4,
+     "range_95": [
+      36.9,
+      42.3
+     ],
+     "Q1": 0.089,
+     "Q4": 0.324,
+     "zone_1": 0.007,
+     "without_citations": 0.048,
+     "quartile_held_in_90_percent": 0.521
+    },
+    "East Asia": {
+     "journals": 2235,
+     "mean": 42.8,
+     "range_95": [
+      37.3,
+      48.3
+     ],
+     "Q1": 0.218,
+     "Q4": 0.395,
+     "zone_1": 0.059,
+     "without_citations": 0.048,
+     "quartile_held_in_90_percent": 0.682
+    },
+    "West Asia": {
+     "journals": 1891,
+     "mean": 52.2,
+     "range_95": [
+      50.3,
+      54.4
+     ],
+     "Q1": 0.195,
+     "Q4": 0.169,
+     "zone_1": 0.013,
+     "without_citations": 0.027,
+     "quartile_held_in_90_percent": 0.502
+    },
+    "Africa": {
+     "journals": 1387,
+     "mean": 36.3,
+     "range_95": [
+      29,
+      45.6
+     ],
+     "Q1": 0.112,
+     "Q4": 0.425,
+     "zone_1": 0.011,
+     "without_citations": 0.075,
+     "quartile_held_in_90_percent": 0.571
+    },
+    "Oceania": {
+     "journals": 483,
+     "mean": 63.2,
+     "range_95": [
+      54.8,
+      69.6
+     ],
+     "Q1": 0.433,
+     "Q4": 0.11,
+     "zone_1": 0.07,
+     "without_citations": 0.012,
+     "quartile_held_in_90_percent": 0.615
+    },
+    "Central Asia": {
+     "journals": 184,
+     "mean": 28.1,
+     "range_95": [
+      25.2,
+      31.6
+     ],
+     "Q1": 0.027,
+     "Q4": 0.5,
+     "zone_1": 0,
+     "without_citations": 0.087,
+     "quartile_held_in_90_percent": 0.625
+    }
+   }
+  },
+  "country": {
+   "between_groups": 0.202,
+   "groups": {
+    "ID": {
+     "journals": 10722,
+     "mean": 51.3,
+     "range_95": [
+      50.4,
+      52.1
+     ],
+     "Q1": 0.217,
+     "Q4": 0.19,
+     "zone_1": 0.021,
+     "without_citations": 0.027,
+     "quartile_held_in_90_percent": 0.381
+    },
+    "US": {
+     "journals": 6837,
+     "mean": 61.3,
+     "range_95": [
+      55.5,
+      65.8
+     ],
+     "Q1": 0.411,
+     "Q4": 0.149,
+     "zone_1": 0.104,
+     "without_citations": 0.014,
+     "quartile_held_in_90_percent": 0.628
+    },
+    "GB": {
+     "journals": 4952,
+     "mean": 74.5,
+     "range_95": [
+      66.6,
+      78.9
+     ],
+     "Q1": 0.62,
+     "Q4": 0.065,
+     "zone_1": 0.201,
+     "without_citations": 0.003,
+     "quartile_held_in_90_percent": 0.749
+    },
+    "other": {
+     "journals": 4756,
+     "mean": 41,
+     "range_95": [
+      39.2,
+      43.1
+     ],
+     "Q1": 0.145,
+     "Q4": 0.346,
+     "zone_1": 0.021,
+     "without_citations": 0.059,
+     "quartile_held_in_90_percent": 0.511
+    },
+    "unknown": {
+     "journals": 4510,
+     "mean": 33.8,
+     "range_95": [
+      31,
+      36.6
+     ],
+     "Q1": 0.116,
+     "Q4": 0.488,
+     "zone_1": 0.027,
+     "without_citations": 0.125,
+     "quartile_held_in_90_percent": 0.551
+    },
+    "BR": {
+     "journals": 2237,
+     "mean": 32.2,
+     "range_95": [
+      30.6,
+      33.7
+     ],
+     "Q1": 0.055,
+     "Q4": 0.448,
+     "zone_1": 0.001,
+     "without_citations": 0.04,
+     "quartile_held_in_90_percent": 0.555
+    },
+    "RU": {
+     "journals": 1968,
+     "mean": 37.5,
+     "range_95": [
+      35.8,
+      39
+     ],
+     "Q1": 0.056,
+     "Q4": 0.342,
+     "zone_1": 0.003,
+     "without_citations": 0.013,
+     "quartile_held_in_90_percent": 0.636
+    },
+    "NL": {
+     "journals": 1707,
+     "mean": 71.3,
+     "range_95": [
+      54.3,
+      76
+     ],
+     "Q1": 0.563,
+     "Q4": 0.089,
+     "zone_1": 0.171,
+     "without_citations": 0.012,
+     "quartile_held_in_90_percent": 0.767
+    },
+    "IN": {
+     "journals": 1670,
+     "mean": 39.5,
+     "range_95": [
+      35.3,
+      43.6
+     ],
+     "Q1": 0.085,
+     "Q4": 0.325,
+     "zone_1": 0.005,
+     "without_citations": 0.029,
+     "quartile_held_in_90_percent": 0.546
+    },
+    "DE": {
+     "journals": 1565,
+     "mean": 53.1,
+     "range_95": [
+      42,
+      60
+     ],
+     "Q1": 0.321,
+     "Q4": 0.259,
+     "zone_1": 0.068,
+     "without_citations": 0.025,
+     "quartile_held_in_90_percent": 0.686
+    },
+    "TR": {
+     "journals": 1307,
+     "mean": 58.5,
+     "range_95": [
+      56.6,
+      60.3
+     ],
+     "Q1": 0.222,
+     "Q4": 0.06,
+     "zone_1": 0.01,
+     "without_citations": 0.007,
+     "quartile_held_in_90_percent": 0.461
+    },
+    "UA": {
+     "journals": 1290,
+     "mean": 39.5,
+     "range_95": [
+      37.5,
+      42
+     ],
+     "Q1": 0.087,
+     "Q4": 0.291,
+     "zone_1": 0.003,
+     "without_citations": 0.019,
+     "quartile_held_in_90_percent": 0.531
+    },
+    "ES": {
+     "journals": 1197,
+     "mean": 52.3,
+     "range_95": [
+      49.8,
+      54.3
+     ],
+     "Q1": 0.207,
+     "Q4": 0.165,
+     "zone_1": 0.027,
+     "without_citations": 0.026,
+     "quartile_held_in_90_percent": 0.46
+    },
+    "PL": {
+     "journals": 1106,
+     "mean": 46.1,
+     "range_95": [
+      43.1,
+      48.9
+     ],
+     "Q1": 0.118,
+     "Q4": 0.203,
+     "zone_1": 0.013,
+     "without_citations": 0.021,
+     "quartile_held_in_90_percent": 0.452
+    },
+    "FR": {
+     "journals": 961,
+     "mean": 36.8,
+     "range_95": [
+      31.9,
+      41.4
+     ],
+     "Q1": 0.107,
+     "Q4": 0.398,
+     "zone_1": 0.015,
+     "without_citations": 0.052,
+     "quartile_held_in_90_percent": 0.54
+    },
+    "KR": {
+     "journals": 960,
+     "mean": 36.3,
+     "range_95": [
+      33.4,
+      38.9
+     ],
+     "Q1": 0.167,
+     "Q4": 0.504,
+     "zone_1": 0.023,
+     "without_citations": 0.065,
+     "quartile_held_in_90_percent": 0.684
+    },
+    "CH": {
+     "journals": 776,
+     "mean": 74.1,
+     "range_95": [
+      58.3,
+      79.1
+     ],
+     "Q1": 0.634,
+     "Q4": 0.068,
+     "zone_1": 0.123,
+     "without_citations": 0.005,
+     "quartile_held_in_90_percent": 0.756
+    },
+    "CA": {
+     "journals": 612,
+     "mean": 50.5,
+     "range_95": [
+      46.2,
+      55.1
+     ],
+     "Q1": 0.212,
+     "Q4": 0.209,
+     "zone_1": 0.022,
+     "without_citations": 0.018,
+     "quartile_held_in_90_percent": 0.456
+    },
+    "EG": {
+     "journals": 598,
+     "mean": 25.3,
+     "range_95": [
+      21.9,
+      46.6
+     ],
+     "Q1": 0.048,
+     "Q4": 0.599,
+     "zone_1": 0.008,
+     "without_citations": 0.099,
+     "quartile_held_in_90_percent": 0.736
+    },
+    "JP": {
+     "journals": 584,
+     "mean": 37.4,
+     "range_95": [
+      31.9,
+      43.3
+     ],
+     "Q1": 0.134,
+     "Q4": 0.418,
+     "zone_1": 0.02,
+     "without_citations": 0.036,
+     "quartile_held_in_90_percent": 0.663
+    },
+    "IT": {
+     "journals": 479,
+     "mean": 44.8,
+     "range_95": [
+      38.9,
+      50.8
+     ],
+     "Q1": 0.186,
+     "Q4": 0.319,
+     "zone_1": 0.023,
+     "without_citations": 0.033,
+     "quartile_held_in_90_percent": 0.524
+    },
+    "RO": {
+     "journals": 474,
+     "mean": 40,
+     "range_95": [
+      36.7,
+      43.3
+     ],
+     "Q1": 0.105,
+     "Q4": 0.329,
+     "zone_1": 0.008,
+     "without_citations": 0.057,
+     "quartile_held_in_90_percent": 0.458
+    },
+    "CO": {
+     "journals": 463,
+     "mean": 46.9,
+     "range_95": [
+      43.9,
+      49.3
+     ],
+     "Q1": 0.119,
+     "Q4": 0.214,
+     "zone_1": 0.01,
+     "without_citations": 0.022,
+     "quartile_held_in_90_percent": 0.46
+    },
+    "PK": {
+     "journals": 459,
+     "mean": 41.5,
+     "range_95": [
+      39,
+      44
+     ],
+     "Q1": 0.107,
+     "Q4": 0.285,
+     "zone_1": 0.019,
+     "without_citations": 0.092,
+     "quartile_held_in_90_percent": 0.438
+    },
+    "IR": {
+     "journals": 451,
+     "mean": 37.4,
+     "range_95": [
+      34.1,
+      41.5
+     ],
+     "Q1": 0.078,
+     "Q4": 0.357,
+     "zone_1": 0,
+     "without_citations": 0.064,
+     "quartile_held_in_90_percent": 0.641
+    },
+    "CN": {
+     "journals": 408,
+     "mean": 64.5,
+     "range_95": [
+      51.3,
+      74.1
+     ],
+     "Q1": 0.473,
+     "Q4": 0.152,
+     "zone_1": 0.244,
+     "without_citations": 0.007,
+     "quartile_held_in_90_percent": 0.73
+    },
+    "MX": {
+     "journals": 406,
+     "mean": 36.9,
+     "range_95": [
+      33.7,
+      40.2
+     ],
+     "Q1": 0.059,
+     "Q4": 0.325,
+     "zone_1": 0,
+     "without_citations": 0.044,
+     "quartile_held_in_90_percent": 0.419
+    },
+    "MY": {
+     "journals": 318,
+     "mean": 51.4,
+     "range_95": [
+      48.1,
+      54.8
+     ],
+     "Q1": 0.214,
+     "Q4": 0.176,
+     "zone_1": 0.011,
+     "without_citations": 0.041,
+     "quartile_held_in_90_percent": 0.453
+    },
+    "SG": {
+     "journals": 312,
+     "mean": 56.9,
+     "range_95": [
+      46.8,
+      64.9
+     ],
+     "Q1": 0.317,
+     "Q4": 0.141,
+     "zone_1": 0.084,
+     "without_citations": 0.019,
+     "quartile_held_in_90_percent": 0.574
+    },
+    "AU": {
+     "journals": 307,
+     "mean": 64,
+     "range_95": [
+      55,
+      69.4
+     ],
+     "Q1": 0.436,
+     "Q4": 0.111,
+     "zone_1": 0.06,
+     "without_citations": 0.016,
+     "quartile_held_in_90_percent": 0.629
+    },
+    "AR": {
+     "journals": 293,
+     "mean": 36.2,
+     "range_95": [
+      33.4,
+      39.5
+     ],
+     "Q1": 0.058,
+     "Q4": 0.365,
+     "zone_1": 0,
+     "without_citations": 0.048,
+     "quartile_held_in_90_percent": 0.399
+    },
+    "RS": {
+     "journals": 286,
+     "mean": 48.8,
+     "range_95": [
+      44.1,
+      55.6
+     ],
+     "Q1": 0.168,
+     "Q4": 0.206,
+     "zone_1": 0.023,
+     "without_citations": 0.017,
+     "quartile_held_in_90_percent": 0.503
+    },
+    "HU": {
+     "journals": 260,
+     "mean": 40.7,
+     "range_95": [
+      34.9,
+      46.2
+     ],
+     "Q1": 0.127,
+     "Q4": 0.335,
+     "zone_1": 0.018,
+     "without_citations": 0.042,
+     "quartile_held_in_90_percent": 0.488
+    },
+    "ZA": {
+     "journals": 257,
+     "mean": 60.2,
+     "range_95": [
+      52.2,
+      67.4
+     ],
+     "Q1": 0.307,
+     "Q4": 0.105,
+     "zone_1": 0.023,
+     "without_citations": 0.008,
+     "quartile_held_in_90_percent": 0.502
+    },
+    "PE": {
+     "journals": 253,
+     "mean": 37.3,
+     "range_95": [
+      32.5,
+      41
+     ],
+     "Q1": 0.079,
+     "Q4": 0.348,
+     "zone_1": 0.005,
+     "without_citations": 0.047,
+     "quartile_held_in_90_percent": 0.372
+    },
+    "CZ": {
+     "journals": 241,
+     "mean": 44.7,
+     "range_95": [
+      41,
+      48.7
+     ],
+     "Q1": 0.141,
+     "Q4": 0.274,
+     "zone_1": 0.01,
+     "without_citations": 0.025,
+     "quartile_held_in_90_percent": 0.461
+    },
+    "CL": {
+     "journals": 238,
+     "mean": 46.3,
+     "range_95": [
+      42.5,
+      49.5
+     ],
+     "Q1": 0.122,
+     "Q4": 0.197,
+     "zone_1": 0.005,
+     "without_citations": 0.025,
+     "quartile_held_in_90_percent": 0.391
+    },
+    "HR": {
+     "journals": 212,
+     "mean": 41.6,
+     "range_95": [
+      36.7,
+      45.8
+     ],
+     "Q1": 0.123,
+     "Q4": 0.297,
+     "zone_1": 0.016,
+     "without_citations": 0.024,
+     "quartile_held_in_90_percent": 0.42
+    }
+   }
+  },
+  "language": {
+   "between_groups": 0.144,
+   "groups": {
+    "en": {
+     "journals": 40220,
+     "mean": 55.4,
+     "range_95": [
+      51.5,
+      59.1
+     ],
+     "Q1": 0.315,
+     "Q4": 0.191,
+     "zone_1": 0.073,
+     "without_citations": 0.02,
+     "quartile_held_in_90_percent": 0.575
+    },
+    "id": {
+     "journals": 4558,
+     "mean": 47.7,
+     "range_95": [
+      46.4,
+      48.8
+     ],
+     "Q1": 0.161,
+     "Q4": 0.221,
+     "zone_1": 0.012,
+     "without_citations": 0.016,
+     "quartile_held_in_90_percent": 0.346
+    },
+    "es": {
+     "journals": 2983,
+     "mean": 42.5,
+     "range_95": [
+      41,
+      43.7
+     ],
+     "Q1": 0.106,
+     "Q4": 0.277,
+     "zone_1": 0.007,
+     "without_citations": 0.04,
+     "quartile_held_in_90_percent": 0.419
+    },
+    "pt": {
+     "journals": 2074,
+     "mean": 28.1,
+     "range_95": [
+      26.5,
+      29.5
+     ],
+     "Q1": 0.027,
+     "Q4": 0.514,
+     "zone_1": 0.001,
+     "without_citations": 0.051,
+     "quartile_held_in_90_percent": 0.54
+    },
+    "other": {
+     "journals": 1172,
+     "mean": 22.8,
+     "range_95": [
+      19.9,
+      24.8
+     ],
+     "Q1": 0.032,
+     "Q4": 0.637,
+     "zone_1": 0.005,
+     "without_citations": 0.17,
+     "quartile_held_in_90_percent": 0.631
+    },
+    "fr": {
+     "journals": 1065,
+     "mean": 30,
+     "range_95": [
+      27.9,
+      32.5
+     ],
+     "Q1": 0.034,
+     "Q4": 0.471,
+     "zone_1": 0.002,
+     "without_citations": 0.074,
+     "quartile_held_in_90_percent": 0.505
+    },
+    "tr": {
+     "journals": 845,
+     "mean": 61.3,
+     "range_95": [
+      59.2,
+      63
+     ],
+     "Q1": 0.236,
+     "Q4": 0.043,
+     "zone_1": 0.001,
+     "without_citations": 0.004,
+     "quartile_held_in_90_percent": 0.389
+    },
+    "de": {
+     "journals": 818,
+     "mean": 25.8,
+     "range_95": [
+      22.1,
+      29.4
+     ],
+     "Q1": 0.029,
+     "Q4": 0.584,
+     "zone_1": 0,
+     "without_citations": 0.066,
+     "quartile_held_in_90_percent": 0.654
+    },
+    "ru": {
+     "journals": 636,
+     "mean": 25.4,
+     "range_95": [
+      23.3,
+      27.4
+     ],
+     "Q1": 0.03,
+     "Q4": 0.599,
+     "zone_1": 0.004,
+     "without_citations": 0.03,
+     "quartile_held_in_90_percent": 0.653
+    },
+    "ar": {
+     "journals": 548,
+     "mean": 10.2,
+     "range_95": [
+      8.5,
+      16.4
+     ],
+     "Q1": 0.005,
+     "Q4": 0.918,
+     "zone_1": 0,
+     "without_citations": 0.237,
+     "quartile_held_in_90_percent": 0.869
+    },
+    "unknown": {
+     "journals": 437,
+     "mean": 3.9,
+     "range_95": [
+      3.2,
+      4.6
+     ],
+     "Q1": 0.002,
+     "Q4": 0.977,
+     "zone_1": 0,
+     "without_citations": 0.824,
+     "quartile_held_in_90_percent": 0.947
+    },
+    "uk": {
+     "journals": 384,
+     "mean": 34.7,
+     "range_95": [
+      31.7,
+      37.4
+     ],
+     "Q1": 0.031,
+     "Q4": 0.357,
+     "zone_1": 0,
+     "without_citations": 0.042,
+     "quartile_held_in_90_percent": 0.539
+    },
+    "pl": {
+     "journals": 362,
+     "mean": 36.3,
+     "range_95": [
+      33.4,
+      39
+     ],
+     "Q1": 0.014,
+     "Q4": 0.337,
+     "zone_1": 0,
+     "without_citations": 0.036,
+     "quartile_held_in_90_percent": 0.425
+    },
+    "it": {
+     "journals": 177,
+     "mean": 22,
+     "range_95": [
+      16.9,
+      25.5
+     ],
+     "Q1": 0.011,
+     "Q4": 0.633,
+     "zone_1": 0,
+     "without_citations": 0.124,
+     "quartile_held_in_90_percent": 0.582
+    },
+    "hu": {
+     "journals": 153,
+     "mean": 30.4,
+     "range_95": [
+      26,
+      35.2
+     ],
+     "Q1": 0.033,
+     "Q4": 0.51,
+     "zone_1": 0,
+     "without_citations": 0.065,
+     "quartile_held_in_90_percent": 0.503
+    }
+   }
+  },
+  "publisher_journals": {
+   "between_groups": 0.171,
+   "groups": {
+    "1": {
+     "journals": 7810,
+     "mean": 39.1,
+     "range_95": [
+      38.6,
+      39.7
+     ],
+     "Q1": 0.117,
+     "Q4": 0.373,
+     "zone_1": 0.011,
+     "without_citations": 0.056,
+     "quartile_held_in_90_percent": 0.539
+    },
+    "10 to 99": {
+     "journals": 20167,
+     "mean": 46.4,
+     "range_95": [
+      45.5,
+      47.3
+     ],
+     "Q1": 0.178,
+     "Q4": 0.256,
+     "zone_1": 0.023,
+     "without_citations": 0.033,
+     "quartile_held_in_90_percent": 0.457
+    },
+    "2 to 9": {
+     "journals": 11234,
+     "mean": 42.8,
+     "range_95": [
+      42.1,
+      43.4
+     ],
+     "Q1": 0.146,
+     "Q4": 0.311,
+     "zone_1": 0.02,
+     "without_citations": 0.048,
+     "quartile_held_in_90_percent": 0.486
+    },
+    "100 to 999": {
+     "journals": 9575,
+     "mean": 53.8,
+     "range_95": [
+      47.9,
+      59.3
+     ],
+     "Q1": 0.308,
+     "Q4": 0.218,
+     "zone_1": 0.076,
+     "without_citations": 0.029,
+     "quartile_held_in_90_percent": 0.609
+    },
+    "1,000 or more": {
+     "journals": 7403,
+     "mean": 78.2,
+     "range_95": [
+      76.4,
+      79.7
+     ],
+     "Q1": 0.678,
+     "Q4": 0.036,
+     "zone_1": 0.19,
+     "without_citations": 0.002,
+     "quartile_held_in_90_percent": 0.83
+    },
+    "unknown": {
+     "journals": 243,
+     "mean": 16.8,
+     "range_95": [
+      13.9,
+      20
+     ],
+     "Q1": 0.025,
+     "Q4": 0.753,
+     "zone_1": 0,
+     "without_citations": 0.243,
+     "quartile_held_in_90_percent": 0.802
+    }
+   }
+  },
+  "items": {
+   "between_groups": 0.091,
+   "groups": {
+    "50 to 199": {
+     "journals": 26736,
+     "mean": 50.6,
+     "range_95": [
+      47.4,
+      53.3
+     ],
+     "Q1": 0.234,
+     "Q4": 0.221,
+     "zone_1": 0.04,
+     "without_citations": 0.015,
+     "quartile_held_in_90_percent": 0.536
+    },
+    "20 to 49": {
+     "journals": 12733,
+     "mean": 41.2,
+     "range_95": [
+      40,
+      42.1
+     ],
+     "Q1": 0.146,
+     "Q4": 0.346,
+     "zone_1": 0.019,
+     "without_citations": 0.064,
+     "quartile_held_in_90_percent": 0.359
+    },
+    "200 to 999": {
+     "journals": 10966,
+     "mean": 60.4,
+     "range_95": [
+      54.7,
+      64.7
+     ],
+     "Q1": 0.393,
+     "Q4": 0.159,
+     "zone_1": 0.103,
+     "without_citations": 0.004,
+     "quartile_held_in_90_percent": 0.795
+    },
+    "10 to 19": {
+     "journals": 3970,
+     "mean": 33.8,
+     "range_95": [
+      32.7,
+      35.1
+     ],
+     "Q1": 0.114,
+     "Q4": 0.472,
+     "zone_1": null,
+     "without_citations": 0.186,
+     "quartile_held_in_90_percent": 0.4
+    },
+    "1,000 or more": {
+     "journals": 2027,
+     "mean": 73,
+     "range_95": [
+      65,
+      76.8
+     ],
+     "Q1": 0.608,
+     "Q4": 0.084,
+     "zone_1": 0.183,
+     "without_citations": 0,
+     "quartile_held_in_90_percent": 0.92
+    }
+   }
+  },
+  "age": {
+   "between_groups": 0.045,
+   "groups": {
+    "10 to 19": {
+     "journals": 13727,
+     "mean": 49.9,
+     "range_95": [
+      47.1,
+      52.4
+     ],
+     "Q1": 0.233,
+     "Q4": 0.234,
+     "zone_1": 0.047,
+     "without_citations": 0.022,
+     "quartile_held_in_90_percent": 0.56
+    },
+    "5 to 9": {
+     "journals": 13310,
+     "mean": 45.4,
+     "range_95": [
+      43.8,
+      47.4
+     ],
+     "Q1": 0.178,
+     "Q4": 0.277,
+     "zone_1": 0.025,
+     "without_citations": 0.027,
+     "quartile_held_in_90_percent": 0.481
+    },
+    "20 to 49": {
+     "journals": 12792,
+     "mean": 57.4,
+     "range_95": [
+      51.1,
+      62.3
+     ],
+     "Q1": 0.354,
+     "Q4": 0.192,
+     "zone_1": 0.089,
+     "without_citations": 0.019,
+     "quartile_held_in_90_percent": 0.656
+    },
+    "under 5": {
+     "journals": 10925,
+     "mean": 42.2,
+     "range_95": [
+      40.4,
+      44.2
+     ],
+     "Q1": 0.177,
+     "Q4": 0.354,
+     "zone_1": 0.037,
+     "without_citations": 0.094,
+     "quartile_held_in_90_percent": 0.441
+    },
+    "50 or more": {
+     "journals": 5678,
+     "mean": 59.4,
+     "range_95": [
+      53.3,
+      64.1
+     ],
+     "Q1": 0.365,
+     "Q4": 0.156,
+     "zone_1": 0.092,
+     "without_citations": 0.011,
+     "quartile_held_in_90_percent": 0.662
+    }
+   }
+  },
+  "access": {
+   "between_groups": 0.035,
+   "groups": {
+    "not known as open access": {
+     "journals": 26031,
+     "mean": 49,
+     "range_95": [
+      42.7,
+      54.3
+     ],
+     "Q1": 0.279,
+     "Q4": 0.303,
+     "zone_1": 0.077,
+     "without_citations": 0.056,
+     "quartile_held_in_90_percent": 0.614
+    },
+    "open access, not in DOAJ": {
+     "journals": 17444,
+     "mean": 44.6,
+     "range_95": [
+      43.8,
+      45.3
+     ],
+     "Q1": 0.145,
+     "Q4": 0.265,
+     "zone_1": 0.015,
+     "without_citations": 0.023,
+     "quartile_held_in_90_percent": 0.433
+    },
+    "in DOAJ": {
+     "journals": 12957,
+     "mean": 59.2,
+     "range_95": [
+      56.3,
+      62
+     ],
+     "Q1": 0.334,
+     "Q4": 0.122,
+     "zone_1": 0.065,
+     "without_citations": 0.011,
+     "quartile_held_in_90_percent": 0.58
+    }
+   }
+  },
+  "doi": {
+   "between_groups": 0.006,
+   "groups": {
+    "Crossref": {
+     "journals": 55917,
+     "mean": 50.2,
+     "range_95": [
+      46.8,
+      53.4
+     ],
+     "Q1": 0.252,
+     "Q4": 0.247,
+     "zone_1": 0.055,
+     "without_citations": 0.034,
+     "quartile_held_in_90_percent": 0.549
+    },
+    "other agency": {
+     "journals": 485,
+     "mean": 25.3,
+     "range_95": [
+      22.7,
+      28.4
+     ],
+     "Q1": 0.047,
+     "Q4": 0.621,
+     "zone_1": 0.012,
+     "without_citations": 0.153,
+     "quartile_held_in_90_percent": 0.658
+    },
+    "mostly without DOI": {
+     "journals": 27,
+     "mean": 64.1,
+     "range_95": [
+      56.4,
+      70.3
+     ],
+     "Q1": 0.259,
+     "Q4": 0,
+     "zone_1": 0,
+     "without_citations": 0,
+     "quartile_held_in_90_percent": 0.444
+    },
+    "mixed": {
+     "journals": 3,
+     "mean": 29.4,
+     "range_95": [
+      3.2,
+      81.1
+     ],
+     "Q1": 0.333,
+     "Q4": 0.667,
+     "zone_1": null,
+     "without_citations": 0.333,
+     "quartile_held_in_90_percent": 1
+    }
+   }
+  }
+ },
+ "adjusted": {
+  "region_language": {
+   "explained": 0.258,
+   "effects": {
+    "region": {
+     "Africa": {
+      "points": -8.8,
+      "range_95": [
+       -12.8,
+       -4.5
+      ]
+     },
+     "Central Asia": {
+      "points": -18.7,
+      "range_95": [
+       -23,
+       -14.2
+      ]
+     },
+     "East Asia": {
+      "points": -10.9,
+      "range_95": [
+       -14.5,
+       -8
+      ]
+     },
+     "Eastern Europe": {
+      "points": -11.5,
+      "range_95": [
+       -15.5,
+       -8.7
+      ]
+     },
+     "Latin America and Caribbean": {
+      "points": -0.4,
+      "range_95": [
+       -2.6,
+       1.7
+      ]
+     },
+     "North America": {
+      "points": 6,
+      "range_95": [
+       2.4,
+       8.1
+      ]
+     },
+     "Northern, Southern and Western Europe": {
+      "points": 14.2,
+      "range_95": [
+       11.5,
+       15.6
+      ]
+     },
+     "Oceania": {
+      "points": 8.1,
+      "range_95": [
+       0.9,
+       14.3
+      ]
+     },
+     "South Asia": {
+      "points": -14.4,
+      "range_95": [
+       -18.1,
+       -10.8
+      ]
+     },
+     "South-East Asia": {
+      "points": -1,
+      "range_95": [
+       -4.1,
+       2.7
+      ]
+     },
+     "West Asia": {
+      "points": -4.6,
+      "range_95": [
+       -7.8,
+       -1.2
+      ]
+     },
+     "unknown": {
+      "points": -15.4,
+      "range_95": [
+       -17.2,
+       -13.7
+      ]
+     }
+    },
+    "language": {
+     "ar": {
+      "points": -31.3,
+      "range_95": [
+       -33.5,
+       -27.2
+      ]
+     },
+     "de": {
+      "points": -34.9,
+      "range_95": [
+       -39.4,
+       -28.6
+      ]
+     },
+     "en": {
+      "points": 5.3,
+      "range_95": [
+       4.6,
+       5.9
+      ]
+     },
+     "es": {
+      "points": -11,
+      "range_95": [
+       -14.9,
+       -6.9
+      ]
+     },
+     "fr": {
+      "points": -31.1,
+      "range_95": [
+       -34.9,
+       -25.2
+      ]
+     },
+     "hu": {
+      "points": -7.9,
+      "range_95": [
+       -12.2,
+       -3
+      ]
+     },
+     "id": {
+      "points": -0.8,
+      "range_95": [
+       -2.1,
+       0.4
+      ]
+     },
+     "it": {
+      "points": -40.1,
+      "range_95": [
+       -46.9,
+       -33.3
+      ]
+     },
+     "other": {
+      "points": -27.9,
+      "range_95": [
+       -31.5,
+       -23.9
+      ]
+     },
+     "pl": {
+      "points": -2,
+      "range_95": [
+       -5,
+       1.3
+      ]
+     },
+     "pt": {
+      "points": -21.3,
+      "range_95": [
+       -25.2,
+       -17.6
+      ]
+     },
+     "ru": {
+      "points": -12.2,
+      "range_95": [
+       -14.7,
+       -9.4
+      ]
+     },
+     "tr": {
+      "points": 17.7,
+      "range_95": [
+       15.2,
+       19.8
+      ]
+     },
+     "uk": {
+      "points": -3.7,
+      "range_95": [
+       -6.7,
+       -0.1
+      ]
+     },
+     "unknown": {
+      "points": -39.1,
+      "range_95": [
+       -41.2,
+       -37.2
+      ]
+     }
+    }
+   }
+  },
+  "and_size_age_access_doi": {
+   "explained": 0.364,
+   "effects": {
+    "region": {
+     "Africa": {
+      "points": -7.8,
+      "range_95": [
+       -11.8,
+       -3.9
+      ]
+     },
+     "Central Asia": {
+      "points": -19.7,
+      "range_95": [
+       -23.7,
+       -15.1
+      ]
+     },
+     "East Asia": {
+      "points": -9.9,
+      "range_95": [
+       -13.4,
+       -7.1
+      ]
+     },
+     "Eastern Europe": {
+      "points": -13.2,
+      "range_95": [
+       -16.3,
+       -10.7
+      ]
+     },
+     "Latin America and Caribbean": {
+      "points": -3.1,
+      "range_95": [
+       -4.7,
+       -1.2
+      ]
+     },
+     "North America": {
+      "points": 6.1,
+      "range_95": [
+       3.9,
+       7.8
+      ]
+     },
+     "Northern, Southern and Western Europe": {
+      "points": 10.5,
+      "range_95": [
+       8.5,
+       11.9
+      ]
+     },
+     "Oceania": {
+      "points": 6.5,
+      "range_95": [
+       1,
+       11.6
+      ]
+     },
+     "South Asia": {
+      "points": -10.7,
+      "range_95": [
+       -13.8,
+       -8
+      ]
+     },
+     "South-East Asia": {
+      "points": 1.4,
+      "range_95": [
+       -0.9,
+       3.8
+      ]
+     },
+     "West Asia": {
+      "points": -3.7,
+      "range_95": [
+       -6.6,
+       -0.8
+      ]
+     },
+     "unknown": {
+      "points": -9.3,
+      "range_95": [
+       -10.8,
+       -7.8
+      ]
+     }
+    },
+    "language": {
+     "ar": {
+      "points": -37.9,
+      "range_95": [
+       -40,
+       -33.6
+      ]
+     },
+     "de": {
+      "points": -35,
+      "range_95": [
+       -39.9,
+       -28.6
+      ]
+     },
+     "en": {
+      "points": 5.3,
+      "range_95": [
+       4.6,
+       5.9
+      ]
+     },
+     "es": {
+      "points": -12.4,
+      "range_95": [
+       -15,
+       -9.4
+      ]
+     },
+     "fr": {
+      "points": -32.3,
+      "range_95": [
+       -35.2,
+       -26.7
+      ]
+     },
+     "hu": {
+      "points": -6.4,
+      "range_95": [
+       -9.8,
+       -1.9
+      ]
+     },
+     "id": {
+      "points": 1.4,
+      "range_95": [
+       0.2,
+       2.6
+      ]
+     },
+     "it": {
+      "points": -36.7,
+      "range_95": [
+       -40.2,
+       -30.6
+      ]
+     },
+     "other": {
+      "points": -27.5,
+      "range_95": [
+       -30.6,
+       -23.8
+      ]
+     },
+     "pl": {
+      "points": -6.4,
+      "range_95": [
+       -8.8,
+       -3.7
+      ]
+     },
+     "pt": {
+      "points": -23.3,
+      "range_95": [
+       -25.8,
+       -20.7
+      ]
+     },
+     "ru": {
+      "points": -11.1,
+      "range_95": [
+       -13.5,
+       -8.1
+      ]
+     },
+     "tr": {
+      "points": 16.1,
+      "range_95": [
+       14,
+       18.3
+      ]
+     },
+     "uk": {
+      "points": -3.6,
+      "range_95": [
+       -6.8,
+       -0.4
+      ]
+     },
+     "unknown": {
+      "points": -32.2,
+      "range_95": [
+       -34,
+       -30.4
+      ]
+     }
+    },
+    "items": {
+     "1,000 or more": {
+      "points": 17.6,
+      "range_95": [
+       14.5,
+       20.4
+      ]
+     },
+     "10 to 19": {
+      "points": -11,
+      "range_95": [
+       -12.7,
+       -8.5
+      ]
+     },
+     "20 to 49": {
+      "points": -7.5,
+      "range_95": [
+       -9,
+       -5.9
+      ]
+     },
+     "200 to 999": {
+      "points": 9.3,
+      "range_95": [
+       8.3,
+       10
+      ]
+     },
+     "50 to 199": {
+      "points": 0.1,
+      "range_95": [
+       -0.9,
+       0.9
+      ]
+     }
+    },
+    "age": {
+     "10 to 19": {
+      "points": -0.9,
+      "range_95": [
+       -1.9,
+       0.1
+      ]
+     },
+     "20 to 49": {
+      "points": 3.9,
+      "range_95": [
+       2.8,
+       4.6
+      ]
+     },
+     "5 to 9": {
+      "points": -3.6,
+      "range_95": [
+       -4.4,
+       -2.7
+      ]
+     },
+     "50 or more": {
+      "points": 4,
+      "range_95": [
+       2.8,
+       4.9
+      ]
+     },
+     "under 5": {
+      "points": -1,
+      "range_95": [
+       -2.2,
+       0
+      ]
+     }
+    },
+    "access": {
+     "in DOAJ": {
+      "points": 9,
+      "range_95": [
+       7.9,
+       10.1
+      ]
+     },
+     "not known as open access": {
+      "points": -3,
+      "range_95": [
+       -4.7,
+       -2
+      ]
+     },
+     "open access, not in DOAJ": {
+      "points": -2.2,
+      "range_95": [
+       -3.1,
+       -1.2
+      ]
+     }
+    },
+    "doi": {
+     "Crossref": {
+      "points": 0.1,
+      "range_95": [
+       0,
+       0.1
+      ]
+     },
+     "mixed": {
+      "points": -20.3,
+      "range_95": [
+       -41.5,
+       13.5
+      ]
+     },
+     "mostly without DOI": {
+      "points": 12.4,
+      "range_95": [
+       4.8,
+       19.8
+      ]
+     },
+     "other agency": {
+      "points": -8.7,
+      "range_95": [
+       -11.6,
+       -5.2
+      ]
+     }
+    }
+   }
+  },
+  "and_publisher": {
+   "explained": 0.42,
+   "effects": {
+    "region": {
+     "Africa": {
+      "points": -7.6,
+      "range_95": [
+       -11.6,
+       -3.7
+      ]
+     },
+     "Central Asia": {
+      "points": -15.4,
+      "range_95": [
+       -18.8,
+       -11.6
+      ]
+     },
+     "East Asia": {
+      "points": -6.4,
+      "range_95": [
+       -8.8,
+       -4.1
+      ]
+     },
+     "Eastern Europe": {
+      "points": -9.5,
+      "range_95": [
+       -11.1,
+       -8.2
+      ]
+     },
+     "Latin America and Caribbean": {
+      "points": -2.6,
+      "range_95": [
+       -4.4,
+       -1
+      ]
+     },
+     "North America": {
+      "points": 4.3,
+      "range_95": [
+       2.3,
+       6.2
+      ]
+     },
+     "Northern, Southern and Western Europe": {
+      "points": 6.2,
+      "range_95": [
+       4.6,
+       7.9
+      ]
+     },
+     "Oceania": {
+      "points": 5.6,
+      "range_95": [
+       1.1,
+       10.5
+      ]
+     },
+     "South Asia": {
+      "points": -8.9,
+      "range_95": [
+       -11.5,
+       -7.1
+      ]
+     },
+     "South-East Asia": {
+      "points": 2.6,
+      "range_95": [
+       1.1,
+       4.2
+      ]
+     },
+     "West Asia": {
+      "points": 0,
+      "range_95": [
+       -2,
+       2.2
+      ]
+     },
+     "unknown": {
+      "points": -6.5,
+      "range_95": [
+       -7.6,
+       -5.4
+      ]
+     }
+    },
+    "language": {
+     "ar": {
+      "points": -39.7,
+      "range_95": [
+       -41.7,
+       -32.6
+      ]
+     },
+     "de": {
+      "points": -31.5,
+      "range_95": [
+       -35.1,
+       -26.5
+      ]
+     },
+     "en": {
+      "points": 4.7,
+      "range_95": [
+       3.9,
+       5.3
+      ]
+     },
+     "es": {
+      "points": -9.5,
+      "range_95": [
+       -12.2,
+       -6.8
+      ]
+     },
+     "fr": {
+      "points": -27.8,
+      "range_95": [
+       -31.4,
+       -22.6
+      ]
+     },
+     "hu": {
+      "points": -5,
+      "range_95": [
+       -8.3,
+       -0.8
+      ]
+     },
+     "id": {
+      "points": 1.1,
+      "range_95": [
+       -0.2,
+       2.4
+      ]
+     },
+     "it": {
+      "points": -32.9,
+      "range_95": [
+       -37.5,
+       -27.6
+      ]
+     },
+     "other": {
+      "points": -23.7,
+      "range_95": [
+       -25.9,
+       -21
+      ]
+     },
+     "pl": {
+      "points": -7.8,
+      "range_95": [
+       -10,
+       -5.2
+      ]
+     },
+     "pt": {
+      "points": -21,
+      "range_95": [
+       -23.4,
+       -18.5
+      ]
+     },
+     "ru": {
+      "points": -9.2,
+      "range_95": [
+       -11.8,
+       -6.5
+      ]
+     },
+     "tr": {
+      "points": 16.7,
+      "range_95": [
+       14.4,
+       19.1
+      ]
+     },
+     "uk": {
+      "points": -5,
+      "range_95": [
+       -7.6,
+       -1.9
+      ]
+     },
+     "unknown": {
+      "points": -30.6,
+      "range_95": [
+       -32.3,
+       -29.2
+      ]
+     }
+    },
+    "items": {
+     "1,000 or more": {
+      "points": 13.2,
+      "range_95": [
+       10.7,
+       16.8
+      ]
+     },
+     "10 to 19": {
+      "points": -8.8,
+      "range_95": [
+       -10,
+       -7.4
+      ]
+     },
+     "20 to 49": {
+      "points": -6,
+      "range_95": [
+       -6.8,
+       -5.1
+      ]
+     },
+     "200 to 999": {
+      "points": 7,
+      "range_95": [
+       6.2,
+       8.1
+      ]
+     },
+     "50 to 199": {
+      "points": 0.3,
+      "range_95": [
+       -0.2,
+       0.8
+      ]
+     }
+    },
+    "age": {
+     "10 to 19": {
+      "points": -0.6,
+      "range_95": [
+       -1.2,
+       0.2
+      ]
+     },
+     "20 to 49": {
+      "points": 2.7,
+      "range_95": [
+       2.1,
+       3.3
+      ]
+     },
+     "5 to 9": {
+      "points": -2.8,
+      "range_95": [
+       -3.4,
+       -2.3
+      ]
+     },
+     "50 or more": {
+      "points": 3,
+      "range_95": [
+       1.7,
+       4.3
+      ]
+     },
+     "under 5": {
+      "points": -0.6,
+      "range_95": [
+       -1.3,
+       0.3
+      ]
+     }
+    },
+    "access": {
+     "in DOAJ": {
+      "points": 10,
+      "range_95": [
+       9.1,
+       10.8
+      ]
+     },
+     "not known as open access": {
+      "points": -4.7,
+      "range_95": [
+       -5.5,
+       -4
+      ]
+     },
+     "open access, not in DOAJ": {
+      "points": -0.4,
+      "range_95": [
+       -1,
+       0.2
+      ]
+     }
+    },
+    "doi": {
+     "Crossref": {
+      "points": 0,
+      "range_95": [
+       0,
+       0.1
+      ]
+     },
+     "mixed": {
+      "points": -18.3,
+      "range_95": [
+       -43,
+       20.8
+      ]
+     },
+     "mostly without DOI": {
+      "points": 19,
+      "range_95": [
+       11.8,
+       24.8
+      ]
+     },
+     "other agency": {
+      "points": -5.9,
+      "range_95": [
+       -9.6,
+       -1.2
+      ]
+     }
+    },
+    "publisher_journals": {
+     "1": {
+      "points": -7.8,
+      "range_95": [
+       -10.3,
+       -5
+      ]
+     },
+     "1,000 or more": {
+      "points": 20.4,
+      "range_95": [
+       17.6,
+       24.4
+      ]
+     },
+     "10 to 99": {
+      "points": -3.2,
+      "range_95": [
+       -5.6,
+       -1.1
+      ]
+     },
+     "100 to 999": {
+      "points": 2.6,
+      "range_95": [
+       -0.7,
+       5.4
+      ]
+     },
+     "2 to 9": {
+      "points": -4.2,
+      "range_95": [
+       -6.5,
+       -1.8
+      ]
+     },
+     "unknown": {
+      "points": -8.5,
+      "range_95": [
+       -13.2,
+       -3.6
+      ]
+     }
+    }
+   }
+  },
+  "countries": {
+   "explained": 0.429,
+   "effects": {
+    "country": {
+     "AR": {
+      "points": -12,
+      "range_95": [
+       -14.6,
+       -8.8
+      ]
+     },
+     "AU": {
+      "points": 4.2,
+      "range_95": [
+       1,
+       7.6
+      ]
+     },
+     "BR": {
+      "points": -4.6,
+      "range_95": [
+       -6.7,
+       -2.4
+      ]
+     },
+     "CA": {
+      "points": 1.6,
+      "range_95": [
+       -1.1,
+       4.2
+      ]
+     },
+     "CH": {
+      "points": 15.6,
+      "range_95": [
+       8.8,
+       19.1
+      ]
+     },
+     "CL": {
+      "points": -1.5,
+      "range_95": [
+       -4.7,
+       1.7
+      ]
+     },
+     "CN": {
+      "points": 8.8,
+      "range_95": [
+       4.2,
+       13.2
+      ]
+     },
+     "CO": {
+      "points": -1.4,
+      "range_95": [
+       -4.4,
+       1
+      ]
+     },
+     "CZ": {
+      "points": -5.3,
+      "range_95": [
+       -9.2,
+       -1.8
+      ]
+     },
+     "DE": {
+      "points": 7,
+      "range_95": [
+       3.9,
+       10.3
+      ]
+     },
+     "EG": {
+      "points": -15.6,
+      "range_95": [
+       -18.2,
+       -10.1
+      ]
+     },
+     "ES": {
+      "points": 1.5,
+      "range_95": [
+       -0.5,
+       3.9
+      ]
+     },
+     "FR": {
+      "points": 0.1,
+      "range_95": [
+       -2,
+       2.9
+      ]
+     },
+     "GB": {
+      "points": 10.6,
+      "range_95": [
+       6.3,
+       15.5
+      ]
+     },
+     "HR": {
+      "points": -3.4,
+      "range_95": [
+       -6.7,
+       -1.1
+      ]
+     },
+     "HU": {
+      "points": -3.6,
+      "range_95": [
+       -9.4,
+       1.9
+      ]
+     },
+     "ID": {
+      "points": 3.1,
+      "range_95": [
+       1.3,
+       4.9
+      ]
+     },
+     "IN": {
+      "points": -9.4,
+      "range_95": [
+       -12,
+       -7.2
+      ]
+     },
+     "IR": {
+      "points": -9.6,
+      "range_95": [
+       -14,
+       -3.9
+      ]
+     },
+     "IT": {
+      "points": -2.3,
+      "range_95": [
+       -6.7,
+       1.2
+      ]
+     },
+     "JP": {
+      "points": -10.5,
+      "range_95": [
+       -13.5,
+       -7.5
+      ]
+     },
+     "KR": {
+      "points": -11.7,
+      "range_95": [
+       -13.8,
+       -9.8
+      ]
+     },
+     "MX": {
+      "points": -8.5,
+      "range_95": [
+       -11.1,
+       -5.7
+      ]
+     },
+     "MY": {
+      "points": 1.9,
+      "range_95": [
+       -1.4,
+       5.2
+      ]
+     },
+     "NL": {
+      "points": 6.9,
+      "range_95": [
+       3.2,
+       9.8
+      ]
+     },
+     "PE": {
+      "points": -6.7,
+      "range_95": [
+       -11.2,
+       -2.5
+      ]
+     },
+     "PK": {
+      "points": -5.7,
+      "range_95": [
+       -8.7,
+       -3.2
+      ]
+     },
+     "PL": {
+      "points": -6.4,
+      "range_95": [
+       -9.5,
+       -3.4
+      ]
+     },
+     "RO": {
+      "points": -11,
+      "range_95": [
+       -14.3,
+       -8
+      ]
+     },
+     "RS": {
+      "points": -3.2,
+      "range_95": [
+       -7.2,
+       2.9
+      ]
+     },
+     "RU": {
+      "points": -10.1,
+      "range_95": [
+       -12.1,
+       -8.4
+      ]
+     },
+     "SG": {
+      "points": 5.8,
+      "range_95": [
+       0.2,
+       9.7
+      ]
+     },
+     "TR": {
+      "points": 2.1,
+      "range_95": [
+       0.2,
+       4.5
+      ]
+     },
+     "UA": {
+      "points": -10.9,
+      "range_95": [
+       -13.9,
+       -8.1
+      ]
+     },
+     "US": {
+      "points": 5.3,
+      "range_95": [
+       3.2,
+       7.4
+      ]
+     },
+     "ZA": {
+      "points": 2.1,
+      "range_95": [
+       -2.5,
+       6.9
+      ]
+     },
+     "other": {
+      "points": -4.3,
+      "range_95": [
+       -5.9,
+       -2.9
+      ]
+     },
+     "unknown": {
+      "points": -6.5,
+      "range_95": [
+       -7.6,
+       -5.4
+      ]
+     }
+    },
+    "language": {
+     "ar": {
+      "points": -34.1,
+      "range_95": [
+       -36.2,
+       -30.4
+      ]
+     },
+     "de": {
+      "points": -31.7,
+      "range_95": [
+       -34.9,
+       -27.3
+      ]
+     },
+     "en": {
+      "points": 4.3,
+      "range_95": [
+       3.7,
+       4.8
+      ]
+     },
+     "es": {
+      "points": -7,
+      "range_95": [
+       -9.3,
+       -4.9
+      ]
+     },
+     "fr": {
+      "points": -23.2,
+      "range_95": [
+       -26.9,
+       -19.6
+      ]
+     },
+     "hu": {
+      "points": -10.5,
+      "range_95": [
+       -14.4,
+       -4.9
+      ]
+     },
+     "id": {
+      "points": 0.6,
+      "range_95": [
+       -0.7,
+       1.7
+      ]
+     },
+     "it": {
+      "points": -25.6,
+      "range_95": [
+       -31.4,
+       -19.8
+      ]
+     },
+     "other": {
+      "points": -20.6,
+      "range_95": [
+       -23.4,
+       -17.4
+      ]
+     },
+     "pl": {
+      "points": -11.4,
+      "range_95": [
+       -14.8,
+       -7.9
+      ]
+     },
+     "pt": {
+      "points": -19.5,
+      "range_95": [
+       -22,
+       -17.6
+      ]
+     },
+     "ru": {
+      "points": -9.9,
+      "range_95": [
+       -12.1,
+       -7.4
+      ]
+     },
+     "tr": {
+      "points": 14.3,
+      "range_95": [
+       11.7,
+       16.5
+      ]
+     },
+     "uk": {
+      "points": -3.8,
+      "range_95": [
+       -7.3,
+       -0.3
+      ]
+     },
+     "unknown": {
+      "points": -31,
+      "range_95": [
+       -32.4,
+       -29.4
+      ]
+     }
+    },
+    "items": {
+     "1,000 or more": {
+      "points": 12.6,
+      "range_95": [
+       10.3,
+       15.9
+      ]
+     },
+     "10 to 19": {
+      "points": -8.7,
+      "range_95": [
+       -9.8,
+       -7.3
+      ]
+     },
+     "20 to 49": {
+      "points": -5.8,
+      "range_95": [
+       -6.6,
+       -4.9
+      ]
+     },
+     "200 to 999": {
+      "points": 6.8,
+      "range_95": [
+       6,
+       7.7
+      ]
+     },
+     "50 to 199": {
+      "points": 0.3,
+      "range_95": [
+       -0.2,
+       0.8
+      ]
+     }
+    },
+    "age": {
+     "10 to 19": {
+      "points": -0.4,
+      "range_95": [
+       -1.1,
+       0.4
+      ]
+     },
+     "20 to 49": {
+      "points": 3,
+      "range_95": [
+       2.4,
+       3.5
+      ]
+     },
+     "5 to 9": {
+      "points": -3.1,
+      "range_95": [
+       -3.7,
+       -2.4
+      ]
+     },
+     "50 or more": {
+      "points": 3.4,
+      "range_95": [
+       2.2,
+       4.6
+      ]
+     },
+     "under 5": {
+      "points": -1,
+      "range_95": [
+       -1.8,
+       -0.2
+      ]
+     }
+    },
+    "access": {
+     "in DOAJ": {
+      "points": 10.2,
+      "range_95": [
+       9.3,
+       10.8
+      ]
+     },
+     "not known as open access": {
+      "points": -4.9,
+      "range_95": [
+       -5.7,
+       -4.2
+      ]
+     },
+     "open access, not in DOAJ": {
+      "points": -0.3,
+      "range_95": [
+       -0.9,
+       0.3
+      ]
+     }
+    },
+    "doi": {
+     "Crossref": {
+      "points": 0.1,
+      "range_95": [
+       0,
+       0.1
+      ]
+     },
+     "mixed": {
+      "points": -16.2,
+      "range_95": [
+       -42.9,
+       27.9
+      ]
+     },
+     "mostly without DOI": {
+      "points": 19.1,
+      "range_95": [
+       12.9,
+       24.7
+      ]
+     },
+     "other agency": {
+      "points": -7.4,
+      "range_95": [
+       -11.1,
+       -3.1
+      ]
+     }
+    },
+    "publisher_journals": {
+     "1": {
+      "points": -6.6,
+      "range_95": [
+       -8.9,
+       -4
+      ]
+     },
+     "1,000 or more": {
+      "points": 19,
+      "range_95": [
+       16.2,
+       23.6
+      ]
+     },
+     "10 to 99": {
+      "points": -3.1,
+      "range_95": [
+       -5.3,
+       -1
+      ]
+     },
+     "100 to 999": {
+      "points": 1.6,
+      "range_95": [
+       -1.7,
+       4.3
+      ]
+     },
+     "2 to 9": {
+      "points": -3.6,
+      "range_95": [
+       -5.9,
+       -1.2
+      ]
+     },
+     "unknown": {
+      "points": -8.8,
+      "range_95": [
+       -13.6,
+       -4.3
+      ]
+     }
+    }
+   }
+  }
+ },
+ "explained_lost_without": {
+  "region": 0.031,
+  "language": 0.099,
+  "items": 0.025,
+  "age": 0.004,
+  "access": 0.034,
+  "doi": 0,
+  "publisher_journals": 0.056
+ },
+ "another_language_against_english": {
+  "members": {
+   "English": {
+    "journals": 40220,
+    "mean": 55.4
+   },
+   "another language": {
+    "journals": 15775,
+    "mean": 37.4
+   },
+   "unknown": {
+    "journals": 437,
+    "mean": 3.9
+   }
+  },
+  "by_domain": {
+   "P5": {
+    "english": 14317,
+    "another": 8407,
+    "difference": -16.7
+   },
+   "P3": {
+    "english": 9988,
+    "another": 2158,
+    "difference": -25.1
+   },
+   "P6": {
+    "english": 5895,
+    "another": 3662,
+    "difference": -15.5
+   },
+   "P1": {
+    "english": 5603,
+    "another": 556,
+    "difference": -29.1
+   },
+   "P2": {
+    "english": 2913,
+    "another": 532,
+    "difference": -29.9
+   },
+   "P4": {
+    "english": 1504,
+    "another": 460,
+    "difference": -21.9
+   }
+  },
+  "same_publisher": {
+   "publishers": 460,
+   "mean_difference": -10.4,
+   "median_difference": -9.3,
+   "publishers_with_lower": 0.748
+  }
+ }
+}

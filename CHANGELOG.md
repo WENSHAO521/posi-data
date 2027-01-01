@@ -10,6 +10,21 @@ whether two PCI values across years were computed the same way." This file
 existing at all is itself new — no top-level CHANGELOG previously existed
 despite PJR-SPEC.md referencing one since v1.0.
 
+## 2027-01-01 — All shadow methods validated together
+
+**No change to any value, rule or version.**
+
+### Added
+- `audits/next-generation-phase-7-2027-01/`: old against new, bias by country, language,
+  discipline and size of publisher, and sensitivity.
+
+### Changed
+- `governance/methodologies.json`: known limitations, for the methods in force (PNCI-1.0,
+  CITATION-RANK-1.0) and the shadow ones. Most citations to journals in Indonesian, and to
+  English-language journals in South-East Asia, are missing.
+- `CITATION-INDICATORS-2.0-SPEC.md` § 7 and `CITATION-RANK-2.0-SPEC.md` § 7: to be settled
+  before these versions come into force.
+
 ## 2026-12-31 — Shadow benchmark and ranking on the register of retractions
 
 **No change to any published value.** Affects experimental methods only; no rule changed.

@@ -101,6 +101,8 @@ the method is shown apart from that of the journal.
 - What a journal gets when a large part of its items was retracted. PNCI counts the
   citations made before a retraction, so such a journal can stand in Q1. Proposed: hold
   its quartile and zone until a person has looked at it.
+- The citations missing for journals in South-East Asia (CITATION-INDICATORS-2.0 § 7). As
+  ranks are relative, they lower these journals and raise all others.
 - Independent review.
 
 A hold on single journals under an integrity review is not part of this version.

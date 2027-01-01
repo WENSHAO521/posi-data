@@ -1,0 +1,356 @@
+{
+ "states": {
+  "NO_SIGNAL": 32737,
+  "RISK_FLAG": 1151
+ },
+ "assessed": 33888,
+ "flagged": 1151,
+ "dimensions": {
+  "region": {
+   "Northern, Southern and Western Europe": {
+    "journals": 11337,
+    "rate": 0.017,
+    "expected": 0.031,
+    "ratio": 0.542
+   },
+   "North America": {
+    "journals": 6263,
+    "rate": 0.017,
+    "expected": 0.031,
+    "ratio": 0.554
+   },
+   "South-East Asia": {
+    "journals": 4661,
+    "rate": 0.038,
+    "expected": 0.037,
+    "ratio": 1.035
+   },
+   "Eastern Europe": {
+    "journals": 2977,
+    "rate": 0.089,
+    "expected": 0.04,
+    "ratio": 2.208
+   },
+   "South Asia": {
+    "journals": 1701,
+    "rate": 0.045,
+    "expected": 0.036,
+    "ratio": 1.244
+   },
+   "unknown": {
+    "journals": 1634,
+    "rate": 0.071,
+    "expected": 0.038,
+    "ratio": 1.891
+   },
+   "Latin America and Caribbean": {
+    "journals": 1456,
+    "rate": 0.025,
+    "expected": 0.035,
+    "ratio": 0.719
+   },
+   "East Asia": {
+    "journals": 1452,
+    "rate": 0.082,
+    "expected": 0.036,
+    "ratio": 2.251
+   },
+   "West Asia": {
+    "journals": 1325,
+    "rate": 0.03,
+    "expected": 0.038,
+    "ratio": 0.786
+   },
+   "Africa": {
+    "journals": 607,
+    "rate": 0.01,
+    "expected": 0.036,
+    "ratio": 0.278
+   },
+   "Oceania": {
+    "journals": 389,
+    "rate": 0.013,
+    "expected": 0.031,
+    "ratio": 0.421
+   },
+   "Central Asia": {
+    "journals": 86,
+    "rate": 0.128,
+    "expected": 0.043,
+    "ratio": 2.976
+   }
+  },
+  "country": {
+   "US": {
+    "journals": 5946,
+    "rate": 0.017,
+    "expected": 0.031,
+    "ratio": 0.554
+   },
+   "GB": {
+    "journals": 5417,
+    "rate": 0.012,
+    "expected": 0.029,
+    "ratio": 0.402
+   },
+   "other": {
+    "journals": 4916,
+    "rate": 0.036,
+    "expected": 0.036,
+    "ratio": 0.999
+   },
+   "ID": {
+    "journals": 3955,
+    "rate": 0.034,
+    "expected": 0.036,
+    "ratio": 0.956
+   },
+   "NL": {
+    "journals": 1915,
+    "rate": 0.014,
+    "expected": 0.029,
+    "ratio": 0.485
+   },
+   "unknown": {
+    "journals": 1634,
+    "rate": 0.071,
+    "expected": 0.038,
+    "ratio": 1.891
+   },
+   "RU": {
+    "journals": 1221,
+    "rate": 0.118,
+    "expected": 0.042,
+    "ratio": 2.802
+   },
+   "DE": {
+    "journals": 1147,
+    "rate": 0.021,
+    "expected": 0.033,
+    "ratio": 0.63
+   },
+   "IN": {
+    "journals": 1097,
+    "rate": 0.05,
+    "expected": 0.036,
+    "ratio": 1.387
+   },
+   "CH": {
+    "journals": 1032,
+    "rate": 0.008,
+    "expected": 0.032,
+    "ratio": 0.245
+   },
+   "TR": {
+    "journals": 992,
+    "rate": 0.018,
+    "expected": 0.038,
+    "ratio": 0.476
+   },
+   "BR": {
+    "journals": 697,
+    "rate": 0.026,
+    "expected": 0.034,
+    "ratio": 0.759
+   },
+   "UA": {
+    "journals": 680,
+    "rate": 0.121,
+    "expected": 0.039,
+    "ratio": 3.058
+   },
+   "PL": {
+    "journals": 522,
+    "rate": 0.015,
+    "expected": 0.041,
+    "ratio": 0.377
+   },
+   "KR": {
+    "journals": 479,
+    "rate": 0.119,
+    "expected": 0.036,
+    "ratio": 3.298
+   },
+   "ES": {
+    "journals": 473,
+    "rate": 0.025,
+    "expected": 0.034,
+    "ratio": 0.744
+   },
+   "CN": {
+    "journals": 467,
+    "rate": 0.036,
+    "expected": 0.036,
+    "ratio": 1.019
+   },
+   "FR": {
+    "journals": 335,
+    "rate": 0.042,
+    "expected": 0.035,
+    "ratio": 1.185
+   },
+   "JP": {
+    "journals": 334,
+    "rate": 0.123,
+    "expected": 0.039,
+    "ratio": 3.119
+   },
+   "CA": {
+    "journals": 317,
+    "rate": 0.019,
+    "expected": 0.034,
+    "ratio": 0.558
+   },
+   "SG": {
+    "journals": 312,
+    "rate": 0.077,
+    "expected": 0.045,
+    "ratio": 1.717
+   }
+  },
+  "language": {
+   "en": {
+    "journals": 29610,
+    "rate": 0.03,
+    "expected": 0.034,
+    "ratio": 0.9
+   },
+   "id": {
+    "journals": 1297,
+    "rate": 0.031,
+    "expected": 0.035,
+    "ratio": 0.88
+   },
+   "es": {
+    "journals": 909,
+    "rate": 0.031,
+    "expected": 0.036,
+    "ratio": 0.866
+   },
+   "tr": {
+    "journals": 578,
+    "rate": 0.012,
+    "expected": 0.038,
+    "ratio": 0.321
+   },
+   "pt": {
+    "journals": 441,
+    "rate": 0.025,
+    "expected": 0.034,
+    "ratio": 0.741
+   },
+   "other": {
+    "journals": 282,
+    "rate": 0.273,
+    "expected": 0.039,
+    "ratio": 6.954
+   },
+   "ru": {
+    "journals": 218,
+    "rate": 0.165,
+    "expected": 0.042,
+    "ratio": 3.967
+   },
+   "uk": {
+    "journals": 195,
+    "rate": 0.138,
+    "expected": 0.037,
+    "ratio": 3.702
+   },
+   "fr": {
+    "journals": 185,
+    "rate": 0.076,
+    "expected": 0.034,
+    "ratio": 2.229
+   },
+   "de": {
+    "journals": 173,
+    "rate": 0.081,
+    "expected": 0.037,
+    "ratio": 2.2
+   }
+  },
+  "publisher_journals": {
+   "1": {
+    "journals": 3436,
+    "rate": 0.06,
+    "expected": 0.038,
+    "ratio": 1.576
+   },
+   "1,000 or more": {
+    "journals": 9721,
+    "rate": 0.012,
+    "expected": 0.028,
+    "ratio": 0.427
+   },
+   "10 to 99": {
+    "journals": 8571,
+    "rate": 0.04,
+    "expected": 0.037,
+    "ratio": 1.089
+   },
+   "100 to 999": {
+    "journals": 6786,
+    "rate": 0.021,
+    "expected": 0.034,
+    "ratio": 0.628
+   },
+   "2 to 9": {
+    "journals": 5348,
+    "rate": 0.063,
+    "expected": 0.037,
+    "ratio": 1.696
+   },
+   "unknown": {
+    "journals": 26,
+    "rate": 0.038,
+    "expected": 0.037,
+    "ratio": 1.029
+   }
+  },
+  "domain": {
+   "P5": {
+    "journals": 10897,
+    "rate": 0.032,
+    "expected": 0.032,
+    "ratio": 1
+   },
+   "P3": {
+    "journals": 8556,
+    "rate": 0.027,
+    "expected": 0.027,
+    "ratio": 1
+   },
+   "P1": {
+    "journals": 5525,
+    "rate": 0.044,
+    "expected": 0.044,
+    "ratio": 1
+   },
+   "P2": {
+    "journals": 3166,
+    "rate": 0.042,
+    "expected": 0.042,
+    "ratio": 1
+   },
+   "none": {
+    "journals": 2590,
+    "rate": 0.038,
+    "expected": 0.038,
+    "ratio": 1
+   },
+   "P6": {
+    "journals": 1823,
+    "rate": 0.038,
+    "expected": 0.038,
+    "ratio": 1
+   },
+   "P4": {
+    "journals": 1331,
+    "rate": 0.027,
+    "expected": 0.027,
+    "ratio": 1
+   }
+  }
+ }
+}

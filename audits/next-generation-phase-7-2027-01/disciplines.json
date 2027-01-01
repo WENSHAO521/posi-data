@@ -1,0 +1,1575 @@
+{
+ "journals_with_a_discipline": 44056,
+ "disciplines_with_50_journals": 107,
+ "between_disciplines": 0.058,
+ "outside_40_to_60": 7,
+ "ranked_in_discipline_instead": {
+  "journals": 43993,
+  "rank_correlation": 0.961,
+  "median_change": 0.2,
+  "median_shift": 2.4,
+  "p90_shift": 14.1,
+  "same_quartile": 0.814,
+  "two_or_more_quartiles": 0.004,
+  "with_zone": 43993,
+  "same_zone": 0.838
+ },
+ "disciplines": [
+  {
+   "discipline": "P3.01.03",
+   "name": "Immunology",
+   "category": "P3.01",
+   "journals": 56,
+   "mean": 79,
+   "range_95": [
+    72,
+    83.7
+   ],
+   "Q1": 0.696
+  },
+  {
+   "discipline": "P3.01.04",
+   "name": "Neurosciences",
+   "category": "P3.01",
+   "journals": 77,
+   "mean": 75.9,
+   "range_95": [
+    65.2,
+    80.2
+   ],
+   "Q1": 0.636
+  },
+  {
+   "discipline": "P1.06.01",
+   "name": "Biochemistry and Molecular Biology",
+   "category": "P1.06",
+   "journals": 219,
+   "mean": 75,
+   "range_95": [
+    68,
+    78.4
+   ],
+   "Q1": 0.639
+  },
+  {
+   "discipline": "P1.05.06",
+   "name": "Environmental Sciences",
+   "category": "P1.05",
+   "journals": 76,
+   "mean": 74.3,
+   "range_95": [
+    58.1,
+    82.6
+   ],
+   "Q1": 0.658
+  },
+  {
+   "discipline": "P2.05.04",
+   "name": "Electronic and Functional Materials",
+   "category": "P2.05",
+   "journals": 69,
+   "mean": 74.2,
+   "range_95": [
+    57.1,
+    80.7
+   ],
+   "Q1": 0.594
+  },
+  {
+   "discipline": "P5.01.02",
+   "name": "Cognitive and Experimental Psychology",
+   "category": "P5.01",
+   "journals": 85,
+   "mean": 73.8,
+   "range_95": [
+    62.5,
+    78.9
+   ],
+   "Q1": 0.553
+  },
+  {
+   "discipline": "P5.02.04",
+   "name": "Operations and Decision Sciences",
+   "category": "P5.02",
+   "journals": 95,
+   "mean": 69.8,
+   "range_95": [
+    55.6,
+    79.1
+   ],
+   "Q1": 0.632
+  },
+  {
+   "discipline": "P3.02.05",
+   "name": "Psychiatry",
+   "category": "P3.02",
+   "journals": 75,
+   "mean": 68.2,
+   "range_95": [
+    60.7,
+    73.1
+   ],
+   "Q1": 0.48
+  },
+  {
+   "discipline": "P6.01.02",
+   "name": "Archaeology",
+   "category": "P6.01",
+   "journals": 473,
+   "mean": 66.1,
+   "range_95": [
+    61.9,
+    70.3
+   ],
+   "Q1": 0.495
+  },
+  {
+   "discipline": "P2.02.02",
+   "name": "Automation, Control and Robotics",
+   "category": "P2.02",
+   "journals": 125,
+   "mean": 64.4,
+   "range_95": [
+    53,
+    72.7
+   ],
+   "Q1": 0.448
+  },
+  {
+   "discipline": "P3.02.17",
+   "name": "Radiology and Medical Imaging",
+   "category": "P3.02",
+   "journals": 144,
+   "mean": 63.5,
+   "range_95": [
+    52.6,
+    69
+   ],
+   "Q1": 0.451
+  },
+  {
+   "discipline": "P4.01.03",
+   "name": "Soil Science",
+   "category": "P4.01",
+   "journals": 89,
+   "mean": 63.1,
+   "range_95": [
+    52.4,
+    70.8
+   ],
+   "Q1": 0.461
+  },
+  {
+   "discipline": "P1.04.01",
+   "name": "Analytical Chemistry",
+   "category": "P1.04",
+   "journals": 73,
+   "mean": 62.5,
+   "range_95": [
+    47.2,
+    71.1
+   ],
+   "Q1": 0.438
+  },
+  {
+   "discipline": "P5.01.04",
+   "name": "Social and Applied Psychology",
+   "category": "P5.01",
+   "journals": 153,
+   "mean": 62.3,
+   "range_95": [
+    52.1,
+    68.2
+   ],
+   "Q1": 0.366
+  },
+  {
+   "discipline": "P5.01.03",
+   "name": "Developmental and Educational Psychology",
+   "category": "P5.01",
+   "journals": 80,
+   "mean": 61.6,
+   "range_95": [
+    46.5,
+    70.1
+   ],
+   "Q1": 0.463
+  },
+  {
+   "discipline": "P3.02.09",
+   "name": "Endocrinology and Metabolism",
+   "category": "P3.02",
+   "journals": 230,
+   "mean": 61.5,
+   "range_95": [
+    53.7,
+    66.7
+   ],
+   "Q1": 0.422
+  },
+  {
+   "discipline": "P3.02.02",
+   "name": "Oncology",
+   "category": "P3.02",
+   "journals": 769,
+   "mean": 60.8,
+   "range_95": [
+    53.3,
+    65.5
+   ],
+   "Q1": 0.417
+  },
+  {
+   "discipline": "P1.01.03",
+   "name": "Statistics and Probability",
+   "category": "P1.01",
+   "journals": 157,
+   "mean": 60.7,
+   "range_95": [
+    52.8,
+    65.8
+   ],
+   "Q1": 0.395
+  },
+  {
+   "discipline": "P6.02.01",
+   "name": "Languages and Linguistics",
+   "category": "P6.02",
+   "journals": 2426,
+   "mean": 60.4,
+   "range_95": [
+    57.8,
+    62.8
+   ],
+   "Q1": 0.388
+  },
+  {
+   "discipline": "P3.01.02",
+   "name": "Human Genetics",
+   "category": "P3.01",
+   "journals": 57,
+   "mean": 60.4,
+   "range_95": [
+    51.1,
+    66.6
+   ],
+   "Q1": 0.333
+  },
+  {
+   "discipline": "P5.05.02",
+   "name": "Criminology",
+   "category": "P5.05",
+   "journals": 287,
+   "mean": 60.2,
+   "range_95": [
+    48.3,
+    68.3
+   ],
+   "Q1": 0.429
+  },
+  {
+   "discipline": "P3.02.04",
+   "name": "Clinical Neurology",
+   "category": "P3.02",
+   "journals": 459,
+   "mean": 59.5,
+   "range_95": [
+    52.8,
+    65
+   ],
+   "Q1": 0.394
+  },
+  {
+   "discipline": "P3.03.04",
+   "name": "Health Services and Policy",
+   "category": "P3.03",
+   "journals": 294,
+   "mean": 59.2,
+   "range_95": [
+    51.3,
+    65.6
+   ],
+   "Q1": 0.429
+  },
+  {
+   "discipline": "P3.02.10",
+   "name": "Gastroenterology and Hepatology",
+   "category": "P3.02",
+   "journals": 195,
+   "mean": 59.1,
+   "range_95": [
+    49.8,
+    66
+   ],
+   "Q1": 0.421
+  },
+  {
+   "discipline": "P2.03.02",
+   "name": "Thermodynamics and Fluid Engineering",
+   "category": "P2.03",
+   "journals": 150,
+   "mean": 59,
+   "range_95": [
+    47.8,
+    67.3
+   ],
+   "Q1": 0.353
+  },
+  {
+   "discipline": "P3.03.08",
+   "name": "Medical Ethics and Education",
+   "category": "P3.03",
+   "journals": 214,
+   "mean": 58,
+   "range_95": [
+    51.1,
+    63.6
+   ],
+   "Q1": 0.355
+  },
+  {
+   "discipline": "P1.03.04",
+   "name": "Atomic, Molecular and Optical Physics",
+   "category": "P1.03",
+   "journals": 110,
+   "mean": 57.9,
+   "range_95": [
+    50.7,
+    63.1
+   ],
+   "Q1": 0.345
+  },
+  {
+   "discipline": "P3.02.08",
+   "name": "Respiratory Medicine",
+   "category": "P3.02",
+   "journals": 125,
+   "mean": 57.9,
+   "range_95": [
+    49.6,
+    64.1
+   ],
+   "Q1": 0.368
+  },
+  {
+   "discipline": "P1.05.02",
+   "name": "Atmospheric and Climate Science",
+   "category": "P1.05",
+   "journals": 171,
+   "mean": 57.7,
+   "range_95": [
+    49.4,
+    64.2
+   ],
+   "Q1": 0.38
+  },
+  {
+   "discipline": "P3.02.06",
+   "name": "Paediatrics",
+   "category": "P3.02",
+   "journals": 54,
+   "mean": 57.5,
+   "range_95": [
+    45.3,
+    65.6
+   ],
+   "Q1": 0.352
+  },
+  {
+   "discipline": "P1.02.01",
+   "name": "Artificial Intelligence and Computer Vision",
+   "category": "P1.02",
+   "journals": 552,
+   "mean": 57.4,
+   "range_95": [
+    50,
+    64.3
+   ],
+   "Q1": 0.346
+  },
+  {
+   "discipline": "P3.02.01",
+   "name": "Cardiovascular Medicine",
+   "category": "P3.02",
+   "journals": 559,
+   "mean": 57.1,
+   "range_95": [
+    48.3,
+    62.2
+   ],
+   "Q1": 0.318
+  },
+  {
+   "discipline": "P3.03.05",
+   "name": "Infectious Diseases, Tropical Medicine and Parasitology",
+   "category": "P3.03",
+   "journals": 528,
+   "mean": 57,
+   "range_95": [
+    50.1,
+    63.1
+   ],
+   "Q1": 0.366
+  },
+  {
+   "discipline": "P2.07.05",
+   "name": "Remote Sensing and Geomatics",
+   "category": "P2.07",
+   "journals": 94,
+   "mean": 56.6,
+   "range_95": [
+    44.5,
+    64.2
+   ],
+   "Q1": 0.319
+  },
+  {
+   "discipline": "P2.05.02",
+   "name": "Ceramics and Composites",
+   "category": "P2.05",
+   "journals": 63,
+   "mean": 56,
+   "range_95": [
+    43.5,
+    64.1
+   ],
+   "Q1": 0.317
+  },
+  {
+   "discipline": "P6.03.03",
+   "name": "History and Philosophy of Science",
+   "category": "P6.03",
+   "journals": 145,
+   "mean": 55.8,
+   "range_95": [
+    47.8,
+    61.7
+   ],
+   "Q1": 0.297
+  },
+  {
+   "discipline": "P3.02.20",
+   "name": "General, Internal and Geriatric Medicine",
+   "category": "P3.02",
+   "journals": 58,
+   "mean": 55.6,
+   "range_95": [
+    46.2,
+    62.5
+   ],
+   "Q1": 0.293
+  },
+  {
+   "discipline": "P5.07.03",
+   "name": "Transport and Tourism Studies",
+   "category": "P5.07",
+   "journals": 277,
+   "mean": 55.4,
+   "range_95": [
+    49.9,
+    60.5
+   ],
+   "Q1": 0.267
+  },
+  {
+   "discipline": "P2.02.03",
+   "name": "Telecommunications",
+   "category": "P2.02",
+   "journals": 104,
+   "mean": 55,
+   "range_95": [
+    39.4,
+    68.7
+   ],
+   "Q1": 0.327
+  },
+  {
+   "discipline": "P5.08.01",
+   "name": "Media and Communication",
+   "category": "P5.08",
+   "journals": 573,
+   "mean": 54.9,
+   "range_95": [
+    49.5,
+    59
+   ],
+   "Q1": 0.302
+  },
+  {
+   "discipline": "P2.03.01",
+   "name": "Mechanical Engineering and Applied Mechanics",
+   "category": "P2.03",
+   "journals": 154,
+   "mean": 54.7,
+   "range_95": [
+    42.1,
+    61.9
+   ],
+   "Q1": 0.338
+  },
+  {
+   "discipline": "P2.05.03",
+   "name": "Paper, Wood and Textiles",
+   "category": "P2.05",
+   "journals": 50,
+   "mean": 54.6,
+   "range_95": [
+    45.4,
+    60.2
+   ],
+   "Q1": 0.24
+  },
+  {
+   "discipline": "P3.02.16",
+   "name": "Haematology",
+   "category": "P3.02",
+   "journals": 86,
+   "mean": 54.2,
+   "range_95": [
+    44,
+    61.9
+   ],
+   "Q1": 0.314
+  },
+  {
+   "discipline": "P1.04.04",
+   "name": "Physical Chemistry",
+   "category": "P1.04",
+   "journals": 131,
+   "mean": 54.2,
+   "range_95": [
+    40.2,
+    62.5
+   ],
+   "Q1": 0.321
+  },
+  {
+   "discipline": "P3.02.03",
+   "name": "Surgery",
+   "category": "P3.02",
+   "journals": 104,
+   "mean": 53.9,
+   "range_95": [
+    44.5,
+    59.2
+   ],
+   "Q1": 0.279
+  },
+  {
+   "discipline": "P1.05.05",
+   "name": "Palaeontology",
+   "category": "P1.05",
+   "journals": 64,
+   "mean": 53.9,
+   "range_95": [
+    47.3,
+    58.4
+   ],
+   "Q1": 0.109
+  },
+  {
+   "discipline": "P3.03.03",
+   "name": "Nutrition and Dietetics",
+   "category": "P3.03",
+   "journals": 120,
+   "mean": 53.3,
+   "range_95": [
+    45.8,
+    59.5
+   ],
+   "Q1": 0.292
+  },
+  {
+   "discipline": "P3.03.02",
+   "name": "Nursing",
+   "category": "P3.03",
+   "journals": 285,
+   "mean": 53.1,
+   "range_95": [
+    46.3,
+    59.1
+   ],
+   "Q1": 0.232
+  },
+  {
+   "discipline": "P5.02.01",
+   "name": "Economics and Econometrics",
+   "category": "P5.02",
+   "journals": 1386,
+   "mean": 52.3,
+   "range_95": [
+    47.1,
+    57.1
+   ],
+   "Q1": 0.296
+  },
+  {
+   "discipline": "P6.04.02",
+   "name": "Music and Performing Arts",
+   "category": "P6.04",
+   "journals": 466,
+   "mean": 51.9,
+   "range_95": [
+    47.5,
+    55.3
+   ],
+   "Q1": 0.273
+  },
+  {
+   "discipline": "P1.01.02",
+   "name": "Applied and Computational Mathematics",
+   "category": "P1.01",
+   "journals": 473,
+   "mean": 51.8,
+   "range_95": [
+    43.6,
+    57.8
+   ],
+   "Q1": 0.304
+  },
+  {
+   "discipline": "P5.04.01",
+   "name": "Sociology and Social Issues",
+   "category": "P5.04",
+   "journals": 502,
+   "mean": 51.7,
+   "range_95": [
+    41.4,
+    58.1
+   ],
+   "Q1": 0.271
+  },
+  {
+   "discipline": "P1.02.02",
+   "name": "Computer Systems, Networks and Software",
+   "category": "P1.02",
+   "journals": 135,
+   "mean": 51.3,
+   "range_95": [
+    40.3,
+    59.1
+   ],
+   "Q1": 0.237
+  },
+  {
+   "discipline": "P3.02.18",
+   "name": "Anaesthesiology, Critical Care and Emergency Medicine",
+   "category": "P3.02",
+   "journals": 299,
+   "mean": 51,
+   "range_95": [
+    43.4,
+    55.6
+   ],
+   "Q1": 0.261
+  },
+  {
+   "discipline": "P6.03.02",
+   "name": "Religion and Theology",
+   "category": "P6.03",
+   "journals": 1634,
+   "mean": 51,
+   "range_95": [
+    48,
+    53.4
+   ],
+   "Q1": 0.271
+  },
+  {
+   "discipline": "P3.02.12",
+   "name": "Orthopaedics and Rheumatology",
+   "category": "P3.02",
+   "journals": 498,
+   "mean": 50.8,
+   "range_95": [
+    43,
+    56
+   ],
+   "Q1": 0.275
+  },
+  {
+   "discipline": "P6.04.03",
+   "name": "Architecture",
+   "category": "P6.04",
+   "journals": 168,
+   "mean": 50.7,
+   "range_95": [
+    45.2,
+    55.6
+   ],
+   "Q1": 0.202
+  },
+  {
+   "discipline": "P2.01.02",
+   "name": "Transport Engineering",
+   "category": "P2.01",
+   "journals": 94,
+   "mean": 50.7,
+   "range_95": [
+    39.2,
+    59.4
+   ],
+   "Q1": 0.309
+  },
+  {
+   "discipline": "P2.11.01",
+   "name": "Food Science and Technology",
+   "category": "P2.11",
+   "journals": 404,
+   "mean": 50.5,
+   "range_95": [
+    43,
+    58.1
+   ],
+   "Q1": 0.248
+  },
+  {
+   "discipline": "P5.02.02",
+   "name": "Finance and Accounting",
+   "category": "P5.02",
+   "journals": 1484,
+   "mean": 50.4,
+   "range_95": [
+    46.7,
+    54.2
+   ],
+   "Q1": 0.243
+  },
+  {
+   "discipline": "P1.04.03",
+   "name": "Organic Chemistry",
+   "category": "P1.04",
+   "journals": 141,
+   "mean": 50.4,
+   "range_95": [
+    40.3,
+    57.3
+   ],
+   "Q1": 0.234
+  },
+  {
+   "discipline": "P4.01.04",
+   "name": "Forestry",
+   "category": "P4.01",
+   "journals": 122,
+   "mean": 50.4,
+   "range_95": [
+    41.2,
+    57.9
+   ],
+   "Q1": 0.303
+  },
+  {
+   "discipline": "P5.06.02",
+   "name": "Public Administration",
+   "category": "P5.06",
+   "journals": 408,
+   "mean": 50.2,
+   "range_95": [
+    46.5,
+    53.8
+   ],
+   "Q1": 0.201
+  },
+  {
+   "discipline": "P4.01.01",
+   "name": "Agronomy and Plant Protection",
+   "category": "P4.01",
+   "journals": 1206,
+   "mean": 50.2,
+   "range_95": [
+    46.8,
+    53.8
+   ],
+   "Q1": 0.248
+  },
+  {
+   "discipline": "P1.05.04",
+   "name": "Hydrology and Water Resources",
+   "category": "P1.05",
+   "journals": 125,
+   "mean": 50.1,
+   "range_95": [
+    38.7,
+    58.5
+   ],
+   "Q1": 0.304
+  },
+  {
+   "discipline": "P5.06.01",
+   "name": "Political Science and International Relations",
+   "category": "P5.06",
+   "journals": 1160,
+   "mean": 49.9,
+   "range_95": [
+    43.3,
+    55.1
+   ],
+   "Q1": 0.267
+  },
+  {
+   "discipline": "P2.07.02",
+   "name": "Energy and Fuels",
+   "category": "P2.07",
+   "journals": 217,
+   "mean": 49.9,
+   "range_95": [
+    39.6,
+    59.1
+   ],
+   "Q1": 0.258
+  },
+  {
+   "discipline": "P2.01.01",
+   "name": "Structural and Construction Engineering",
+   "category": "P2.01",
+   "journals": 439,
+   "mean": 49.9,
+   "range_95": [
+    43,
+    55.1
+   ],
+   "Q1": 0.237
+  },
+  {
+   "discipline": "P5.04.04",
+   "name": "Gender Studies",
+   "category": "P5.04",
+   "journals": 179,
+   "mean": 49.8,
+   "range_95": [
+    40.2,
+    56
+   ],
+   "Q1": 0.268
+  },
+  {
+   "discipline": "P5.02.03",
+   "name": "Business and Management",
+   "category": "P5.02",
+   "journals": 3986,
+   "mean": 49.6,
+   "range_95": [
+    45.8,
+    52.8
+   ],
+   "Q1": 0.246
+  },
+  {
+   "discipline": "P1.03.01",
+   "name": "Astronomy and Astrophysics",
+   "category": "P1.03",
+   "journals": 97,
+   "mean": 49.3,
+   "range_95": [
+    38.4,
+    56.6
+   ],
+   "Q1": 0.247
+  },
+  {
+   "discipline": "P3.03.01",
+   "name": "Public Health and Epidemiology",
+   "category": "P3.03",
+   "journals": 752,
+   "mean": 49.3,
+   "range_95": [
+    44.1,
+    53.2
+   ],
+   "Q1": 0.241
+  },
+  {
+   "discipline": "P3.02.07",
+   "name": "Obstetrics, Gynaecology and Reproductive Medicine",
+   "category": "P3.02",
+   "journals": 376,
+   "mean": 49.2,
+   "range_95": [
+    41.8,
+    55.1
+   ],
+   "Q1": 0.253
+  },
+  {
+   "discipline": "P3.02.11",
+   "name": "Nephrology and Urology",
+   "category": "P3.02",
+   "journals": 228,
+   "mean": 49,
+   "range_95": [
+    41.4,
+    54.6
+   ],
+   "Q1": 0.241
+  },
+  {
+   "discipline": "P5.05.01",
+   "name": "Law",
+   "category": "P5.05",
+   "journals": 2842,
+   "mean": 49,
+   "range_95": [
+    46.4,
+    51
+   ],
+   "Q1": 0.232
+  },
+  {
+   "discipline": "P2.07.03",
+   "name": "Geotechnical and Mining Engineering",
+   "category": "P2.07",
+   "journals": 163,
+   "mean": 48.8,
+   "range_95": [
+    38.4,
+    59
+   ],
+   "Q1": 0.233
+  },
+  {
+   "discipline": "P6.04.01",
+   "name": "Visual Arts and Design",
+   "category": "P6.04",
+   "journals": 653,
+   "mean": 48.4,
+   "range_95": [
+    44.2,
+    52.4
+   ],
+   "Q1": 0.242
+  },
+  {
+   "discipline": "P5.07.01",
+   "name": "Human Geography and Development",
+   "category": "P5.07",
+   "journals": 181,
+   "mean": 48.1,
+   "range_95": [
+    40.5,
+    54.1
+   ],
+   "Q1": 0.265
+  },
+  {
+   "discipline": "P1.02.04",
+   "name": "Information Systems and Human-Computer Interaction",
+   "category": "P1.02",
+   "journals": 375,
+   "mean": 48.1,
+   "range_95": [
+    42.2,
+    53.4
+   ],
+   "Q1": 0.24
+  },
+  {
+   "discipline": "P4.01.05",
+   "name": "Fisheries and Aquaculture",
+   "category": "P4.01",
+   "journals": 111,
+   "mean": 47.9,
+   "range_95": [
+    39.9,
+    55.8
+   ],
+   "Q1": 0.216
+  },
+  {
+   "discipline": "P3.02.13",
+   "name": "Dermatology",
+   "category": "P3.02",
+   "journals": 206,
+   "mean": 47.6,
+   "range_95": [
+    41.3,
+    54.1
+   ],
+   "Q1": 0.189
+  },
+  {
+   "discipline": "P3.03.07",
+   "name": "Occupational Health",
+   "category": "P3.03",
+   "journals": 52,
+   "mean": 47.3,
+   "range_95": [
+    38.2,
+    54.8
+   ],
+   "Q1": 0.173
+  },
+  {
+   "discipline": "P1.03.03",
+   "name": "Nuclear and Particle Physics",
+   "category": "P1.03",
+   "journals": 91,
+   "mean": 47.2,
+   "range_95": [
+    35.3,
+    55
+   ],
+   "Q1": 0.209
+  },
+  {
+   "discipline": "P3.02.15",
+   "name": "Otorhinolaryngology",
+   "category": "P3.02",
+   "journals": 145,
+   "mean": 46.9,
+   "range_95": [
+    41,
+    51.7
+   ],
+   "Q1": 0.221
+  },
+  {
+   "discipline": "P5.07.02",
+   "name": "Urban and Regional Planning",
+   "category": "P5.07",
+   "journals": 300,
+   "mean": 46.8,
+   "range_95": [
+    40.3,
+    52
+   ],
+   "Q1": 0.237
+  },
+  {
+   "discipline": "P2.07.01",
+   "name": "Environmental and Sanitary Engineering",
+   "category": "P2.07",
+   "journals": 100,
+   "mean": 46.6,
+   "range_95": [
+    39.9,
+    52.7
+   ],
+   "Q1": 0.22
+  },
+  {
+   "discipline": "P1.04.05",
+   "name": "Polymer Science",
+   "category": "P1.04",
+   "journals": 65,
+   "mean": 46.6,
+   "range_95": [
+    33.2,
+    55.6
+   ],
+   "Q1": 0.154
+  },
+  {
+   "discipline": "P6.03.01",
+   "name": "Philosophy and Ethics",
+   "category": "P6.03",
+   "journals": 688,
+   "mean": 46.4,
+   "range_95": [
+    42,
+    50.8
+   ],
+   "Q1": 0.195
+  },
+  {
+   "discipline": "P1.01.01",
+   "name": "Pure Mathematics",
+   "category": "P1.01",
+   "journals": 517,
+   "mean": 46.3,
+   "range_95": [
+    40.6,
+    50.3
+   ],
+   "Q1": 0.17
+  },
+  {
+   "discipline": "P2.11.02",
+   "name": "Industrial and Manufacturing Engineering",
+   "category": "P2.11",
+   "journals": 54,
+   "mean": 46,
+   "range_95": [
+    30.9,
+    61.6
+   ],
+   "Q1": 0.278
+  },
+  {
+   "discipline": "P3.02.14",
+   "name": "Ophthalmology",
+   "category": "P3.02",
+   "journals": 271,
+   "mean": 45.9,
+   "range_95": [
+    37.9,
+    52.4
+   ],
+   "Q1": 0.218
+  },
+  {
+   "discipline": "P1.06.07",
+   "name": "Ecology and Biodiversity",
+   "category": "P1.06",
+   "journals": 444,
+   "mean": 45.7,
+   "range_95": [
+    37.1,
+    54.1
+   ],
+   "Q1": 0.171
+  },
+  {
+   "discipline": "P2.03.03",
+   "name": "Aerospace Engineering",
+   "category": "P2.03",
+   "journals": 87,
+   "mean": 45.5,
+   "range_95": [
+    37.5,
+    53.9
+   ],
+   "Q1": 0.149
+  },
+  {
+   "discipline": "P3.02.19",
+   "name": "Dentistry",
+   "category": "P3.02",
+   "journals": 757,
+   "mean": 45.4,
+   "range_95": [
+    40.7,
+    49.9
+   ],
+   "Q1": 0.162
+  },
+  {
+   "discipline": "P2.02.01",
+   "name": "Electrical and Electronic Engineering",
+   "category": "P2.02",
+   "journals": 508,
+   "mean": 45.2,
+   "range_95": [
+    35.8,
+    53.2
+   ],
+   "Q1": 0.187
+  },
+  {
+   "discipline": "P5.08.02",
+   "name": "Library and Information Science",
+   "category": "P5.08",
+   "journals": 503,
+   "mean": 44.5,
+   "range_95": [
+    38.8,
+    49
+   ],
+   "Q1": 0.191
+  },
+  {
+   "discipline": "P3.03.06",
+   "name": "Sport Sciences and Rehabilitation",
+   "category": "P3.03",
+   "journals": 544,
+   "mean": 44.3,
+   "range_95": [
+    39.7,
+    48.2
+   ],
+   "Q1": 0.154
+  },
+  {
+   "discipline": "P6.01.01",
+   "name": "History",
+   "category": "P6.01",
+   "journals": 1272,
+   "mean": 44,
+   "range_95": [
+    40.9,
+    46.6
+   ],
+   "Q1": 0.159
+  },
+  {
+   "discipline": "P1.05.01",
+   "name": "Geology, Geochemistry and Geophysics",
+   "category": "P1.05",
+   "journals": 437,
+   "mean": 43.3,
+   "range_95": [
+    35.7,
+    50.3
+   ],
+   "Q1": 0.144
+  },
+  {
+   "discipline": "P5.01.01",
+   "name": "Clinical and Counselling Psychology",
+   "category": "P5.01",
+   "journals": 635,
+   "mean": 42.1,
+   "range_95": [
+    34.5,
+    48.8
+   ],
+   "Q1": 0.162
+  },
+  {
+   "discipline": "P2.05.01",
+   "name": "Metals and Metallurgy",
+   "category": "P2.05",
+   "journals": 250,
+   "mean": 41.6,
+   "range_95": [
+    31.2,
+    50.8
+   ],
+   "Q1": 0.144
+  },
+  {
+   "discipline": "P3.01.05",
+   "name": "Pharmacology and Toxicology",
+   "category": "P3.01",
+   "journals": 500,
+   "mean": 41.3,
+   "range_95": [
+    35.5,
+    46.4
+   ],
+   "Q1": 0.128
+  },
+  {
+   "discipline": "P5.04.02",
+   "name": "Anthropology and Ethnology",
+   "category": "P5.04",
+   "journals": 101,
+   "mean": 40.9,
+   "range_95": [
+    31.3,
+    49
+   ],
+   "Q1": 0.099
+  },
+  {
+   "discipline": "P1.06.06",
+   "name": "Zoology and Entomology",
+   "category": "P1.06",
+   "journals": 276,
+   "mean": 39.2,
+   "range_95": [
+    35.2,
+    43.9
+   ],
+   "Q1": 0.058
+  },
+  {
+   "discipline": "P3.02.21",
+   "name": "Complementary and Traditional Medicine",
+   "category": "P3.02",
+   "journals": 163,
+   "mean": 39,
+   "range_95": [
+    32.7,
+    45.1
+   ],
+   "Q1": 0.129
+  },
+  {
+   "discipline": "P1.06.05",
+   "name": "Plant Sciences and Botany",
+   "category": "P1.06",
+   "journals": 212,
+   "mean": 36.9,
+   "range_95": [
+    31.8,
+    41.9
+   ],
+   "Q1": 0.099
+  },
+  {
+   "discipline": "P6.02.02",
+   "name": "Literature",
+   "category": "P6.02",
+   "journals": 1668,
+   "mean": 34.8,
+   "range_95": [
+    33.1,
+    36.7
+   ],
+   "Q1": 0.05
+  }
+ ],
+ "categories": {
+  "P3.02": {
+   "name": "Clinical Medicine",
+   "journals": 8053,
+   "without_citations": 0.029,
+   "quartile_held_in_90_percent": 0.671,
+   "english": 0.865,
+   "difference_another_language": -28.2,
+   "median_self_share": 0.03
+  },
+  "P5.02": {
+   "name": "Economics and Business",
+   "journals": 7936,
+   "without_citations": 0.027,
+   "quartile_held_in_90_percent": 0.472,
+   "english": 0.722,
+   "difference_another_language": -15.5,
+   "median_self_share": 0.013
+  },
+  "P5.03": {
+   "name": "Educational Sciences",
+   "journals": 6339,
+   "without_citations": 0.03,
+   "quartile_held_in_90_percent": 0.476,
+   "english": 0.539,
+   "difference_another_language": -14.4,
+   "median_self_share": 0.019
+  },
+  "P6.02": {
+   "name": "Languages and Literature",
+   "journals": 4094,
+   "without_citations": 0.066,
+   "quartile_held_in_90_percent": 0.468,
+   "english": 0.649,
+   "difference_another_language": -18.8,
+   "median_self_share": 0.01
+  },
+  "P3.03": {
+   "name": "Health Sciences",
+   "journals": 3443,
+   "without_citations": 0.023,
+   "quartile_held_in_90_percent": 0.611,
+   "english": 0.694,
+   "difference_another_language": -23.1,
+   "median_self_share": 0.029
+  },
+  "P5.05": {
+   "name": "Law",
+   "journals": 3129,
+   "without_citations": 0.068,
+   "quartile_held_in_90_percent": 0.492,
+   "english": 0.536,
+   "difference_another_language": -15.8,
+   "median_self_share": 0
+  },
+  "P6.03": {
+   "name": "Philosophy, Ethics and Religion",
+   "journals": 2480,
+   "without_citations": 0.077,
+   "quartile_held_in_90_percent": 0.463,
+   "english": 0.604,
+   "difference_another_language": -16.6,
+   "median_self_share": 0
+  },
+  "P6.01": {
+   "name": "History and Archaeology",
+   "journals": 1745,
+   "without_citations": 0.079,
+   "quartile_held_in_90_percent": 0.416,
+   "english": 0.556,
+   "difference_another_language": -7.7,
+   "median_self_share": 0
+  },
+  "P4.01": {
+   "name": "Agriculture, Forestry and Fisheries",
+   "journals": 1635,
+   "without_citations": 0.022,
+   "quartile_held_in_90_percent": 0.507,
+   "english": 0.767,
+   "difference_another_language": -20.6,
+   "median_self_share": 0.031
+  },
+  "P5.06": {
+   "name": "Political Science",
+   "journals": 1568,
+   "without_citations": 0.036,
+   "quartile_held_in_90_percent": 0.497,
+   "english": 0.643,
+   "difference_another_language": -19.6,
+   "median_self_share": 0.021
+  },
+  "P1.06": {
+   "name": "Biological Sciences",
+   "journals": 1476,
+   "without_citations": 0.005,
+   "quartile_held_in_90_percent": 0.678,
+   "english": 0.895,
+   "difference_another_language": -32.7,
+   "median_self_share": 0.053
+  },
+  "P1.02": {
+   "name": "Computer and Information Sciences",
+   "journals": 1473,
+   "without_citations": 0.034,
+   "quartile_held_in_90_percent": 0.555,
+   "english": 0.877,
+   "difference_another_language": -21,
+   "median_self_share": 0.027
+  },
+  "P6.04": {
+   "name": "Arts",
+   "journals": 1309,
+   "without_citations": 0.079,
+   "quartile_held_in_90_percent": 0.364,
+   "english": 0.587,
+   "difference_another_language": -15.1,
+   "median_self_share": 0
+  },
+  "P5.01": {
+   "name": "Psychology",
+   "journals": 1301,
+   "without_citations": 0.025,
+   "quartile_held_in_90_percent": 0.652,
+   "english": 0.686,
+   "difference_another_language": -30.3,
+   "median_self_share": 0.038
+  },
+  "P1.01": {
+   "name": "Mathematics",
+   "journals": 1210,
+   "without_citations": 0.007,
+   "quartile_held_in_90_percent": 0.595,
+   "english": 0.945,
+   "difference_another_language": -21.5,
+   "median_self_share": 0.045
+  },
+  "P5.08": {
+   "name": "Media and Communications",
+   "journals": 1076,
+   "without_citations": 0.035,
+   "quartile_held_in_90_percent": 0.489,
+   "english": 0.581,
+   "difference_another_language": -17.7,
+   "median_self_share": 0.029
+  },
+  "P1.05": {
+   "name": "Earth and Related Environmental Sciences",
+   "journals": 1023,
+   "without_citations": 0.015,
+   "quartile_held_in_90_percent": 0.686,
+   "english": 0.857,
+   "difference_another_language": -34.5,
+   "median_self_share": 0.064
+  },
+  "P5.07": {
+   "name": "Social and Economic Geography",
+   "journals": 808,
+   "without_citations": 0.014,
+   "quartile_held_in_90_percent": 0.53,
+   "english": 0.559,
+   "difference_another_language": -24,
+   "median_self_share": 0.038
+  },
+  "P5.04": {
+   "name": "Sociology",
+   "journals": 797,
+   "without_citations": 0.016,
+   "quartile_held_in_90_percent": 0.587,
+   "english": 0.649,
+   "difference_another_language": -30.1,
+   "median_self_share": 0.048
+  },
+  "P2.02": {
+   "name": "Electrical, Electronic and Information Engineering",
+   "journals": 762,
+   "without_citations": 0.025,
+   "quartile_held_in_90_percent": 0.699,
+   "english": 0.839,
+   "difference_another_language": -28.7,
+   "median_self_share": 0.066
+  },
+  "P3.01": {
+   "name": "Basic Medicine",
+   "journals": 706,
+   "without_citations": 0.011,
+   "quartile_held_in_90_percent": 0.686,
+   "english": 0.904,
+   "difference_another_language": -33.3,
+   "median_self_share": 0.023
+  },
+  "P2.07": {
+   "name": "Environmental Engineering",
+   "journals": 617,
+   "without_citations": 0.018,
+   "quartile_held_in_90_percent": 0.724,
+   "english": 0.82,
+   "difference_another_language": -28.8,
+   "median_self_share": 0.049
+  },
+  "P2.03": {
+   "name": "Mechanical Engineering",
+   "journals": 566,
+   "without_citations": 0.016,
+   "quartile_held_in_90_percent": 0.705,
+   "english": 0.908,
+   "difference_another_language": -39.2,
+   "median_self_share": 0.095
+  },
+  "P1.04": {
+   "name": "Chemical Sciences",
+   "journals": 559,
+   "without_citations": 0.011,
+   "quartile_held_in_90_percent": 0.789,
+   "english": 0.952,
+   "difference_another_language": -46.4,
+   "median_self_share": 0.052
+  },
+  "P2.01": {
+   "name": "Civil Engineering",
+   "journals": 533,
+   "without_citations": 0.026,
+   "quartile_held_in_90_percent": 0.582,
+   "english": 0.739,
+   "difference_another_language": -31.1,
+   "median_self_share": 0.047
+  },
+  "P2.05": {
+   "name": "Materials Engineering",
+   "journals": 532,
+   "without_citations": 0.008,
+   "quartile_held_in_90_percent": 0.748,
+   "english": 0.929,
+   "difference_another_language": -38.2,
+   "median_self_share": 0.059
+  },
+  "P1.03": {
+   "name": "Physical Sciences",
+   "journals": 463,
+   "without_citations": 0.015,
+   "quartile_held_in_90_percent": 0.76,
+   "english": 0.946,
+   "difference_another_language": -37.1,
+   "median_self_share": 0.082
+  },
+  "P2.11": {
+   "name": "Other Engineering and Technologies",
+   "journals": 458,
+   "without_citations": 0.02,
+   "quartile_held_in_90_percent": 0.627,
+   "english": 0.799,
+   "difference_another_language": -26.4,
+   "median_self_share": 0.025
+  },
+  "P4.02": {
+   "name": "Animal and Dairy Science",
+   "journals": 236,
+   "without_citations": 0.017,
+   "quartile_held_in_90_percent": 0.564,
+   "english": 0.716,
+   "difference_another_language": -23.2,
+   "median_self_share": 0.046
+  },
+  "P4.03": {
+   "name": "Veterinary Science",
+   "journals": 105,
+   "without_citations": 0.019,
+   "quartile_held_in_90_percent": 0.705,
+   "english": 0.771,
+   "difference_another_language": -39,
+   "median_self_share": 0.062
+  }
+ }
+}

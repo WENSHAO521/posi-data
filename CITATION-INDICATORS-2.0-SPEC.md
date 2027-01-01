@@ -156,6 +156,12 @@ be called a 95% confidence interval.
 - An interval that holds its stated share in small journals.
 - How a journal can be shown its kind of DOI, so that it can register DOIs that do not
   exist.
+- Missing reference lists. By kind of DOI, citations of journals with Crossref DOIs are
+  found; by language and region not equally: 42% of the known ones for journals in
+  Indonesian and 53% for English-language journals in South-East Asia, against 90% in
+  Western Europe ([phase 7](audits/next-generation-phase-7-2027-01/README.md)). Proposed:
+  get the lists, measure recall by language and region with every graph, and bring nothing
+  into force while a group of 300 citations or more stays under the limit of § 5.
 - Independent review.
 
 ## 8. Not covered

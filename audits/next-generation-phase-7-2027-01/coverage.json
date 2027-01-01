@@ -1,0 +1,1052 @@
+{
+ "all": {
+  "active": 118601,
+  "ranked_in_2026": 0.422,
+  "ranked_now": 0.476,
+  "ranked_or_with_a_quartile_now": 0.615,
+  "lost_for_observability": 0.126,
+  "lost_for_few_items": 0.117,
+  "lost_for_subject": 0.278
+ },
+ "dimensions": {
+  "region": {
+   "South-East Asia": {
+    "active": 27759,
+    "ranked_in_2026": 0.384,
+    "ranked_now": 0.417,
+    "ranked_or_with_a_quartile_now": 0.566,
+    "lost_for_observability": 0.201,
+    "lost_for_few_items": 0.065,
+    "lost_for_subject": 0.315
+   },
+   "Northern, Southern and Western Europe": {
+    "active": 23041,
+    "ranked_in_2026": 0.581,
+    "ranked_now": 0.59,
+    "ranked_or_with_a_quartile_now": 0.745,
+    "lost_for_observability": 0.067,
+    "lost_for_few_items": 0.068,
+    "lost_for_subject": 0.272
+   },
+   "North America": {
+    "active": 14450,
+    "ranked_in_2026": 0.518,
+    "ranked_now": 0.516,
+    "ranked_or_with_a_quartile_now": 0.648,
+    "lost_for_observability": 0.057,
+    "lost_for_few_items": 0.162,
+    "lost_for_subject": 0.262
+   },
+   "unknown": {
+    "active": 12089,
+    "ranked_in_2026": 0.26,
+    "ranked_now": 0.373,
+    "ranked_or_with_a_quartile_now": 0.546,
+    "lost_for_observability": 0.079,
+    "lost_for_few_items": 0.246,
+    "lost_for_subject": 0.301
+   },
+   "Latin America and Caribbean": {
+    "active": 10037,
+    "ranked_in_2026": 0.362,
+    "ranked_now": 0.437,
+    "ranked_or_with_a_quartile_now": 0.547,
+    "lost_for_observability": 0.245,
+    "lost_for_few_items": 0.069,
+    "lost_for_subject": 0.247
+   },
+   "Eastern Europe": {
+    "active": 9418,
+    "ranked_in_2026": 0.413,
+    "ranked_now": 0.607,
+    "ranked_or_with_a_quartile_now": 0.742,
+    "lost_for_observability": 0.056,
+    "lost_for_few_items": 0.051,
+    "lost_for_subject": 0.282
+   },
+   "South Asia": {
+    "active": 7157,
+    "ranked_in_2026": 0.412,
+    "ranked_now": 0.421,
+    "ranked_or_with_a_quartile_now": 0.524,
+    "lost_for_observability": 0.154,
+    "lost_for_few_items": 0.159,
+    "lost_for_subject": 0.264
+   },
+   "East Asia": {
+    "active": 5960,
+    "ranked_in_2026": 0.31,
+    "ranked_now": 0.375,
+    "ranked_or_with_a_quartile_now": 0.478,
+    "lost_for_observability": 0.112,
+    "lost_for_few_items": 0.312,
+    "lost_for_subject": 0.199
+   },
+   "West Asia": {
+    "active": 3679,
+    "ranked_in_2026": 0.398,
+    "ranked_now": 0.514,
+    "ranked_or_with_a_quartile_now": 0.631,
+    "lost_for_observability": 0.09,
+    "lost_for_few_items": 0.084,
+    "lost_for_subject": 0.31
+   },
+   "Africa": {
+    "active": 3659,
+    "ranked_in_2026": 0.289,
+    "ranked_now": 0.379,
+    "ranked_or_with_a_quartile_now": 0.502,
+    "lost_for_observability": 0.212,
+    "lost_for_few_items": 0.15,
+    "lost_for_subject": 0.256
+   },
+   "Oceania": {
+    "active": 895,
+    "ranked_in_2026": 0.525,
+    "ranked_now": 0.54,
+    "ranked_or_with_a_quartile_now": 0.642,
+    "lost_for_observability": 0.038,
+    "lost_for_few_items": 0.191,
+    "lost_for_subject": 0.23
+   },
+   "Central Asia": {
+    "active": 457,
+    "ranked_in_2026": 0.214,
+    "ranked_now": 0.403,
+    "ranked_or_with_a_quartile_now": 0.523,
+    "lost_for_observability": 0.287,
+    "lost_for_few_items": 0.077,
+    "lost_for_subject": 0.223
+   }
+  },
+  "country": {
+   "ID": {
+    "active": 24624,
+    "ranked_in_2026": 0.396,
+    "ranked_now": 0.435,
+    "ranked_or_with_a_quartile_now": 0.59,
+    "lost_for_observability": 0.174,
+    "lost_for_few_items": 0.064,
+    "lost_for_subject": 0.326
+   },
+   "US": {
+    "active": 13305,
+    "ranked_in_2026": 0.522,
+    "ranked_now": 0.514,
+    "ranked_or_with_a_quartile_now": 0.646,
+    "lost_for_observability": 0.055,
+    "lost_for_few_items": 0.167,
+    "lost_for_subject": 0.26
+   },
+   "other": {
+    "active": 13138,
+    "ranked_in_2026": 0.385,
+    "ranked_now": 0.46,
+    "ranked_or_with_a_quartile_now": 0.591,
+    "lost_for_observability": 0.154,
+    "lost_for_few_items": 0.11,
+    "lost_for_subject": 0.274
+   },
+   "unknown": {
+    "active": 12089,
+    "ranked_in_2026": 0.26,
+    "ranked_now": 0.373,
+    "ranked_or_with_a_quartile_now": 0.546,
+    "lost_for_observability": 0.079,
+    "lost_for_few_items": 0.246,
+    "lost_for_subject": 0.301
+   },
+   "GB": {
+    "active": 7796,
+    "ranked_in_2026": 0.665,
+    "ranked_now": 0.635,
+    "ranked_or_with_a_quartile_now": 0.81,
+    "lost_for_observability": 0.013,
+    "lost_for_few_items": 0.059,
+    "lost_for_subject": 0.288
+   },
+   "BR": {
+    "active": 4789,
+    "ranked_in_2026": 0.403,
+    "ranked_now": 0.467,
+    "ranked_or_with_a_quartile_now": 0.578,
+    "lost_for_observability": 0.227,
+    "lost_for_few_items": 0.064,
+    "lost_for_subject": 0.24
+   },
+   "IN": {
+    "active": 3861,
+    "ranked_in_2026": 0.454,
+    "ranked_now": 0.433,
+    "ranked_or_with_a_quartile_now": 0.529,
+    "lost_for_observability": 0.145,
+    "lost_for_few_items": 0.175,
+    "lost_for_subject": 0.244
+   },
+   "RU": {
+    "active": 3251,
+    "ranked_in_2026": 0.358,
+    "ranked_now": 0.605,
+    "ranked_or_with_a_quartile_now": 0.768,
+    "lost_for_observability": 0.03,
+    "lost_for_few_items": 0.034,
+    "lost_for_subject": 0.329
+   },
+   "NL": {
+    "active": 2770,
+    "ranked_in_2026": 0.738,
+    "ranked_now": 0.616,
+    "ranked_or_with_a_quartile_now": 0.803,
+    "lost_for_observability": 0.018,
+    "lost_for_few_items": 0.054,
+    "lost_for_subject": 0.307
+   },
+   "DE": {
+    "active": 2686,
+    "ranked_in_2026": 0.552,
+    "ranked_now": 0.583,
+    "ranked_or_with_a_quartile_now": 0.725,
+    "lost_for_observability": 0.105,
+    "lost_for_few_items": 0.066,
+    "lost_for_subject": 0.243
+   },
+   "JP": {
+    "active": 2393,
+    "ranked_in_2026": 0.233,
+    "ranked_now": 0.244,
+    "ranked_or_with_a_quartile_now": 0.308,
+    "lost_for_observability": 0.19,
+    "lost_for_few_items": 0.431,
+    "lost_for_subject": 0.132
+   },
+   "TR": {
+    "active": 2385,
+    "ranked_in_2026": 0.418,
+    "ranked_now": 0.548,
+    "ranked_or_with_a_quartile_now": 0.639,
+    "lost_for_observability": 0.087,
+    "lost_for_few_items": 0.068,
+    "lost_for_subject": 0.296
+   },
+   "ES": {
+    "active": 2075,
+    "ranked_in_2026": 0.499,
+    "ranked_now": 0.577,
+    "ranked_or_with_a_quartile_now": 0.685,
+    "lost_for_observability": 0.141,
+    "lost_for_few_items": 0.066,
+    "lost_for_subject": 0.215
+   },
+   "UA": {
+    "active": 1940,
+    "ranked_in_2026": 0.382,
+    "ranked_now": 0.665,
+    "ranked_or_with_a_quartile_now": 0.778,
+    "lost_for_observability": 0.049,
+    "lost_for_few_items": 0.032,
+    "lost_for_subject": 0.246
+   },
+   "PL": {
+    "active": 1862,
+    "ranked_in_2026": 0.447,
+    "ranked_now": 0.594,
+    "ranked_or_with_a_quartile_now": 0.724,
+    "lost_for_observability": 0.054,
+    "lost_for_few_items": 0.07,
+    "lost_for_subject": 0.279
+   },
+   "KR": {
+    "active": 1761,
+    "ranked_in_2026": 0.378,
+    "ranked_now": 0.545,
+    "ranked_or_with_a_quartile_now": 0.7,
+    "lost_for_observability": 0.051,
+    "lost_for_few_items": 0.12,
+    "lost_for_subject": 0.279
+   },
+   "FR": {
+    "active": 1637,
+    "ranked_in_2026": 0.469,
+    "ranked_now": 0.587,
+    "ranked_or_with_a_quartile_now": 0.757,
+    "lost_for_observability": 0.033,
+    "lost_for_few_items": 0.056,
+    "lost_for_subject": 0.319
+   },
+   "CH": {
+    "active": 1307,
+    "ranked_in_2026": 0.693,
+    "ranked_now": 0.594,
+    "ranked_or_with_a_quartile_now": 0.793,
+    "lost_for_observability": 0.012,
+    "lost_for_few_items": 0.058,
+    "lost_for_subject": 0.333
+   },
+   "PK": {
+    "active": 1256,
+    "ranked_in_2026": 0.377,
+    "ranked_now": 0.365,
+    "ranked_or_with_a_quartile_now": 0.453,
+    "lost_for_observability": 0.263,
+    "lost_for_few_items": 0.143,
+    "lost_for_subject": 0.227
+   },
+   "CN": {
+    "active": 1217,
+    "ranked_in_2026": 0.331,
+    "ranked_now": 0.335,
+    "ranked_or_with_a_quartile_now": 0.438,
+    "lost_for_observability": 0.076,
+    "lost_for_few_items": 0.379,
+    "lost_for_subject": 0.208
+   },
+   "CA": {
+    "active": 1144,
+    "ranked_in_2026": 0.462,
+    "ranked_now": 0.535,
+    "ranked_or_with_a_quartile_now": 0.677,
+    "lost_for_observability": 0.08,
+    "lost_for_few_items": 0.1,
+    "lost_for_subject": 0.285
+   },
+   "TH": {
+    "active": 1137,
+    "ranked_in_2026": 0.054,
+    "ranked_now": 0.037,
+    "ranked_or_with_a_quartile_now": 0.058,
+    "lost_for_observability": 0.882,
+    "lost_for_few_items": 0.028,
+    "lost_for_subject": 0.052
+   },
+   "IT": {
+    "active": 1109,
+    "ranked_in_2026": 0.329,
+    "ranked_now": 0.432,
+    "ranked_or_with_a_quartile_now": 0.512,
+    "lost_for_observability": 0.294,
+    "lost_for_few_items": 0.11,
+    "lost_for_subject": 0.161
+   },
+   "IR": {
+    "active": 1087,
+    "ranked_in_2026": 0.277,
+    "ranked_now": 0.415,
+    "ranked_or_with_a_quartile_now": 0.536,
+    "lost_for_observability": 0.155,
+    "lost_for_few_items": 0.154,
+    "lost_for_subject": 0.274
+   },
+   "CO": {
+    "active": 1004,
+    "ranked_in_2026": 0.361,
+    "ranked_now": 0.461,
+    "ranked_or_with_a_quartile_now": 0.566,
+    "lost_for_observability": 0.191,
+    "lost_for_few_items": 0.079,
+    "lost_for_subject": 0.267
+   },
+   "EG": {
+    "active": 990,
+    "ranked_in_2026": 0.331,
+    "ranked_now": 0.604,
+    "ranked_or_with_a_quartile_now": 0.772,
+    "lost_for_observability": 0.015,
+    "lost_for_few_items": 0.056,
+    "lost_for_subject": 0.32
+   },
+   "NG": {
+    "active": 956,
+    "ranked_in_2026": 0.225,
+    "ranked_now": 0.178,
+    "ranked_or_with_a_quartile_now": 0.255,
+    "lost_for_observability": 0.376,
+    "lost_for_few_items": 0.24,
+    "lost_for_subject": 0.204
+   },
+   "MX": {
+    "active": 867,
+    "ranked_in_2026": 0.383,
+    "ranked_now": 0.468,
+    "ranked_or_with_a_quartile_now": 0.561,
+    "lost_for_observability": 0.205,
+    "lost_for_few_items": 0.061,
+    "lost_for_subject": 0.261
+   },
+   "AR": {
+    "active": 841,
+    "ranked_in_2026": 0.303,
+    "ranked_now": 0.348,
+    "ranked_or_with_a_quartile_now": 0.43,
+    "lost_for_observability": 0.413,
+    "lost_for_few_items": 0.075,
+    "lost_for_subject": 0.164
+   },
+   "RO": {
+    "active": 791,
+    "ranked_in_2026": 0.509,
+    "ranked_now": 0.599,
+    "ranked_or_with_a_quartile_now": 0.692,
+    "lost_for_observability": 0.091,
+    "lost_for_few_items": 0.094,
+    "lost_for_subject": 0.214
+   },
+   "MY": {
+    "active": 756,
+    "ranked_in_2026": 0.43,
+    "ranked_now": 0.421,
+    "ranked_or_with_a_quartile_now": 0.521,
+    "lost_for_observability": 0.198,
+    "lost_for_few_items": 0.063,
+    "lost_for_subject": 0.316
+   },
+   "SG": {
+    "active": 627,
+    "ranked_in_2026": 0.464,
+    "ranked_now": 0.498,
+    "ranked_or_with_a_quartile_now": 0.644,
+    "lost_for_observability": 0.04,
+    "lost_for_few_items": 0.123,
+    "lost_for_subject": 0.335
+   },
+   "AU": {
+    "active": 618,
+    "ranked_in_2026": 0.49,
+    "ranked_now": 0.497,
+    "ranked_or_with_a_quartile_now": 0.591,
+    "lost_for_observability": 0.047,
+    "lost_for_few_items": 0.235,
+    "lost_for_subject": 0.22
+   },
+   "PE": {
+    "active": 532,
+    "ranked_in_2026": 0.333,
+    "ranked_now": 0.476,
+    "ranked_or_with_a_quartile_now": 0.639,
+    "lost_for_observability": 0.086,
+    "lost_for_few_items": 0.062,
+    "lost_for_subject": 0.372
+   }
+  },
+  "language": {
+   "en": {
+    "active": 80470,
+    "ranked_in_2026": 0.476,
+    "ranked_now": 0.5,
+    "ranked_or_with_a_quartile_now": 0.637,
+    "lost_for_observability": 0.099,
+    "lost_for_few_items": 0.116,
+    "lost_for_subject": 0.282
+   },
+   "id": {
+    "active": 10351,
+    "ranked_in_2026": 0.395,
+    "ranked_now": 0.44,
+    "ranked_or_with_a_quartile_now": 0.622,
+    "lost_for_observability": 0.108,
+    "lost_for_few_items": 0.062,
+    "lost_for_subject": 0.389
+   },
+   "es": {
+    "active": 6714,
+    "ranked_in_2026": 0.356,
+    "ranked_now": 0.444,
+    "ranked_or_with_a_quartile_now": 0.549,
+    "lost_for_observability": 0.239,
+    "lost_for_few_items": 0.079,
+    "lost_for_subject": 0.236
+   },
+   "pt": {
+    "active": 4707,
+    "ranked_in_2026": 0.367,
+    "ranked_now": 0.441,
+    "ranked_or_with_a_quartile_now": 0.56,
+    "lost_for_observability": 0.243,
+    "lost_for_few_items": 0.074,
+    "lost_for_subject": 0.24
+   },
+   "other": {
+    "active": 2380,
+    "ranked_in_2026": 0.318,
+    "ranked_now": 0.442,
+    "ranked_or_with_a_quartile_now": 0.588,
+    "lost_for_observability": 0.2,
+    "lost_for_few_items": 0.137,
+    "lost_for_subject": 0.219
+   },
+   "fr": {
+    "active": 1986,
+    "ranked_in_2026": 0.378,
+    "ranked_now": 0.536,
+    "ranked_or_with_a_quartile_now": 0.697,
+    "lost_for_observability": 0.092,
+    "lost_for_few_items": 0.082,
+    "lost_for_subject": 0.288
+   },
+   "tr": {
+    "active": 1658,
+    "ranked_in_2026": 0.309,
+    "ranked_now": 0.51,
+    "ranked_or_with_a_quartile_now": 0.613,
+    "lost_for_observability": 0.084,
+    "lost_for_few_items": 0.079,
+    "lost_for_subject": 0.328
+   },
+   "ja": {
+    "active": 1550,
+    "ranked_in_2026": 0.006,
+    "ranked_now": 0.026,
+    "ranked_or_with_a_quartile_now": 0.043,
+    "lost_for_observability": 0.288,
+    "lost_for_few_items": 0.665,
+    "lost_for_subject": 0.021
+   },
+   "de": {
+    "active": 1474,
+    "ranked_in_2026": 0.456,
+    "ranked_now": 0.555,
+    "ranked_or_with_a_quartile_now": 0.708,
+    "lost_for_observability": 0.128,
+    "lost_for_few_items": 0.102,
+    "lost_for_subject": 0.215
+   },
+   "unknown": {
+    "active": 1428,
+    "ranked_in_2026": 0.192,
+    "ranked_now": 0.306,
+    "ranked_or_with_a_quartile_now": 0.541,
+    "lost_for_observability": 0.018,
+    "lost_for_few_items": 0.412,
+    "lost_for_subject": 0.263
+   },
+   "ru": {
+    "active": 1252,
+    "ranked_in_2026": 0.167,
+    "ranked_now": 0.508,
+    "ranked_or_with_a_quartile_now": 0.709,
+    "lost_for_observability": 0.102,
+    "lost_for_few_items": 0.079,
+    "lost_for_subject": 0.308
+   },
+   "ar": {
+    "active": 1024,
+    "ranked_in_2026": 0.044,
+    "ranked_now": 0.535,
+    "ranked_or_with_a_quartile_now": 0.764,
+    "lost_for_observability": 0.146,
+    "lost_for_few_items": 0.066,
+    "lost_for_subject": 0.248
+   },
+   "th": {
+    "active": 858,
+    "ranked_in_2026": 0.01,
+    "ranked_now": 0.008,
+    "ranked_or_with_a_quartile_now": 0.024,
+    "lost_for_observability": 0.945,
+    "lost_for_few_items": 0.029,
+    "lost_for_subject": 0.017
+   },
+   "pl": {
+    "active": 658,
+    "ranked_in_2026": 0.325,
+    "ranked_now": 0.55,
+    "ranked_or_with_a_quartile_now": 0.701,
+    "lost_for_observability": 0.099,
+    "lost_for_few_items": 0.076,
+    "lost_for_subject": 0.275
+   },
+   "uk": {
+    "active": 637,
+    "ranked_in_2026": 0.082,
+    "ranked_now": 0.603,
+    "ranked_or_with_a_quartile_now": 0.733,
+    "lost_for_observability": 0.105,
+    "lost_for_few_items": 0.038,
+    "lost_for_subject": 0.246
+   },
+   "zh": {
+    "active": 501,
+    "ranked_in_2026": 0.056,
+    "ranked_now": 0.277,
+    "ranked_or_with_a_quartile_now": 0.413,
+    "lost_for_observability": 0.132,
+    "lost_for_few_items": 0.399,
+    "lost_for_subject": 0.192
+   },
+   "it": {
+    "active": 480,
+    "ranked_in_2026": 0.2,
+    "ranked_now": 0.369,
+    "ranked_or_with_a_quartile_now": 0.471,
+    "lost_for_observability": 0.383,
+    "lost_for_few_items": 0.108,
+    "lost_for_subject": 0.14
+   },
+   "fa": {
+    "active": 473,
+    "ranked_in_2026": 0.008,
+    "ranked_now": 0.182,
+    "ranked_or_with_a_quartile_now": 0.326,
+    "lost_for_observability": 0.395,
+    "lost_for_few_items": 0.256,
+    "lost_for_subject": 0.167
+   }
+  },
+  "publisher_journals": {
+   "1": {
+    "active": 16183,
+    "ranked_in_2026": 0.39,
+    "ranked_now": 0.483,
+    "ranked_or_with_a_quartile_now": 0.629,
+    "lost_for_observability": 0.108,
+    "lost_for_few_items": 0.116,
+    "lost_for_subject": 0.291
+   },
+   "10 to 99": {
+    "active": 41574,
+    "ranked_in_2026": 0.412,
+    "ranked_now": 0.485,
+    "ranked_or_with_a_quartile_now": 0.619,
+    "lost_for_observability": 0.114,
+    "lost_for_few_items": 0.112,
+    "lost_for_subject": 0.287
+   },
+   "2 to 9": {
+    "active": 26121,
+    "ranked_in_2026": 0.349,
+    "ranked_now": 0.43,
+    "ranked_or_with_a_quartile_now": 0.58,
+    "lost_for_observability": 0.148,
+    "lost_for_few_items": 0.118,
+    "lost_for_subject": 0.302
+   },
+   "100 to 999": {
+    "active": 16965,
+    "ranked_in_2026": 0.524,
+    "ranked_now": 0.564,
+    "ranked_or_with_a_quartile_now": 0.706,
+    "lost_for_observability": 0.05,
+    "lost_for_few_items": 0.09,
+    "lost_for_subject": 0.293
+   },
+   "1,000 or more": {
+    "active": 11103,
+    "ranked_in_2026": 0.777,
+    "ranked_now": 0.667,
+    "ranked_or_with_a_quartile_now": 0.857,
+    "lost_for_observability": 0.004,
+    "lost_for_few_items": 0.02,
+    "lost_for_subject": 0.304
+   },
+   "unknown": {
+    "active": 6655,
+    "ranked_in_2026": 0.002,
+    "ranked_now": 0.037,
+    "ranked_or_with_a_quartile_now": 0.055,
+    "lost_for_observability": 0.554,
+    "lost_for_few_items": 0.382,
+    "lost_for_subject": 0.027
+   }
+  },
+  "items": {
+   "50 to 199": {
+    "active": 46853,
+    "ranked_in_2026": 0.541,
+    "ranked_now": 0.571,
+    "ranked_or_with_a_quartile_now": 0.707,
+    "lost_for_observability": 0.125,
+    "lost_for_few_items": 0,
+    "lost_for_subject": 0.302
+   },
+   "20 to 49": {
+    "active": 26017,
+    "ranked_in_2026": 0.366,
+    "ranked_now": 0.489,
+    "ranked_or_with_a_quartile_now": 0.655,
+    "lost_for_observability": 0.182,
+    "lost_for_few_items": 0,
+    "lost_for_subject": 0.327
+   },
+   "200 to 999": {
+    "active": 17610,
+    "ranked_in_2026": 0.629,
+    "ranked_now": 0.623,
+    "ranked_or_with_a_quartile_now": 0.77,
+    "lost_for_observability": 0.085,
+    "lost_for_few_items": 0,
+    "lost_for_subject": 0.288
+   },
+   "1 to 9": {
+    "active": 13924,
+    "ranked_in_2026": 0.03,
+    "ranked_now": 0,
+    "ranked_or_with_a_quartile_now": 0,
+    "lost_for_observability": 0,
+    "lost_for_few_items": 1,
+    "lost_for_subject": 0
+   },
+   "10 to 19": {
+    "active": 10956,
+    "ranked_in_2026": 0.117,
+    "ranked_now": 0.362,
+    "ranked_or_with_a_quartile_now": 0.604,
+    "lost_for_observability": 0.235,
+    "lost_for_few_items": 0,
+    "lost_for_subject": 0.4
+   },
+   "1,000 or more": {
+    "active": 3241,
+    "ranked_in_2026": 0.756,
+    "ranked_now": 0.625,
+    "ranked_or_with_a_quartile_now": 0.79,
+    "lost_for_observability": 0.071,
+    "lost_for_few_items": 0,
+    "lost_for_subject": 0.295
+   }
+  },
+  "access": {
+   "not known as open access": {
+    "active": 54216,
+    "ranked_in_2026": 0.415,
+    "ranked_now": 0.48,
+    "ranked_or_with_a_quartile_now": 0.64,
+    "lost_for_observability": 0.07,
+    "lost_for_few_items": 0.163,
+    "lost_for_subject": 0.284
+   },
+   "open access, not in DOAJ": {
+    "active": 42723,
+    "ranked_in_2026": 0.361,
+    "ranked_now": 0.408,
+    "ranked_or_with_a_quartile_now": 0.525,
+    "lost_for_observability": 0.225,
+    "lost_for_few_items": 0.101,
+    "lost_for_subject": 0.264
+   },
+   "in DOAJ": {
+    "active": 21643,
+    "ranked_in_2026": 0.562,
+    "ranked_now": 0.599,
+    "ranked_or_with_a_quartile_now": 0.729,
+    "lost_for_observability": 0.07,
+    "lost_for_few_items": 0.037,
+    "lost_for_subject": 0.292
+   },
+   "unknown": {
+    "active": 19,
+    "ranked_in_2026": 0.263,
+    "ranked_now": 0,
+    "ranked_or_with_a_quartile_now": 0,
+    "lost_for_observability": 0.211,
+    "lost_for_few_items": 0.263,
+    "lost_for_subject": 0.526
+   }
+  },
+  "doi": {
+   "Crossref": {
+    "active": 99557,
+    "ranked_in_2026": 0.494,
+    "ranked_now": 0.562,
+    "ranked_or_with_a_quartile_now": 0.725,
+    "lost_for_observability": 0.022,
+    "lost_for_few_items": 0.085,
+    "lost_for_subject": 0.328
+   },
+   "mostly without DOI": {
+    "active": 12983,
+    "ranked_in_2026": 0.043,
+    "ranked_now": 0.002,
+    "ranked_or_with_a_quartile_now": 0.004,
+    "lost_for_observability": 0.721,
+    "lost_for_few_items": 0.274,
+    "lost_for_subject": 0.003
+   },
+   "other agency": {
+    "active": 5827,
+    "ranked_in_2026": 0.051,
+    "ranked_now": 0.083,
+    "ranked_or_with_a_quartile_now": 0.112,
+    "lost_for_observability": 0.539,
+    "lost_for_few_items": 0.327,
+    "lost_for_subject": 0.05
+   },
+   "mixed": {
+    "active": 234,
+    "ranked_in_2026": 0.214,
+    "ranked_now": 0.013,
+    "ranked_or_with_a_quartile_now": 0.021,
+    "lost_for_observability": 0.957,
+    "lost_for_few_items": 0.021,
+    "lost_for_subject": 0.009
+   }
+  },
+  "domain": {
+   "P5": {
+    "active": 41778,
+    "ranked_in_2026": 0.439,
+    "ranked_now": 0.549,
+    "ranked_or_with_a_quartile_now": 0.662,
+    "lost_for_observability": 0.157,
+    "lost_for_few_items": 0.099,
+    "lost_for_subject": 0.194
+   },
+   "P3": {
+    "active": 22560,
+    "ranked_in_2026": 0.533,
+    "ranked_now": 0.541,
+    "ranked_or_with_a_quartile_now": 0.666,
+    "lost_for_observability": 0.094,
+    "lost_for_few_items": 0.127,
+    "lost_for_subject": 0.235
+   },
+   "P6": {
+    "active": 17622,
+    "ranked_in_2026": 0.314,
+    "ranked_now": 0.546,
+    "ranked_or_with_a_quartile_now": 0.672,
+    "lost_for_observability": 0.14,
+    "lost_for_few_items": 0.095,
+    "lost_for_subject": 0.215
+   },
+   "none": {
+    "active": 13506,
+    "ranked_in_2026": 0.167,
+    "ranked_now": 0,
+    "ranked_or_with_a_quartile_now": 0.263,
+    "lost_for_observability": 0.15,
+    "lost_for_few_items": 0.177,
+    "lost_for_subject": 0.671
+   },
+   "P1": {
+    "active": 11599,
+    "ranked_in_2026": 0.592,
+    "ranked_now": 0.535,
+    "ranked_or_with_a_quartile_now": 0.668,
+    "lost_for_observability": 0.067,
+    "lost_for_few_items": 0.127,
+    "lost_for_subject": 0.268
+   },
+   "P2": {
+    "active": 7538,
+    "ranked_in_2026": 0.457,
+    "ranked_now": 0.46,
+    "ranked_or_with_a_quartile_now": 0.615,
+    "lost_for_observability": 0.072,
+    "lost_for_few_items": 0.128,
+    "lost_for_subject": 0.333
+   },
+   "P4": {
+    "active": 3998,
+    "ranked_in_2026": 0.411,
+    "ranked_now": 0.494,
+    "ranked_or_with_a_quartile_now": 0.612,
+    "lost_for_observability": 0.11,
+    "lost_for_few_items": 0.107,
+    "lost_for_subject": 0.287
+   }
+  }
+ },
+ "certain_subject_among_journals_with_a_value": {
+  "region": {
+   "South-East Asia": {
+    "journals": 20347,
+    "certain": 0.57
+   },
+   "Northern, Southern and Western Europe": {
+    "journals": 19871,
+    "certain": 0.685
+   },
+   "North America": {
+    "journals": 11232,
+    "certain": 0.664
+   },
+   "Eastern Europe": {
+    "journals": 8378,
+    "certain": 0.683
+   },
+   "unknown": {
+    "journals": 8147,
+    "certain": 0.554
+   },
+   "Latin America and Caribbean": {
+    "journals": 6865,
+    "certain": 0.639
+   },
+   "South Asia": {
+    "journals": 4903,
+    "certain": 0.615
+   },
+   "East Asia": {
+    "journals": 3425,
+    "certain": 0.654
+   },
+   "West Asia": {
+    "journals": 3031,
+    "certain": 0.624
+   },
+   "Africa": {
+    "journals": 2325,
+    "certain": 0.597
+   },
+   "Oceania": {
+    "journals": 689,
+    "certain": 0.701
+   },
+   "Central Asia": {
+    "journals": 286,
+    "certain": 0.643
+   }
+  },
+  "language": {
+   "en": {
+    "journals": 62941,
+    "certain": 0.64
+   },
+   "id": {
+    "journals": 8586,
+    "certain": 0.531
+   },
+   "es": {
+    "journals": 4569,
+    "certain": 0.653
+   },
+   "pt": {
+    "journals": 3206,
+    "certain": 0.647
+   },
+   "fr": {
+    "journals": 1639,
+    "certain": 0.651
+   },
+   "other": {
+    "journals": 1575,
+    "certain": 0.669
+   },
+   "tr": {
+    "journals": 1388,
+    "certain": 0.609
+   },
+   "de": {
+    "journals": 1135,
+    "certain": 0.721
+   },
+   "ru": {
+    "journals": 1022,
+    "certain": 0.623
+   },
+   "unknown": {
+    "journals": 813,
+    "certain": 0.538
+   },
+   "ar": {
+    "journals": 802,
+    "certain": 0.683
+   },
+   "pl": {
+    "journals": 543,
+    "certain": 0.667
+   },
+   "uk": {
+    "journals": 541,
+    "certain": 0.71
+   },
+   "it": {
+    "journals": 244,
+    "certain": 0.725
+   },
+   "zh": {
+    "journals": 235,
+    "certain": 0.591
+   },
+   "fa": {
+    "journals": 165,
+    "certain": 0.521
+   },
+   "ja": {
+    "journals": 73,
+    "certain": 0.548
+   },
+   "th": {
+    "journals": 22,
+    "certain": 0.318
+   }
+  },
+  "publisher_journals": {
+   "1": {
+    "journals": 12528,
+    "certain": 0.624
+   },
+   "10 to 99": {
+    "journals": 32086,
+    "certain": 0.629
+   },
+   "2 to 9": {
+    "journals": 19115,
+    "certain": 0.588
+   },
+   "100 to 999": {
+    "journals": 14552,
+    "certain": 0.659
+   },
+   "1,000 or more": {
+    "journals": 10792,
+    "certain": 0.687
+   },
+   "unknown": {
+    "journals": 426,
+    "certain": 0.57
+   }
+  },
+  "items": {
+   "50 to 199": {
+    "journals": 40880,
+    "certain": 0.654
+   },
+   "20 to 49": {
+    "journals": 21239,
+    "certain": 0.6
+   },
+   "200 to 999": {
+    "journals": 16040,
+    "certain": 0.684
+   },
+   "10 to 19": {
+    "journals": 8353,
+    "certain": 0.475
+   },
+   "1,000 or more": {
+    "journals": 2987,
+    "certain": 0.68
+   }
+  },
+  "domain": {
+   "P5": {
+    "journals": 31049,
+    "certain": 0.739
+   },
+   "P3": {
+    "journals": 17508,
+    "certain": 0.697
+   },
+   "P6": {
+    "journals": 13438,
+    "certain": 0.717
+   },
+   "P1": {
+    "journals": 9311,
+    "certain": 0.666
+   },
+   "none": {
+    "journals": 9069,
+    "certain": 0
+   },
+   "P2": {
+    "journals": 6000,
+    "certain": 0.582
+   },
+   "P4": {
+    "journals": 3124,
+    "certain": 0.633
+   }
+  }
+ }
+}

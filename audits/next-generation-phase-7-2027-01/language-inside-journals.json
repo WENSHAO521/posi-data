@@ -1,0 +1,542 @@
+{
+ "rule": "journals with a value and 10 or more items in English and in one other language in the same years and types",
+ "all": {
+  "journals": 12715,
+  "normalized_english": 0.394,
+  "normalized_other": 0.346,
+  "ratio": 0.878,
+  "ratio_range_95": [
+   0.811,
+   0.946
+  ],
+  "cited_english": 0.374,
+  "cited_other": 0.328,
+  "journals_where_english_is_higher": 0.561
+ },
+ "by_language": {
+  "id": {
+   "journals": 4714,
+   "normalized_english": 0.407,
+   "normalized_other": 0.496,
+   "ratio": 1.22,
+   "ratio_range_95": [
+    1.187,
+    1.262
+   ],
+   "cited_english": 0.384,
+   "cited_other": 0.423,
+   "journals_where_english_is_higher": 0.384
+  },
+  "es": {
+   "journals": 1266,
+   "normalized_english": 0.496,
+   "normalized_other": 0.401,
+   "ratio": 0.809,
+   "ratio_range_95": [
+    0.761,
+    0.864
+   ],
+   "cited_english": 0.433,
+   "cited_other": 0.381,
+   "journals_where_english_is_higher": 0.621
+  },
+  "pt": {
+   "journals": 894,
+   "normalized_english": 0.312,
+   "normalized_other": 0.224,
+   "ratio": 0.716,
+   "ratio_range_95": [
+    0.651,
+    0.775
+   ],
+   "cited_english": 0.364,
+   "cited_other": 0.295,
+   "journals_where_english_is_higher": 0.609
+  },
+  "tr": {
+   "journals": 842,
+   "normalized_english": 0.372,
+   "normalized_other": 0.439,
+   "ratio": 1.18,
+   "ratio_range_95": [
+    1.103,
+    1.258
+   ],
+   "cited_english": 0.453,
+   "cited_other": 0.473,
+   "journals_where_english_is_higher": 0.387
+  },
+  "fr": {
+   "journals": 713,
+   "normalized_english": 0.39,
+   "normalized_other": 0.201,
+   "ratio": 0.514,
+   "ratio_range_95": [
+    0.457,
+    0.594
+   ],
+   "cited_english": 0.327,
+   "cited_other": 0.222,
+   "journals_where_english_is_higher": 0.693
+  },
+  "ru": {
+   "journals": 561,
+   "normalized_english": 0.205,
+   "normalized_other": 0.116,
+   "ratio": 0.564,
+   "ratio_range_95": [
+    0.483,
+    0.671
+   ],
+   "cited_english": 0.315,
+   "cited_other": 0.182,
+   "journals_where_english_is_higher": 0.651
+  },
+  "de": {
+   "journals": 526,
+   "normalized_english": 0.476,
+   "normalized_other": 0.189,
+   "ratio": 0.396,
+   "ratio_range_95": [
+    0.339,
+    0.445
+   ],
+   "cited_english": 0.371,
+   "cited_other": 0.205,
+   "journals_where_english_is_higher": 0.808
+  },
+  "pl": {
+   "journals": 474,
+   "normalized_english": 0.297,
+   "normalized_other": 0.213,
+   "ratio": 0.715,
+   "ratio_range_95": [
+    0.639,
+    0.801
+   ],
+   "cited_english": 0.287,
+   "cited_other": 0.214,
+   "journals_where_english_is_higher": 0.671
+  },
+  "uk": {
+   "journals": 370,
+   "normalized_english": 0.236,
+   "normalized_other": 0.199,
+   "ratio": 0.845,
+   "ratio_range_95": [
+    0.747,
+    0.955
+   ],
+   "cited_english": 0.299,
+   "cited_other": 0.241,
+   "journals_where_english_is_higher": 0.576
+  },
+  "lv": {
+   "journals": 265,
+   "normalized_english": 1.133,
+   "normalized_other": 0.986,
+   "ratio": 0.871,
+   "ratio_range_95": [
+    0.814,
+    0.966
+   ],
+   "cited_english": 0.826,
+   "cited_other": 0.808,
+   "journals_where_english_is_higher": 0.74
+  },
+  "ar": {
+   "journals": 254,
+   "normalized_english": 0.262,
+   "normalized_other": 0.061,
+   "ratio": 0.235,
+   "ratio_range_95": [
+    0.17,
+    0.308
+   ],
+   "cited_english": 0.248,
+   "cited_other": 0.082,
+   "journals_where_english_is_higher": 0.846
+  },
+  "ja": {
+   "journals": 243,
+   "normalized_english": 0.855,
+   "normalized_other": 0.028,
+   "ratio": 0.032,
+   "ratio_range_95": [
+    0.01,
+    0.194
+   ],
+   "cited_english": 0.551,
+   "cited_other": 0.063,
+   "journals_where_english_is_higher": 0.864
+  },
+  "ko": {
+   "journals": 215,
+   "normalized_english": 0.086,
+   "normalized_other": 0.014,
+   "ratio": 0.164,
+   "ratio_range_95": [
+    0.097,
+    0.235
+   ],
+   "cited_english": 0.224,
+   "cited_other": 0.03,
+   "journals_where_english_is_higher": 0.87
+  },
+  "it": {
+   "journals": 201,
+   "normalized_english": 0.314,
+   "normalized_other": 0.202,
+   "ratio": 0.641,
+   "ratio_range_95": [
+    0.423,
+    0.942
+   ],
+   "cited_english": 0.258,
+   "cited_other": 0.166,
+   "journals_where_english_is_higher": 0.746
+  },
+  "hr": {
+   "journals": 111,
+   "normalized_english": 0.296,
+   "normalized_other": 0.121,
+   "ratio": 0.411,
+   "ratio_range_95": [
+    0.35,
+    0.464
+   ],
+   "cited_english": 0.325,
+   "cited_other": 0.188,
+   "journals_where_english_is_higher": 0.847
+  },
+  "hu": {
+   "journals": 108,
+   "normalized_english": 0.289,
+   "normalized_other": 0.156,
+   "ratio": 0.541,
+   "ratio_range_95": [
+    0.447,
+    0.671
+   ],
+   "cited_english": 0.311,
+   "cited_other": 0.21,
+   "journals_where_english_is_higher": 0.713
+  },
+  "cs": {
+   "journals": 80,
+   "normalized_english": 0.263,
+   "normalized_other": 0.15,
+   "ratio": 0.57,
+   "ratio_range_95": [
+    0.413,
+    0.717
+   ],
+   "cited_english": 0.276,
+   "cited_other": 0.162,
+   "journals_where_english_is_higher": 0.738
+  },
+  "zh": {
+   "journals": 79,
+   "normalized_english": 0.232,
+   "normalized_other": 0.215,
+   "ratio": 0.924,
+   "ratio_range_95": [
+    0.469,
+    1.822
+   ],
+   "cited_english": 0.283,
+   "cited_other": 0.21,
+   "journals_where_english_is_higher": 0.582
+  },
+  "nl": {
+   "journals": 73,
+   "normalized_english": 0.217,
+   "normalized_other": 0.131,
+   "ratio": 0.606,
+   "ratio_range_95": [
+    0.326,
+    0.838
+   ],
+   "cited_english": 0.188,
+   "cited_other": 0.097,
+   "journals_where_english_is_higher": 0.712
+  },
+  "vi": {
+   "journals": 71,
+   "normalized_english": 0.087,
+   "normalized_other": 0.038,
+   "ratio": 0.434,
+   "ratio_range_95": [
+    0.314,
+    0.607
+   ],
+   "cited_english": 0.164,
+   "cited_other": 0.097,
+   "journals_where_english_is_higher": 0.803
+  },
+  "sl": {
+   "journals": 54,
+   "normalized_english": 0.39,
+   "normalized_other": 0.264,
+   "ratio": 0.677,
+   "ratio_range_95": [
+    0.392,
+    0.95
+   ],
+   "cited_english": 0.341,
+   "cited_other": 0.234,
+   "journals_where_english_is_higher": 0.741
+  },
+  "ne": {
+   "journals": 54,
+   "normalized_english": 0.386,
+   "normalized_other": 0.043,
+   "ratio": 0.112,
+   "ratio_range_95": [
+    0.066,
+    0.313
+   ],
+   "cited_english": 0.358,
+   "cited_other": 0.04,
+   "journals_where_english_is_higher": 0.963
+  }
+ },
+ "by_domain": {
+  "P5": {
+   "journals": 5102,
+   "normalized_english": 0.439,
+   "normalized_other": 0.453,
+   "ratio": 1.033,
+   "ratio_range_95": [
+    0.989,
+    1.079
+   ],
+   "cited_english": 0.388,
+   "cited_other": 0.374,
+   "journals_where_english_is_higher": 0.491
+  },
+  "P6": {
+   "journals": 2481,
+   "normalized_english": 0.484,
+   "normalized_other": 0.383,
+   "ratio": 0.791,
+   "ratio_range_95": [
+    0.744,
+    0.839
+   ],
+   "cited_english": 0.252,
+   "cited_other": 0.203,
+   "journals_where_english_is_higher": 0.628
+  },
+  "P3": {
+   "journals": 1830,
+   "normalized_english": 0.248,
+   "normalized_other": 0.17,
+   "ratio": 0.687,
+   "ratio_range_95": [
+    0.596,
+    0.825
+   ],
+   "cited_english": 0.379,
+   "cited_other": 0.301,
+   "journals_where_english_is_higher": 0.579
+  },
+  "none": {
+   "journals": 1272,
+   "normalized_english": 0.287,
+   "normalized_other": 0.255,
+   "ratio": 0.889,
+   "ratio_range_95": [
+    0.829,
+    0.956
+   ],
+   "cited_english": 0.334,
+   "cited_other": 0.31,
+   "journals_where_english_is_higher": 0.531
+  },
+  "P1": {
+   "journals": 987,
+   "normalized_english": 0.473,
+   "normalized_other": 0.356,
+   "ratio": 0.752,
+   "ratio_range_95": [
+    0.675,
+    0.858
+   ],
+   "cited_english": 0.557,
+   "cited_other": 0.462,
+   "journals_where_english_is_higher": 0.652
+  },
+  "P2": {
+   "journals": 624,
+   "normalized_english": 0.357,
+   "normalized_other": 0.16,
+   "ratio": 0.449,
+   "ratio_range_95": [
+    0.395,
+    0.673
+   ],
+   "cited_english": 0.48,
+   "cited_other": 0.323,
+   "journals_where_english_is_higher": 0.708
+  },
+  "P4": {
+   "journals": 419,
+   "normalized_english": 0.16,
+   "normalized_other": 0.126,
+   "ratio": 0.784,
+   "ratio_range_95": [
+    0.714,
+    0.859
+   ],
+   "cited_english": 0.44,
+   "cited_other": 0.368,
+   "journals_where_english_is_higher": 0.597
+  }
+ },
+ "by_region": {
+  "South-East Asia": {
+   "journals": 4683,
+   "normalized_english": 0.406,
+   "normalized_other": 0.488,
+   "ratio": 1.201,
+   "ratio_range_95": [
+    1.161,
+    1.239
+   ],
+   "cited_english": 0.384,
+   "cited_other": 0.419,
+   "journals_where_english_is_higher": 0.396
+  },
+  "Northern, Southern and Western Europe": {
+   "journals": 2375,
+   "normalized_english": 0.58,
+   "normalized_other": 0.319,
+   "ratio": 0.55,
+   "ratio_range_95": [
+    0.504,
+    0.619
+   ],
+   "cited_english": 0.427,
+   "cited_other": 0.284,
+   "journals_where_english_is_higher": 0.746
+  },
+  "Eastern Europe": {
+   "journals": 1530,
+   "normalized_english": 0.25,
+   "normalized_other": 0.171,
+   "ratio": 0.684,
+   "ratio_range_95": [
+    0.636,
+    0.73
+   ],
+   "cited_english": 0.302,
+   "cited_other": 0.208,
+   "journals_where_english_is_higher": 0.655
+  },
+  "Latin America and Caribbean": {
+   "journals": 1447,
+   "normalized_english": 0.338,
+   "normalized_other": 0.285,
+   "ratio": 0.842,
+   "ratio_range_95": [
+    0.784,
+    0.896
+   ],
+   "cited_english": 0.393,
+   "cited_other": 0.347,
+   "journals_where_english_is_higher": 0.576
+  },
+  "West Asia": {
+   "journals": 929,
+   "normalized_english": 0.346,
+   "normalized_other": 0.377,
+   "ratio": 1.091,
+   "ratio_range_95": [
+    0.995,
+    1.177
+   ],
+   "cited_english": 0.41,
+   "cited_other": 0.407,
+   "journals_where_english_is_higher": 0.452
+  },
+  "unknown": {
+   "journals": 673,
+   "normalized_english": 0.223,
+   "normalized_other": 0.202,
+   "ratio": 0.905,
+   "ratio_range_95": [
+    0.759,
+    1.028
+   ],
+   "cited_english": 0.258,
+   "cited_other": 0.201,
+   "journals_where_english_is_higher": 0.594
+  },
+  "North America": {
+   "journals": 418,
+   "normalized_english": 0.647,
+   "normalized_other": 0.341,
+   "ratio": 0.526,
+   "ratio_range_95": [
+    0.423,
+    0.616
+   ],
+   "cited_english": 0.454,
+   "cited_other": 0.308,
+   "journals_where_english_is_higher": 0.77
+  },
+  "East Asia": {
+   "journals": 304,
+   "normalized_english": 0.127,
+   "normalized_other": 0.084,
+   "ratio": 0.666,
+   "ratio_range_95": [
+    0.427,
+    0.962
+   ],
+   "cited_english": 0.257,
+   "cited_other": 0.118,
+   "journals_where_english_is_higher": 0.776
+  },
+  "Africa": {
+   "journals": 140,
+   "normalized_english": 0.235,
+   "normalized_other": 0.103,
+   "ratio": 0.436,
+   "ratio_range_95": [
+    0.227,
+    0.695
+   ],
+   "cited_english": 0.273,
+   "cited_other": 0.117,
+   "journals_where_english_is_higher": 0.85
+  },
+  "South Asia": {
+   "journals": 108,
+   "normalized_english": 0.261,
+   "normalized_other": 0.047,
+   "ratio": 0.181,
+   "ratio_range_95": [
+    0.097,
+    0.404
+   ],
+   "cited_english": 0.303,
+   "cited_other": 0.066,
+   "journals_where_english_is_higher": 0.898
+  },
+  "Central Asia": {
+   "journals": 101,
+   "normalized_english": 0.159,
+   "normalized_other": 0.1,
+   "ratio": 0.625,
+   "ratio_range_95": [
+    0.472,
+    0.855
+   ],
+   "cited_english": 0.178,
+   "cited_other": 0.118,
+   "journals_where_english_is_higher": 0.693
+  }
+ }
+}
