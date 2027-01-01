@@ -10,6 +10,14 @@ whether two PCI values across years were computed the same way." This file
 existing at all is itself new — no top-level CHANGELOG previously existed
 despite PJR-SPEC.md referencing one since v1.0.
 
+## 2027-01-01 — Missing reference lists in South-East Asia: trial of free sources
+
+**No change to any value, rule or version.**
+
+### Added
+- `audits/next-generation-missing-references-2027-01/`: OpenAlex's live records now hold most
+  of the citations that phase 7 found missing. The next public snapshot has to confirm it.
+
 ## 2027-01-01 — All shadow methods validated together
 
 **No change to any value, rule or version.**
