@@ -71,7 +71,7 @@ of its own.
 - Done by the system that wrote the methods and the scripts, not by someone independent.
 - GitHub's scheduled runs, Cloudflare Pages and the live data layer were not touched, so their
   part of a rollback is known from their settings and not from this drill.
-- Times for a real rollback depend on GitHub's schedules, which have run hours late.
+- Times for a real rollback depend on GitHub's schedules, which have run 3 to 10 hours late.
 - Losing the GitHub account was not rehearsed. There is no copy outside it.
 
 ## Run again

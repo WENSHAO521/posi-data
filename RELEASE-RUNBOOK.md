@@ -64,7 +64,7 @@ something new, and saying so.
 
 | What is wrong | What to do | Time |
 |---|---|---|
-| Data in a snapshot | Revert the commit in **posi-data**; the next sync publishes a corrected snapshot. Urgent: first `HOLD` in posi-data-delivery (see its README) | About an hour to the site, more when GitHub delays its schedules |
+| Data in a snapshot | Revert the commit in **posi-data**; the next sync publishes a corrected snapshot. Urgent: first `HOLD` in posi-data-delivery (see its README) | 3 to 10 hours to the site by itself; under an hour when started by hand (below) |
 | A Citation Ranking or PCS edition | Put back the files in `rankings/` only, with a decision (`edition_correction`, naming each path). **Leave `audits/global-index/<tag>/` as it is** | The same |
 | A method in force | New decision (`method_in_force`) for the earlier version, posi-engine constant back, then the data | One or two pull requests, then the same |
 | The website's code | Roll back to an earlier deployment in Cloudflare Pages (**owner**), then revert the commit | Minutes |
@@ -73,9 +73,13 @@ something new, and saying so.
 **Two traps, both found by trying them:**
 
 - Pointing the data layer at an earlier snapshot does not last. The sync compares it with
-  posi-data and publishes the fault again within 20 minutes, unless `HOLD` is there.
+  posi-data and publishes the fault again on its next run, unless `HOLD` is there.
 - A plain `git revert` of a ranking import does not last either. It also removes the import's
   record, so the import runs again. Hence the rule for `rankings/` above.
+
+**Do not wait for the schedules.** GitHub runs them hours late. Start by hand, one after the
+other: posi-data-delivery `sync-from-posi-data.yml`, then the website's `data-sync.yml`, then
+its `publish-site-data.yml`. Look at the live page before saying that it is corrected.
 
 The website needs a build after the data changes. Its build downloads the data layer as it is
 at that moment, so an old commit of the website does not bring old data back.
