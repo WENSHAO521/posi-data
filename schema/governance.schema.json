@@ -91,7 +91,7 @@
       "properties": {
         "decision_id": { "type": "string", "pattern": "^POSI-G-[0-9]{6}$" },
         "date": { "$ref": "#/$defs/date" },
-        "kind": { "enum": ["score_publication", "manual_correction", "classification", "coverage_change", "appeal_outcome", "edition_correction", "registry_correction"] },
+        "kind": { "enum": ["score_publication", "manual_correction", "classification", "coverage_change", "appeal_outcome", "edition_correction", "registry_correction", "method_in_force"] },
         "journals": { "type": "array", "uniqueItems": true, "items": { "$ref": "#/$defs/journal_id" } },
         "paths": { "type": "array", "uniqueItems": true, "items": { "$ref": "#/$defs/text" }, "description": "Published editions or registry files the decision allows to change." },
         "fields": { "type": "array", "uniqueItems": true, "items": { "$ref": "#/$defs/text" }, "description": "Core Collection fields the decision changes." },

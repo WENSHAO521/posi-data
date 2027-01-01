@@ -10,6 +10,21 @@ whether two PCI values across years were computed the same way." This file
 existing at all is itself new — no top-level CHANGELOG previously existed
 despite PJR-SPEC.md referencing one since v1.0.
 
+## 2027-01-01 — Release candidate, runbook and restore drill
+
+**No change to any published value, rule or version.**
+
+### Added
+- `RELEASE-RUNBOOK.md`: how a method comes into force, how a release is made, and how either
+  is taken back.
+- `release-candidates/POSI-R-2027.1-rc.1/`: the first candidate. No proposed version is ready.
+- `audits/next-generation-phase-8-2027-01/`: what the rehearsals showed.
+
+### Changed
+- `scripts/publish-data-snapshot.mjs` refuses a version that `governance/methodologies.json`
+  does not have in force, and an edition whose file is named after another metric year.
+- Decisions can be of the kind `method_in_force`; a method comes into force only with one.
+
 ## 2027-01-01 — All shadow methods validated together
 
 **No change to any value, rule or version.**
