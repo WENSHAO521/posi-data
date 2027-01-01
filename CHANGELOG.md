@@ -18,6 +18,21 @@ despite PJR-SPEC.md referencing one since v1.0.
 - `audits/next-generation-missing-references-2027-01/`: OpenAlex's live records now hold most
   of the citations that phase 7 found missing. The next public snapshot has to confirm it.
 
+## 2027-01-01 — Release candidate, runbook and restore drill
+
+**No change to any published value, rule or version.**
+
+### Added
+- `RELEASE-RUNBOOK.md`: how a method comes into force, how a release is made, and how either
+  is taken back.
+- `release-candidates/POSI-R-2027.1-rc.1/`: the first candidate. No proposed version is ready.
+- `audits/next-generation-phase-8-2027-01/`: what the rehearsals showed.
+
+### Changed
+- `scripts/publish-data-snapshot.mjs` refuses a version that `governance/methodologies.json`
+  does not have in force, and an edition whose file is named after another metric year.
+- Decisions can be of the kind `method_in_force`; a method comes into force only with one.
+
 ## 2027-01-01 — All shadow methods validated together
 
 **No change to any value, rule or version.**

@@ -99,6 +99,7 @@ import { execSync } from 'child_process'
 import { createHash } from 'crypto'
 import { gunzipSync, gzipSync } from 'zlib'
 import { composeDiscovered } from './lib/compose-discovered.mjs'
+import { editionYearProblem, versionsNotInForce } from './lib/versions-in-force.mjs'
 
 // Default PCS ETL audit run this snapshot pulls collections/pcs.json from.
 // See the file header comment above for why this reads an audit directory
@@ -313,6 +314,16 @@ function main() {
     // pjr-seed-corpus-global993-2026/README.md.
     pci_version: pciRecords !== null ? 'PCI-1.0' : 'Pending',
     pcs_q_version: pcsQEdition?.methodology_version ?? 'Pending',
+  }
+  // Only versions in force are published. As above, a checksum check warns and the build step stops.
+  const notPublishable = [
+    ...versionsNotInForce(versions, governance('methodologies.json').methods),
+    ...editionYearProblem('Citation Ranking', citationFile, citationEdition),
+    ...editionYearProblem('PCS', pcsQFile, pcsQEdition),
+  ]
+  if (notPublishable.length > 0) {
+    if (!checksumsOnly) throw new Error(`not published: ${notPublishable.join('; ')}`)
+    console.warn(`Warning: ${notPublishable.join('; ')}.`)
   }
   const fileSums = Object.fromEntries(Object.entries(files).map(([relPath, content]) => [relPath, sha256(content)]))
   if (checksumsOnly) {

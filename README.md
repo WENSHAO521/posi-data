@@ -37,6 +37,7 @@ and kept only as archive.
 | `governance/` | Method, related-party, decision and independent-review registers ([GOVERNANCE-1.0](./GOVERNANCE-1.0.md)) |
 | `schema/` | JSON Schemas: journal, metric, rating, citation-ranking, evaluation, governance, ranking (deprecated) |
 | `releases/` | POSI-R release manifests |
+| `release-candidates/` | Candidates for the next release, never published ([RELEASE-RUNBOOK](./RELEASE-RUNBOOK.md)) |
 | `benchmarks/` | Annual snapshots of the global benchmark population (shadow), never edited |
 | `audits/` | One directory per migration, ingestion or rating run, with its data and reasoning |
 | `source-lists/` | Unmodified publisher title lists used for ingestion |
@@ -62,6 +63,7 @@ and kept only as archive.
 | [CITATION-RANK-2.0](./CITATION-RANK-2.0-SPEC.md) | Rank, quartile and zone on the global benchmark, with positions and percentile ranges: experimental, not published |
 | [GLOBAL-INDEX-1.0](./GLOBAL-INDEX-1.0-SPEC.md) | The global journal index cycle |
 | [POSI-R-1.0](./POSI-R-1.0-SPEC.md) | Platform releases |
+| [RELEASE-RUNBOOK](./RELEASE-RUNBOOK.md) | Candidates, putting a method in force, rollback and restore |
 | [PCS-Q-1.0](./PCS-Q-1.0-SPEC.md), [POSI-ZONES-1.0](./POSI-ZONES-1.0-SPEC.md), [EARLY-STAGE-RATING](./EARLY-STAGE-RATING-SPEC.md) | Superseded, kept for the record |
 
 Every change to a formula, threshold or status is a version bump recorded in

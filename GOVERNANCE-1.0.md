@@ -25,7 +25,8 @@ every pull request to this repository.
 A method is `experimental`, `in_force` or `retired`. Experimental results are
 never published as official. To put a new version in force: register it as
 experimental, move the posi-engine constant to it, then mark it in force and
-list the old version under `previous_versions`.
+list the old version under `previous_versions`. Marking it in force needs a
+decision record (§ 4). The steps are in [RELEASE-RUNBOOK.md](./RELEASE-RUNBOOK.md).
 
 ## 2. Related parties
 
