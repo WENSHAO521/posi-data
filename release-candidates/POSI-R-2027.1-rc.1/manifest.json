@@ -1,0 +1,525 @@
+{
+  "candidate": "POSI-R-2027.1-rc.1",
+  "status": "candidate",
+  "is_official_release": false,
+  "for_release": "POSI-R-2027.1",
+  "due": "2027-12",
+  "note": "Not a release. Nothing here replaces a published value. The collections are those in force; a proposed version enters the release only if it is ready.",
+  "data_commit": "2c4615150100fe40dd3fb525bc941db847d2d9f5",
+  "engine_commit": "1410bc1cbf819baf3038d793e5105aa5abff1238",
+  "in_force": {
+    "versions": {
+      "lifecycle_version": "LIFECYCLE-1.1",
+      "psc_crosswalk_version": "PSC-CROSSWALK-0.3",
+      "ajr_e_version": "AJR-E-1.2",
+      "ajr_m_version": "AJR-M-1.2",
+      "rank_version": "RANK-1.0",
+      "evaluation_version": "POSI-EVAL-1.0",
+      "citation_rank_version": "CITATION-RANK-1.0",
+      "pnci_version": "PNCI-1.0",
+      "zones_version": "POSI-ZONES-2.0",
+      "citation_ranking_metric_year": 2026,
+      "ranking_snapshot_date": "2026-09-28",
+      "citation_ranking_official_count": 47847,
+      "citation_ranking_ranked_count": 50983,
+      "evidence_version": "EC-1.1",
+      "diagnostics_version": "DIAG-1.0",
+      "pcs_version": "PCS-1.0",
+      "pci_version": "PCI-1.0",
+      "pcs_q_version": "PCS-Q-1.0"
+    },
+    "files": {
+      "collections/core-collection.json": "28824459b95ef06d977f5f74e3403c235d3ffe0c08675b5ec11324bcfcb1daba",
+      "collections/benchmark-curated.json": "d64339f52c5b80ce2b72392139e01db5af321138439fae6b16b91360b972f37a",
+      "collections/publisher-catalog.json": "1c90c0aec1f26c4a69d9f56c6728b1b3c893b351930e4733d5cac789b0a743f2",
+      "collections/pcs.json": "37087187983ca83f592784f2677a745874269546872cf0704a4a8c9ec1c37c3d",
+      "collections/pci.json": "fcb98cec297269eb7061e425af882c73326843013f3f072049a15c7808da2a5b",
+      "collections/citation-rankings.json": "971f7e05cb914e2f046ee85a109ee07fd6ef33839cd21d445d7daa4c18e769fa",
+      "collections/citation-ranking.json.gz": "d4af2e805617f68e2141988b88a32ab05cd20a642e7897c35ca73328638457f7",
+      "collections/discovered-journals.json.gz": "8b7f6e5afa0bd0fef2cd6b4c72b6d553991178fdae27c33ee5f1a2cd11dfc2a2",
+      "collections/governance.json": "c03dc282c41bd5af8ae98bb3de345f3697d9df7c7f104b565d2af62c203b834a",
+      "collections/pcs-q.json.gz": "2ca22e932d475e023b9edbfeb93286234e5b4cad8648ce5c44b8088dbc5052d2"
+    }
+  },
+  "proposed": [
+    {
+      "method": "PQF",
+      "version": "PQF-2.0-shadow.1",
+      "in_force_now": "PQF-1.0",
+      "role": "replaces PQF-1.0",
+      "spec": "PQF-2.0-SPEC.md",
+      "spec_sha256": "6bfeea7da6b9c8775e5a976707d9cda8d1957926280a7f14dcd18cb695a68793",
+      "conditions": {
+        "final_version": false,
+        "engine_constant": false,
+        "independent_review": false,
+        "nothing_open": false
+      },
+      "ready": false,
+      "open": [
+        {
+          "kind": "decision",
+          "text": "Which criteria are mandatory: with all 13 instead of 8, 45 of 193 sites are eligible and not 114."
+        },
+        {
+          "kind": "people",
+          "text": "Accuracy checked by people, with readers of Chinese, Persian, Arabic and Russian."
+        },
+        {
+          "kind": "people",
+          "text": "Reviewers for records that stay pending, and notice to the journals before the first result."
+        },
+        {
+          "kind": "software",
+          "text": "The corpus schema and the website expect a score, and this version has none."
+        },
+        {
+          "kind": "people",
+          "text": "Independent review."
+        }
+      ],
+      "results": [
+        {
+          "file": "pqf2-shadow-2026-12/core-results.jsonl.gz",
+          "bytes": 69832,
+          "sha256": "d0f08a3415f5a157c4f56901d08ed8bcf7e970464f8af9b3c319d903ecc06d2e"
+        },
+        {
+          "file": "pqf2-shadow-2026-12/sample-results.jsonl.gz",
+          "bytes": 483061,
+          "sha256": "302e41a5f8d94c9b0cf6613061fa7317a3f65c001cb0efe7a76ce0f49fab02c2"
+        }
+      ]
+    },
+    {
+      "method": "AJR-E",
+      "version": "AJR-E-2.0-shadow.2",
+      "in_force_now": "AJR-E-1.2",
+      "role": "replaces AJR-E-1.2",
+      "spec": "AJR-2.0-SPEC.md",
+      "spec_sha256": "a280a62f1c0541fbfba4116150f94b7be4c474c960b255ddc7c33c40aa1631ea",
+      "conditions": {
+        "final_version": false,
+        "engine_constant": false,
+        "independent_review": false,
+        "nothing_open": false
+      },
+      "ready": false,
+      "open": [
+        {
+          "kind": "decision",
+          "text": "Bands or parts without a total: 120 of 198 journals get A+, so the score hardly separates them."
+        },
+        {
+          "kind": "software",
+          "text": "The website and the downloads read only the versions in force and describe only these, in seven languages."
+        },
+        {
+          "kind": "people",
+          "text": "Independent review."
+        }
+      ],
+      "results": [
+        {
+          "file": "retractions-shadow3-2026-12/ajr-journals.jsonl.gz",
+          "bytes": 6357032,
+          "sha256": "743530c8bf1b782c828bd6111e8dfaacd503e27388120b21f780b16d81273142"
+        },
+        {
+          "file": "retractions-shadow3-2026-12/ajr-ratings.jsonl.gz",
+          "bytes": 88000,
+          "sha256": "63378fd7e4dca82cf36b519d34a85d7b12426ee466dd4f99be4bc94cd32bc164"
+        }
+      ]
+    },
+    {
+      "method": "AJR-M",
+      "version": "AJR-M-2.0-shadow.2",
+      "in_force_now": "AJR-M-1.2",
+      "role": "replaces AJR-M-1.2",
+      "spec": "AJR-2.0-SPEC.md",
+      "spec_sha256": "a280a62f1c0541fbfba4116150f94b7be4c474c960b255ddc7c33c40aa1631ea",
+      "conditions": {
+        "final_version": false,
+        "engine_constant": false,
+        "independent_review": false,
+        "nothing_open": false
+      },
+      "ready": false,
+      "open": [
+        {
+          "kind": "decision",
+          "text": "The share of citation: its 35 points make about 65% of the differences."
+        },
+        {
+          "kind": "data",
+          "text": "Citations to journals in South-East Asia: 42% of the known ones are found for Indonesian and 53% for English, against 90% in Western Europe. They have to be found at least 75% as well as elsewhere."
+        },
+        {
+          "kind": "software",
+          "text": "The website and the downloads read only the versions in force and describe only these, in seven languages."
+        },
+        {
+          "kind": "people",
+          "text": "Independent review."
+        }
+      ],
+      "results": [
+        {
+          "file": "retractions-shadow3-2026-12/ajr-journals.jsonl.gz",
+          "bytes": 6357032,
+          "sha256": "743530c8bf1b782c828bd6111e8dfaacd503e27388120b21f780b16d81273142"
+        },
+        {
+          "file": "retractions-shadow3-2026-12/ajr-ratings.jsonl.gz",
+          "bytes": 88000,
+          "sha256": "63378fd7e4dca82cf36b519d34a85d7b12426ee466dd4f99be4bc94cd32bc164"
+        }
+      ]
+    },
+    {
+      "method": "PCI",
+      "version": "PCI-2.0-shadow.3",
+      "in_force_now": "PCI-1.0",
+      "role": "replaces PCI-1.0",
+      "spec": "CITATION-INDICATORS-2.0-SPEC.md",
+      "spec_sha256": "660e1c434d4fad1dda64cc27b074d252e54c7e2539e14f99247537f46edf41a6",
+      "conditions": {
+        "final_version": false,
+        "engine_constant": false,
+        "independent_review": false,
+        "nothing_open": false
+      },
+      "ready": false,
+      "open": [
+        {
+          "kind": "data",
+          "text": "Citations to journals in South-East Asia: 42% of the known ones are found for Indonesian and 53% for English, against 90% in Western Europe. They have to be found at least 75% as well as elsewhere."
+        },
+        {
+          "kind": "decision",
+          "text": "Whether conference papers in journals count, and whether citing works outside journals do."
+        },
+        {
+          "kind": "software",
+          "text": "publish-data-snapshot.mjs writes PCI-1.0 as a fixed label and reads a fixed audit directory."
+        },
+        {
+          "kind": "people",
+          "text": "Independent review."
+        }
+      ],
+      "results": [
+        {
+          "file": "retractions-shadow3-2026-12/indicators.jsonl.gz",
+          "bytes": 15542017,
+          "sha256": "d9ada9568cf9b02ab1943196867dce3090210985bdc082ae53dd67b2ba117aa6"
+        }
+      ]
+    },
+    {
+      "method": "PCS",
+      "version": "PCS-2.0-shadow.3",
+      "in_force_now": "PCS-1.0",
+      "role": "beside PCS-1.0",
+      "spec": "CITATION-INDICATORS-2.0-SPEC.md",
+      "spec_sha256": "660e1c434d4fad1dda64cc27b074d252e54c7e2539e14f99247537f46edf41a6",
+      "conditions": {
+        "final_version": false,
+        "engine_constant": false,
+        "independent_review": false,
+        "nothing_open": false
+      },
+      "ready": false,
+      "open": [
+        {
+          "kind": "data",
+          "text": "Citations to journals in South-East Asia: 42% of the known ones are found for Indonesian and 53% for English, against 90% in Western Europe. They have to be found at least 75% as well as elsewhere."
+        },
+        {
+          "kind": "decision",
+          "text": "Whether conference papers in journals count, and whether citing works outside journals do."
+        },
+        {
+          "kind": "software",
+          "text": "publish-data-snapshot.mjs writes PCS-1.0 as a fixed label and reads a fixed audit directory."
+        },
+        {
+          "kind": "people",
+          "text": "Independent review."
+        }
+      ],
+      "results": [
+        {
+          "file": "retractions-shadow3-2026-12/indicators.jsonl.gz",
+          "bytes": 15542017,
+          "sha256": "d9ada9568cf9b02ab1943196867dce3090210985bdc082ae53dd67b2ba117aa6"
+        }
+      ]
+    },
+    {
+      "method": "PNCI",
+      "version": "PNCI-2.0-shadow.3",
+      "in_force_now": "PNCI-1.0",
+      "role": "replaces PNCI-1.0",
+      "spec": "CITATION-INDICATORS-2.0-SPEC.md",
+      "spec_sha256": "660e1c434d4fad1dda64cc27b074d252e54c7e2539e14f99247537f46edf41a6",
+      "conditions": {
+        "final_version": false,
+        "engine_constant": false,
+        "independent_review": false,
+        "nothing_open": false
+      },
+      "ready": false,
+      "open": [
+        {
+          "kind": "data",
+          "text": "Citations to journals in South-East Asia: 42% of the known ones are found for Indonesian and 53% for English, against 90% in Western Europe. They have to be found at least 75% as well as elsewhere."
+        },
+        {
+          "kind": "decision",
+          "text": "Whether a journal's own citations count."
+        },
+        {
+          "kind": "decision",
+          "text": "How an edition is numbered: this version names the last complete year, PNCI-1.0 the year it is made, so a run in December 2027 would take the name of the 2026 edition."
+        },
+        {
+          "kind": "software",
+          "text": "An interval that holds its stated share in small journals."
+        },
+        {
+          "kind": "people",
+          "text": "Independent review."
+        }
+      ],
+      "results": [
+        {
+          "file": "retractions-shadow3-2026-12/indicators.jsonl.gz",
+          "bytes": 15542017,
+          "sha256": "d9ada9568cf9b02ab1943196867dce3090210985bdc082ae53dd67b2ba117aa6"
+        }
+      ]
+    },
+    {
+      "method": "PSC",
+      "version": "PSC-CROSSWALK-1.0-shadow",
+      "in_force_now": "PSC-CROSSWALK-0.3",
+      "role": "replaces PSC-CROSSWALK-0.3",
+      "spec": "PSC-CROSSWALK.md",
+      "spec_sha256": "29a762c556723ee9a2e9857588244f885bbd2444c263a7fc86d8f94dcfc4fab0",
+      "conditions": {
+        "final_version": false,
+        "engine_constant": false,
+        "independent_review": false,
+        "nothing_open": false
+      },
+      "ready": false,
+      "open": [
+        {
+          "kind": "people",
+          "text": "Review of the topic decisions and the disciplines by a person."
+        },
+        {
+          "kind": "software",
+          "text": "publish-data-snapshot.mjs writes PSC-CROSSWALK-0.3 as a fixed label."
+        },
+        {
+          "kind": "people",
+          "text": "Independent review."
+        }
+      ],
+      "results": [
+        {
+          "file": "subject-classification/journal-subjects-2026-12-shadow.jsonl.gz",
+          "bytes": 10233302,
+          "sha256": "2eda4d40b0a71d3c92f10d0ea84f3fbce7e62f819382ce0169278dd6a3ed0390"
+        }
+      ]
+    },
+    {
+      "method": "GLOBAL-BENCHMARK",
+      "version": "GLOBAL-BENCHMARK-1.0-shadow.1",
+      "in_force_now": null,
+      "role": "new",
+      "spec": "GLOBAL-BENCHMARK-1.0-SPEC.md",
+      "spec_sha256": "90c24ab821b0d2b1f519b700251b3cc9c43d3ee4c7c047457532bfe8464aa299",
+      "conditions": {
+        "final_version": false,
+        "engine_constant": false,
+        "independent_review": false,
+        "nothing_open": false
+      },
+      "ready": false,
+      "open": [
+        {
+          "kind": "data",
+          "text": "Citations to journals in South-East Asia: 42% of the known ones are found for Indonesian and 53% for English, against 90% in Western Europe. They have to be found at least 75% as well as elsewhere."
+        },
+        {
+          "kind": "decision",
+          "text": "Journals of several subjects, those of medium confidence, and categories of under 20 journals."
+        },
+        {
+          "kind": "people",
+          "text": "Independent review."
+        }
+      ],
+      "results": [
+        {
+          "file": "ranking2-shadow3-2026-12/benchmark-GB-2025-shadow.3-journals.jsonl.gz",
+          "bytes": 3582231,
+          "sha256": "df0360e429b832cc09ea09e22e8cec199aa36e8b5e086a8ee6acb6c2c562122c"
+        }
+      ]
+    },
+    {
+      "method": "CITATION-RANK",
+      "version": "CITATION-RANK-2.0-shadow.1",
+      "in_force_now": "CITATION-RANK-1.0",
+      "role": "replaces CITATION-RANK-1.0",
+      "spec": "CITATION-RANK-2.0-SPEC.md",
+      "spec_sha256": "1c9501cd483ca81dff05e50d188eeeae31dbbb5a223be1e958a548a7785db40a",
+      "conditions": {
+        "final_version": false,
+        "engine_constant": false,
+        "independent_review": false,
+        "nothing_open": false
+      },
+      "ready": false,
+      "open": [
+        {
+          "kind": "data",
+          "text": "Citations to journals in South-East Asia: 42% of the known ones are found for Indonesian and 53% for English, against 90% in Western Europe. They have to be found at least 75% as well as elsewhere."
+        },
+        {
+          "kind": "decision",
+          "text": "Quartile and zone of a journal with many retracted items: of 63 ranked with 5% or more, 36 stand in Q1."
+        },
+        {
+          "kind": "decision",
+          "text": "Whether positions are published, whether zones stay, and how the percentile range is shown."
+        },
+        {
+          "kind": "software",
+          "text": "No script writes a published edition from this version, and the edition schema has no place for positions and percentile ranges."
+        },
+        {
+          "kind": "software",
+          "text": "The website and the downloads read only the versions in force and describe only these, in seven languages."
+        },
+        {
+          "kind": "people",
+          "text": "Independent review."
+        }
+      ],
+      "results": [
+        {
+          "file": "ranking2-shadow3-2026-12/ranking.jsonl.gz",
+          "bytes": 12226067,
+          "sha256": "2c68aaa1f18812c541fb19c1c89c619f0430d6c1e2a978bb62dac9d324c30049"
+        }
+      ]
+    },
+    {
+      "method": "CITATION-GRAPH",
+      "version": "GRAPH-0.1",
+      "in_force_now": null,
+      "role": "new; input of the indicators",
+      "spec": "CITATION-GRAPH-0.1-SPEC.md",
+      "spec_sha256": "9055aa76664fa6272b1a48725dd16fae2599912f6fa5e940ecfff6676c5ef6d9",
+      "conditions": {
+        "final_version": false,
+        "engine_constant": false,
+        "independent_review": false,
+        "nothing_open": false
+      },
+      "ready": false,
+      "open": [
+        {
+          "kind": "data",
+          "text": "Citations to journals in South-East Asia: 42% of the known ones are found for Indonesian and 53% for English, against 90% in Western Europe. They have to be found at least 75% as well as elsewhere."
+        },
+        {
+          "kind": "people",
+          "text": "A second copy of the graph: OpenAlex replaces its public snapshot each quarter, next on 13 January 2027."
+        }
+      ],
+      "results": []
+    },
+    {
+      "method": "WORK-UPDATES",
+      "version": "WORK-UPDATES-1.0",
+      "in_force_now": null,
+      "role": "new; input of the indicators",
+      "spec": "WORK-UPDATES-1.0-SPEC.md",
+      "spec_sha256": "f11c90585d00ddc604c41858186e70f3795386bab70c57d18b2f3f166b04a920",
+      "conditions": {
+        "final_version": true,
+        "engine_constant": false,
+        "independent_review": false,
+        "nothing_open": false
+      },
+      "ready": false,
+      "open": [
+        {
+          "kind": "data",
+          "text": "57 articles are registered as notices because the pair is the wrong way round."
+        },
+        {
+          "kind": "decision",
+          "text": "Whether the register is published."
+        },
+        {
+          "kind": "people",
+          "text": "Independent review."
+        }
+      ],
+      "results": [
+        {
+          "file": "work-updates-2026-12/register.jsonl.gz",
+          "bytes": 33024869,
+          "sha256": "7107df7f3139998231c86c60ebe8e802b5ba9128766885690ad1cf422db5b6c7"
+        }
+      ]
+    },
+    {
+      "method": "CITATION-INTEGRITY",
+      "version": "CITATION-INTEGRITY-1.0-shadow.2",
+      "in_force_now": null,
+      "role": "new; for review by a person only, never part of a score",
+      "spec": "CITATION-INTEGRITY-1.0-SPEC.md",
+      "spec_sha256": "4b1f610cd68ee79e6ff6a1f0496f8afe6e0729d2a74a044325320183845c4ab7",
+      "conditions": {
+        "final_version": false,
+        "engine_constant": false,
+        "independent_review": false,
+        "nothing_open": false
+      },
+      "ready": false,
+      "open": [
+        {
+          "kind": "decision",
+          "text": "Who looks at the signals, and how a journal is heard."
+        },
+        {
+          "kind": "data",
+          "text": "The share of justified flags is unknown, and journals in small languages are flagged up to seven times as often."
+        },
+        {
+          "kind": "people",
+          "text": "Independent review."
+        }
+      ],
+      "results": [
+        {
+          "file": "retractions-shadow3-2026-12/signals.jsonl.gz",
+          "bytes": 1306114,
+          "sha256": "a34c9930302f13673ef91cd13f68cb4fdf0ad50b2abb8400285aee7cecbd31e6"
+        }
+      ]
+    }
+  ],
+  "ready": [],
+  "not_ready": 12
+}
