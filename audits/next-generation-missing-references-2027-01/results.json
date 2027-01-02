@@ -1,0 +1,130 @@
+{
+ "measured_at": "2027-01-01",
+ "window": {
+  "items": [
+   2021,
+   2024
+  ],
+  "citing": [
+   2021,
+   2025
+  ]
+ },
+ "yardstick": "Semantic Scholar API, totals only; same sample as phase 7",
+ "groups": {
+  "id": {
+   "journals": 322,
+   "relations": 1138,
+   "graph_october": 0.422,
+   "openalex_live_with_opencitations": 0.851,
+   "range_95": [
+    0.827,
+    0.873
+   ],
+   "citing_article_has_references_october": 0.435,
+   "citing_article_has_references_live": 0.951,
+   "trial": {
+    "relations_without_a_list_in_october": 416,
+    "missing_in_october": 374,
+    "found_on_site": 238,
+    "found_in_openalex_live": 298,
+    "found_in_either": 336
+   }
+  },
+  "en, South-East Asia": {
+   "journals": 338,
+   "relations": 1352,
+   "graph_october": 0.53,
+   "openalex_live_with_opencitations": 0.837,
+   "range_95": [
+    0.779,
+    0.885
+   ],
+   "citing_article_has_references_october": 0.561,
+   "citing_article_has_references_live": 0.948,
+   "trial": {
+    "relations_without_a_list_in_october": 388,
+    "missing_in_october": 354,
+    "found_on_site": 215,
+    "found_in_openalex_live": 261,
+    "found_in_either": 297
+   }
+  }
+ },
+ "other_groups": {
+  "fr": {
+   "relations": 278,
+   "graph_october": 0.77,
+   "in_opencitations": 179,
+   "others_asked": 99,
+   "share_of_others_in_openalex_live": 0.707,
+   "estimate_live_with_opencitations": 0.896
+  },
+  "en, South Asia": {
+   "relations": 873,
+   "graph_october": 0.813,
+   "in_opencitations": 588,
+   "others_asked": 200,
+   "share_of_others_in_openalex_live": 0.77,
+   "estimate_live_with_opencitations": 0.925
+  },
+  "es": {
+   "relations": 450,
+   "graph_october": 0.68,
+   "in_opencitations": 269,
+   "others_asked": 181,
+   "share_of_others_in_openalex_live": 0.613,
+   "estimate_live_with_opencitations": 0.844
+  },
+  "en, Northern, Southern and Western Europe": {
+   "relations": 3389,
+   "graph_october": 0.901,
+   "in_opencitations": 2767,
+   "others_asked": 250,
+   "share_of_others_in_openalex_live": 0.796,
+   "estimate_live_with_opencitations": 0.963
+  },
+  "pt": {
+   "relations": 312,
+   "graph_october": 0.702,
+   "in_opencitations": 189,
+   "others_asked": 123,
+   "share_of_others_in_openalex_live": 0.553,
+   "estimate_live_with_opencitations": 0.824
+  }
+ },
+ "journal_sites": {
+  "articles": 800,
+  "page_read": 634,
+  "list_read": 587,
+  "list_in_page": 442,
+  "list_in_pdf": 145,
+  "refused_by_http_403": 51,
+  "robots_file_refused": 46,
+  "unreachable_or_tls": 51,
+  "references_in_pages": 15029,
+  "of_these_with_doi": 6610,
+  "links": 766,
+  "links_semantic_scholar_has_too": 706,
+  "links_it_lacks": 40,
+  "links_it_has_no_list_for": 20
+ },
+ "openalex_live_against_journal_sites": {
+  "articles": 573,
+  "links_read_on_sites": 749,
+  "of_these_in_openalex": 665,
+  "openalex_links_to_the_same_journals": 723,
+  "found_on_the_page": 678,
+  "not_found_by_program": 45
+ },
+ "crossref_live": {
+  "citing_articles_without_a_list": 1231,
+  "answered": 1208,
+  "with_a_list_now": 11
+ },
+ "openaire_scholexplorer": {
+  "cited_items_asked": 15,
+  "missing_relations": 34,
+  "found": 3
+ }
+}
